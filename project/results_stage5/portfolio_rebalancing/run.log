@@ -1,0 +1,38 @@
+5.4.4 External rebalancing and trading constraints, as of 2026-12-04
+Reviewed baseline: 9c6b05e48acdab931c2d9e957d04ca0f4300d84f
+Verified origin/main 62660084598f49098a7dc6071d3b689e617592b1
+The first complete validation included 663 paths. The released version adds same-clock controls for D2 (12) and a conservative no same-session resale limit for newly purchased equity lots. The full fixed main grid was rerun without tuning.
+Committed scenario design evaluated: 50/663
+Committed scenario design evaluated: 100/663
+Committed scenario design evaluated: 150/663
+Committed scenario design evaluated: 200/663
+Committed scenario design evaluated: 250/663
+Committed scenario design evaluated: 300/663
+Committed scenario design evaluated: 350/663
+Committed scenario design evaluated: 400/663
+Committed scenario design evaluated: 450/663
+Committed scenario design evaluated: 500/663
+Committed scenario design evaluated: 550/663
+Committed scenario design evaluated: 600/663
+Committed scenario design evaluated: 650/663
+Committed scenario design evaluated: 663/663
+5.4.4 validated 663 cases in 151.4s
+
+Committed scenario design evaluated: 50/675
+Committed scenario design evaluated: 100/675
+Committed scenario design evaluated: 150/675
+Committed scenario design evaluated: 200/675
+Committed scenario design evaluated: 250/675
+Committed scenario design evaluated: 300/675
+Committed scenario design evaluated: 350/675
+Committed scenario design evaluated: 400/675
+Committed scenario design evaluated: 450/675
+Committed scenario design evaluated: 500/675
+Committed scenario design evaluated: 550/675
+Committed scenario design evaluated: 600/675
+Committed scenario design evaluated: 650/675
+Committed scenario design evaluated: 675/675
+5.4.4 validated 675 cases in 164.1s
+Reproduced original R0 with 60 numeric comparisons. Three independent decimal ledger replays passed.
+All 675 ledgers reconciled. Complete recorded results: 23 new tests and 167 regressions passed.
+Seven figures were rendered from the released tables and visually checked.
