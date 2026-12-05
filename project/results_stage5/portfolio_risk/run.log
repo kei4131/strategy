@@ -1,0 +1,21 @@
+5.4.3 portfolio risk study, frozen observations through 2026-12-04
+Reviewed dataset baseline cc2ce75e9e3906c81d414b0ec2b3f313260cd069
+Verified origin/main 715ae0bdb0142adcd1fd07e27170ba7d97ea750b
+The two failed development attempts produced no validated tables.
+Attempt 1 failed on a continuation indentation error in phases.py. The return expression was corrected.
+Attempt 2 failed when a numeric field was imported as an object array in the backup sample. Correlation inputs are now converted to float at the NumPy boundary.
+No preregistered parameters or research definitions were changed.
+etf_main valuation sessions 1910 common valid asset returns 1905
+theory_main valuation sessions 2757 common valid asset returns 2756
+same_period_511010 valuation sessions 999 common valid asset returns 998
+same_period_511520 valuation sessions 999 common valid asset returns 998
+5.4.3 exported 31 validated tables in 38.1s
+The delivered path was rerun from the repository:
+etf_main valuation sessions 1910 common valid asset returns 1905
+theory_main valuation sessions 2757 common valid asset returns 2756
+same_period_511010 valuation sessions 999 common valid asset returns 998
+same_period_511520 valuation sessions 999 common valid asset returns 998
+5.4.3 exported 31 validated tables in 37.3s
+The two successful runs produced identical 31 numerical table hashes and 7 identical chart hashes.
+Release package tests: 17 passed. Historical regressions: 150 passed. See test_results.txt.
+All 20 prior-stage result tables verify against their reviewed hashes.
