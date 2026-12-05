@@ -1,0 +1,11 @@
+2026-12-05 10:52:13,903 Stage 5.2, cutoff 2026-12-04; seed 20261204
+2026-12-05 10:52:14,272 Econometrics long_2010_joint: 4007 sessions, 2 internal quote gaps
+2026-12-05 10:52:26,908 Econometrics long_2010_joint_continuous_tail: 3379 sessions, 0 internal quote gaps
+2026-12-05 10:52:36,379 Econometrics joint_post_publication: 3150 sessions, 0 internal quote gaps
+2026-12-05 10:52:43,987 Econometrics joint_strategy_2014: 3141 sessions, 0 internal quote gaps
+2026-12-05 10:52:51,582 Econometrics joint_etf_2019: 1909 sessions, 0 internal quote gaps
+2026-12-05 10:52:54,744 Econometrics frozen_strategy_2014: 3142 sessions, 0 internal quote gaps
+2026-12-05 10:52:58,651 Econometrics frozen_etf_2019: 1910 sessions, 0 internal quote gaps
+2026-12-05 10:53:01,136 Trailing windows; no skipped or forward-filled sessions within an evaluated window
+2026-12-05 10:53:29,174 Forward event study; calendar HAC, nonoverlapping events and Holm
+2026-12-05 10:53:31,529 Completed 288 stationarity rows, 1416 rolling rows, 36 event episodes

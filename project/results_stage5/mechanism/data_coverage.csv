@@ -1,0 +1,12 @@
+﻿series,requested_start,requested_end,actual_start,actual_end,valid,expected,missing,missing_dates,source,publication,before_publication,raw_first,off_calendar_in_window,publication_reference
+growth_price,2010-06-01 00:00:00,2026-12-04,2010-06-01,2026-12-03,4009,4010,1,2026-12-04,国证指数/cni_399006.csv,2010-06-01,0.0,2010-06-01,0.0,own
+dividend_price,2010-06-01 00:00:00,2026-12-04,2010-06-01,2026-12-04,4008,4010,2,2010-12-31|2012-12-31,中证指数/csi_H30269.csv,2013-12-19,857.0,2006-01-01,17.0,own
+growth_total,2010-06-01 00:00:00,2026-12-04,2010-06-01,2026-12-03,4009,4010,1,2026-12-04,国证指数/cni_399606.csv,2010-06-01,0.0,2010-06-01,0.0,own
+dividend_total,2010-06-01 00:00:00,2026-12-04,2010-06-01,2026-12-04,4009,4010,1,2010-12-31,中证指数/csi_H20269.csv,,,2005-12-30,17.0,H30269 family cutoff only
+long_2010_joint,2010-06-01,2026-12-04,2010-06-01,2026-12-03,4007,4010,3,2010-12-31|2012-12-31|2026-12-04,"CNI and CSI, four-close intersection",2013-12-19,857.0,,,
+long_2010_joint_continuous_tail,2013-01-04 00:00:00,2026-12-04,2013-01-04,2026-12-03,3379,3380,1,2026-12-04,"CNI and CSI, uninterrupted tail of four-close intersection",2013-12-19,229.0,,,
+joint_post_publication,2013-12-19,2026-12-04,2013-12-19,2026-12-03,3150,3151,1,2026-12-04,"CNI and CSI, four-close intersection",2013-12-19,0.0,,,
+joint_strategy_2014,2014-01-02,2026-12-04,2014-01-02,2026-12-03,3141,3142,1,2026-12-04,"CNI and CSI, four-close intersection",2013-12-19,0.0,,,
+joint_etf_2019,2019-01-18,2026-12-04,2019-01-18,2026-12-03,1909,1910,1,2026-12-04,"CNI and CSI, four-close intersection",2013-12-19,0.0,,,
+frozen_strategy_2014,2014-01-02,2026-12-04,2014-01-02,2026-12-04,3142,3142,0,,Stage 4 frozen strategy,,,,,
+frozen_etf_2019,2019-01-18,2026-12-04,2019-01-18,2026-12-04,1910,1910,0,,Stage 4 frozen strategy,,,,,

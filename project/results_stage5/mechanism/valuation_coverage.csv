@@ -1,0 +1,12 @@
+﻿code,metric,n_dates,n_rows,start,end,invalid_or_missing,nonpositive,source,status,reason
+399006,PE,0.0,0.0,,,0.0,0.0,https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat,unavailable,official CNI long quotation endpoint has no valuation fields; official listing exposes snapshot
+399006,PB,0.0,0.0,,,0.0,0.0,https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat,unavailable,official CNI long quotation endpoint has no valuation fields; official listing exposes snapshot
+399006,dividend_yield,0.0,0.0,,,0.0,0.0,https://hq.cnindex.com.cn/market/market/getIndexDailyDataWithDataFormat,unavailable,official CNI long quotation endpoint has no valuation fields; official listing exposes snapshot
+H30269,PE,20.0,40.0,2026-11-09,2026-12-04,0.0,0.0,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/H30269indicator.xls,partial,official CSI sheet has limited recent dates and two share-base definitions
+H30269,PB,0.0,0.0,,,0.0,0.0,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/H30269indicator.xls,unavailable,CSI indicator sheet has no PB field
+H30269,dividend_yield,20.0,40.0,2026-11-09,2026-12-04,0.0,0.0,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/indicator/H30269indicator.xls,partial,official CSI sheet has limited recent dates and two share-base definitions
+both,vendor_comparable_valuation,0.0,,,,,,https://www.lixinger.com/api/open-api/html-doc/cn/index/fundamental,unavailable,provider requires authenticated token; no point-in-time cross-index dataset
+399006,methodology,2.0,,,,,,https://www.cnindex.com.cn/zh_information/notices_news/2025/202504/P020250430699202475116.pdf,available,official 2025-06-16 ESG and 20% cap revision; 2026-12-14 change is after cutoff
+399006,historical_sector_snapshot,1.0,,,,,,https://www.cnindex.com.cn/zh_information/notices_news/2025/202506/P020250603604075035294.pdf,partial,official release reports selected sector weights for 2025 rebalance only
+H30269,methodology,,,,,,,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H30269factsheet.pdf,available,current published methodology and publication date
+both,point_in_time_holdings_and_sector_weights,0.0,,,,,,https://www.cnindex.com.cn/docs/gz_399006.pdf | https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H30269factsheet.pdf,unavailable,no continuous comparable dated weights and historical industry classifications verified

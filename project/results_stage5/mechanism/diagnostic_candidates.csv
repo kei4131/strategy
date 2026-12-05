@@ -1,0 +1,10 @@
+﻿category,variable,measurement,research_review
+data_quality,"paired session gaps, duplicates, index actions",daily observed close and data_coverage.csv,recheck vendor vs calendar and cutoff before interpreting statistics
+data_quality,ETF splits/dividends or unexpected factor changes,Stage 4 frozen company actions and cross-source audit,investigate on primary notices; index and ETF mechanisms are separate
+insufficient_evidence,nonoverlapping extreme episodes,independent_events.csv by horizon and side,review sample counts and truncation before reading p-values
+insufficient_evidence,AR(1) half-life identifiable,"phi interval plus residual Ljung–Box, mean_reversion.csv",treat an interval reaching one or an inadequate model as unreliable
+statistical_change,"rolling log ratio mean, range and ADF/KPSS pattern",750/1250/1750 trailing sessions,compare forms and adjacent windows; serially dependent windows
+statistical_change,rolling beta and admissibility of Engle–Granger,cointegration_tests and rolling_statistics.csv,"compare directions, deterministic form and integration diagnostics"
+statistical_change,"AR(1) coefficient, serial correlation and retrospective break",rolling_statistics and structural_breaks.csv,audit changes across multiple windows; retrospective break dates are descriptive
+economic_change,relative price vs total-return wedge,index_return_decomposition.csv and rolling levels,monitor dividend-reinvestment gap and index methodology changes
+economic_change,point-in-time relative valuations and industry exposure,valuation_coverage.csv,"reserve until comparable historical publication dates, definitions and weights are verified"
