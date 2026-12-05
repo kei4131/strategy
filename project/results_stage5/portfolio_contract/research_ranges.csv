@@ -1,0 +1,7 @@
+﻿sample,series,start_requested,end_requested,first,last,valid,missing,internal_missing,missing_rate,max_gap,missing_dates,status
+index_total_with_treasury_wealth,cni_399606|csi_H20269|cb_gov_3_5,2010-06-01,2026-12-04,2010-06-01,2026-12-03,4008,2,1,0.0004987531172069825,1,2010-12-31|2026-12-04,descriptive_includes_early_index_history
+index_total_plus_signal_prewarm,cni_399006|csi_H30269|cni_399606|csi_H20269|cb_gov_3_5,2015-07-29,2026-12-04,2015-07-29,2026-12-03,2757,1,0,0.00036258158085569254,1,2026-12-04,reuse_5.3_prewarm_boundary
+etf_main_dual_vendor_and_frozen_nav,159915|512890|511010|511010_tencent|frozen_rotation_75,2019-01-18,2026-12-04,2019-01-18,2026-12-04,1908,2,2,0.0010471204188481676,1,2021-02-08|2021-10-22,actual_ledger_data_conditional_on_actions
+etf_backup_raw_and_frozen_nav,159915|512890|511520|511520_tencent|frozen_rotation_75,2022-10-25,2026-12-04,2022-10-25,2026-12-04,999,0,0,0.0,0,,shorter_and_action_review
+etf_main_primary_action_prefix,159915|512890|511010|511010_tencent|frozen_rotation_75,2019-01-18,2025-12-25,2019-01-18,2025-12-25,1681,2,2,0.0011883541295306002,1,2021-02-08|2021-10-22,conservative_prefix_before_first_unverified_primary_pay_terms
+etf_main_updated_primary_action_coverage,159915|512890|511010|511010_tencent|frozen_rotation_75,2019-01-18,2026-12-04,2019-01-18,2026-12-04,1908,2,2,0.0010471204188481676,1,2021-02-08|2021-10-22,announced_payment_terms_covered_account_availability_remains_assumption

@@ -1,0 +1,11 @@
+5.4.1-B reproducibility log (Asia/Shanghai)
+A baseline: 6bbcc82d985b5f737edc7b148acbc87ba426fa63
+Archived and verified remote before execution: 05a95a83f7367909fd30fa5f5c6440b8fa25d22a
+A: python -B -m stage5.portfolio_data --inputs <frozen A inputs> --output <isolated directory>
+A replay exited 0; all 43 rechecks were true (stage_a_recheck.csv).
+B: python -B -m portfolio_contract --output <empty B directory> --evidence <captured originals> --original-a-replay <isolated A result> --checkpoint 05a95a83f7367909fd30fa5f5c6440b8fa25d22a
+5.4.1-B audit: 43 A-stage checks; 2 issuer notices verified.
+Retried both SSE original PDFs with the delivered capture script; hashes matched. A CSRC lookup failed TLS; the SSE library served both original notices.
+Full unittest logs are in test_results.txt. Corrected the fixture clock and included the stage5 package import root in the final run.
+No complete historical allocation run or portfolio ranking was executed.
+Verified the delivered package with its documented module command, including automatic isolated A replay, identical derived file hashes and 20 passing delivered tests.

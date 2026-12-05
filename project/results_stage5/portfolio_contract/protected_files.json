@@ -1,0 +1,26 @@
+{
+  "baseline": "6bbcc82d985b5f737edc7b148acbc87ba426fa63",
+  "pre_execution_checkpoint": "05a95a83f7367909fd30fa5f5c6440b8fa25d22a",
+  "before_execution_worktree_clean": true,
+  "unchanged_baseline_paths": {
+    "project": 436,
+    "01-第一阶段": 6,
+    "02-第二阶段": 6,
+    "03-第三阶段": 7,
+    "04-第四阶段": 6,
+    "05-第五阶段/5.1-本金敏感性与交易约束": 5,
+    "05-第五阶段/5.2-长期有效性与经济机制": 4,
+    "05-第五阶段/5.3-长周期与执行方式": 7,
+    "研究档案/第四阶段结项路线.md": 1
+  },
+  "unchanged_original_a_phase_documents": 6,
+  "unchanged_project_paths": 436,
+  "method": "git diff against Stage A before and after publishing; all tracked artifacts unchanged.",
+  "frozen_manifest": "rotation-75-stage3-frozen-v1",
+  "tracked_protected_diff": [],
+  "new_directories": [
+    "05-第五阶段/5.4-整体资产组合/5.4.1-B",
+    "project/stage5/portfolio_contract",
+    "project/results_stage5/portfolio_contract"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": "5.4.1-B.v1",
+  "freeze_id": "rotation-75-stage3-frozen-v1",
+  "cutoff": "2026-12-04",
+  "a_commit": "6bbcc82d985b5f737edc7b148acbc87ba426fa63",
+  "front_checkpoint": "05a95a83f7367909fd30fa5f5c6440b8fa25d22a",
+  "module_sha256": {
+    "__init__.py": "406a0a5e0126a5369c24d781a806f8f973b6b6dbc0647f61748a8ce8143f6ab3",
+    "__main__.py": "33f871d0ffacda7cd739b397a0fa90ca73fce7bfa9f2f9320925d6c7ae164f16",
+    "audit.py": "133ea902705aa478b2c2950abb7c3380feea059791134d81f5dff87160d78790",
+    "calendar.py": "3d275addb191085bbe5e5ea2c67e485dd5e61512992a4bd3b5f57cecdb512677",
+    "capture_evidence.py": "adb1ff3346dcdb8a5d3e48f8372beec10795c6c8877f0eb55d70586912ea1fcb",
+    "demo.py": "a8be9a3a245cc1d87c4c7c397f39d0977f88b432973ba381bffad622b737abfa",
+    "evidence.py": "68a5cdb4c90168e6ad87a23d54ae3dfc47b51a5f416dc785869b4a45c2bea562",
+    "ledger.py": "db26bbee74553af02ff384d83eee66911e59748ad249212bbee3d0f1e62d07dc",
+    "schema.py": "697ee881e9c7e1d3bbcd85d60ec746a051be6dd8481353e61f9750dce24ba0ab"
+  },
+  "archived_a_manifest_sha256": "76028c9cf1b54bce99e113a0375ebfa9f5d73a687bf61dd9a800417ce90ec349",
+  "notice_retrieval_log_sha256": "4d8a570e15cb67d4d54fd80887dde8c8bbf3db94e561a4a34efe08da2df29fce",
+  "asset_notice_success": 2,
+  "a_rechecks": 43,
+  "runtime": {
+    "python": "3.12.0",
+    "pandas": "3.1.2"
+  },
+  "no_portfolio_returns": true,
+  "derived_sha256": {
+    "availability_demo.csv": "95e6108b3759613c06721376e084f4ff17822d99dbcac290ffefeb8448189730",
+    "bank_extra_observations.csv": "2c420dd3be92666112bbd494fe16e1381ce9f8266b1e22f531aaa3481aca1e2e",
+    "calendar_boundaries.csv": "64cc3783dad120693e6d83a391ed8bf4b740bb4a9ae8a472e53b146b41bee5d8",
+    "contract_examples.json": "0d5f23a496320caf77bdf8998d6b69d355c9ed63f2183c659b49d4eedb1fd293",
+    "example_consolidated_positions.csv": "0def9be386719882a2253d88f6ec9657eda2a99316a69b939ec2a08c510356e2",
+    "example_module_reconciliation.csv": "392c603914303aedc7896d1be4d18682d5e1063fe0cf64e6c67f3cbae985b540",
+    "example_portfolio_weights.csv": "7f904c241827756dc658c54ed4cde5d60395ee4b7b1897815a4acd74ff0bf238",
+    "field_dictionary.csv": "ec05fed668d3c2657ba9a1f5ddbae190861ca894edc52b3304ff155e9e3289da",
+    "notice_recheck.csv": "e38b463aa75f28bfaf896be677fbedcfb21bf51d3e18a540a586f1e5b024f3f1",
+    "research_ranges.csv": "294a0e83f5b148fec9b6cde36a20dca9644857f4a59ef46836bceeb32f45971b",
+    "stage_a_recheck.csv": "5b470fb3a0551b2f14589cc1272d462fa1b2dcef3f7a90127b9974b646842b49"
+  }
+}
