@@ -12,3 +12,5 @@
 - [补充研究报告](../../project/results_stage5/mechanism_supplement/5.2补充研究报告.md) · [结果与复跑入口](../../project/results_stage5/mechanism_supplement/README.md)
 
 初步研究与补充成果将一并提交 GPT 正式审查。
+
+[正式结项与后续规划](结项与后续规划.md)
