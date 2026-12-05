@@ -1,0 +1,30 @@
+{
+  "strategy": "rotation-75-stage3-frozen-v1",
+  "cutoff": "2026-12-04",
+  "results": {
+    "rotation_75": {
+      "cagr": 0.19861481082430954,
+      "mdd": -0.2823529671913543,
+      "ending_nav": 394767.793653027,
+      "execution_days": 4,
+      "legs": 8,
+      "max_nav_delta": 5.820766091346741e-11,
+      "additional_max_nav_error": 5.820766091346741e-11,
+      "additional_cagr": 0.19861481082430954,
+      "additional_ending_nav": 394767.793653027
+    },
+    "rotation_100": {
+      "cagr": 0.27533496791665035,
+      "mdd": -0.33719193427931293,
+      "ending_nav": 631778.5625799138,
+      "execution_days": 4,
+      "legs": 7,
+      "max_nav_delta": 0.0,
+      "additional_max_nav_error": 0.0,
+      "additional_cagr": 0.27533496791665035,
+      "additional_ending_nav": 631778.5625799138
+    }
+  },
+  "atol_nav": 1e-07,
+  "rtol_nav": 1e-10
+}
