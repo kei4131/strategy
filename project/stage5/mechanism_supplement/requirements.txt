@@ -1,0 +1,2 @@
+-r ../mechanism/requirements.txt
+arch>=7,<9
