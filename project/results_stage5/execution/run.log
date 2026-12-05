@@ -1,0 +1,5 @@
+2026-12-05 14:58:15,181 5.3.1/2 long history, static controls, rolling and signal cross-design
+2026-12-05 14:58:26,549 5.3.3 initial entry
+2026-12-05 14:58:47,493 5.3.4 execution design
+2026-12-05 14:59:20,724 5.3.5 fixed stress cases
+2026-12-05 14:59:26,962 Complete: {'rolling': 18656, 'initial': 68688, 'staged': 264, 'stress': 266, 'combined': 4}

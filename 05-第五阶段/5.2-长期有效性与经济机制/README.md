@@ -11,6 +11,6 @@
 - [原始任务](历史档案/5.2-B原始任务.md) · [GPT 初审登记](历史档案/5.2-GPT初步审查登记.md)
 - [补充研究报告](../../project/results_stage5/mechanism_supplement/5.2补充研究报告.md) · [结果与复跑入口](../../project/results_stage5/mechanism_supplement/README.md)
 
-初步研究与补充成果将一并提交 GPT 正式审查。
+原 5.2 与 5.2-B 已通过 GPT 综合审查。
 
 [正式结项与后续规划](结项与后续规划.md)

@@ -1,0 +1,15 @@
+﻿return_basis,direction,ordinal,price_target,total_target,price_fill,total_fill,target_gap_sessions,paired
+etf_matched,growth,1,2019-01-18,2019-01-18,2019-01-21,2019-01-21,0.0,True
+etf_matched,growth,2,2024-01-30,2023-05-04,2024-01-31,2023-05-05,-184.0,True
+etf_matched,dividend,1,2020-07-01,2021-01-08,2020-07-02,2021-01-11,130.0,True
+etf_matched,dividend,2,2026-05-12,,2026-05-13,,,False
+price,growth,1,2019-01-04,2017-07-20,2019-01-07,2017-07-21,-357.0,True
+price,growth,2,2024-01-30,2023-05-04,2024-01-31,2023-05-05,-184.0,True
+price,dividend,1,2015-08-10,2015-10-28,2015-08-11,2015-10-29,50.0,True
+price,dividend,2,2020-07-01,2021-01-08,2020-07-02,2021-01-11,130.0,True
+price,dividend,3,2026-05-12,,2026-05-13,,,False
+total,growth,1,2019-01-04,2017-07-20,2019-01-07,2017-07-21,-357.0,True
+total,growth,2,2024-01-30,2023-05-04,2024-01-31,2023-05-05,-184.0,True
+total,dividend,1,2015-08-10,2015-10-28,2015-08-11,2015-10-29,50.0,True
+total,dividend,2,2020-07-01,2021-01-08,2020-07-02,2021-01-11,130.0,True
+total,dividend,3,2026-05-12,,2026-05-13,,,False

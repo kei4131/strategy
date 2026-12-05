@@ -1,0 +1,122 @@
+{
+  "experiment_id": "rotation-stage5.3-2026-12-05-v1",
+  "preregistered_commit": "9562ef3e1136a501083a4b2b89305969f768882c",
+  "version": "rotation-75-stage3-frozen-v1",
+  "cutoff": "2026-12-04",
+  "seed": 20261205,
+  "entry": [
+    60,
+    120,
+    250,
+    500,
+    750,
+    1250
+  ],
+  "rolling_years": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "rolling_stride": 21,
+  "execution_days": [
+    1,
+    5,
+    10,
+    20,
+    40,
+    60
+  ],
+  "principals": [
+    1000,
+    1500,
+    5000,
+    10000,
+    100000
+  ],
+  "minimum_commissions": [
+    0,
+    1,
+    5
+  ],
+  "standard_commission_bp": 3,
+  "standard_slippage_bp": 2,
+  "stress_commission_bp": 65,
+  "lot_size": 100,
+  "annualization_sessions": 252,
+  "delay_sessions": [
+    1,
+    3,
+    5,
+    10,
+    20,
+    40
+  ],
+  "individual_case_counts": {
+    "rolling": 18656,
+    "initial": 68688,
+    "staged": 264,
+    "stress": 266,
+    "combined": 4
+  },
+  "elapsed_seconds_before_report": 69.466,
+  "censored_entry_rows": 17538,
+  "nonfill_step_rows": 5370,
+  "incomplete_notes": "Right-censored entry horizons lack terminal return metrics; nonfill steps retained. No historical overlapping targets.",
+  "source_code": {
+    "__init__.py": "897059147d77f05f6634680c14fcd04a26ee0d9374889ddb5c13ad663111aa3b",
+    "__main__.py": "e6a5b8a9b0f5bc30f863a0f88db0d1acf6a56ac41415d9dfd346748a63a015be",
+    "engine.py": "a7dbd6067022f8aec38b7ac743aef095a94262a87e07596c19f7db6188fe5001",
+    "history.py": "4110d8bd2a85e2f864e19c9717be4b7457b34c656c7e9b5e8ac79abb2bbbbf49",
+    "report.py": "4a3e84babcb860bf2417c447cf348cfd7c77ca40d0877b9092b19fdde40bce9f",
+    "run.py": "c3c8c3ef46cbaf5b73b56bc684f7cdba33b4ba16e9ace9f0f7a3a7bb4b12d3be",
+    "stresses.py": "2ed548da9d78e5c8fd12ece5a18c0cf15f491343781ce5ac1774bc24ff118d95"
+  },
+  "prior_data_and_code": {
+    "long_sources_sha256": {
+      "cni_399006.csv": "6dfcf2ad9937788138461e2b40511ae394a5695b2eafa07d783914d2ad3359ea",
+      "csi_H30269.csv": "1d430f9d0e872be0a56721f8da1fc2899594f32bd85b9c8d042ab9b48be8b050",
+      "cni_399606.csv": "40799daff722729ca695e445e04d62af4d1044acb40f08409a1232f6d3fbdc2a",
+      "csi_H20269.csv": "f710a138c5e267ab56d8abddd84c8eebdbb6267a1c6091fd6bf290af63cebd75",
+      "calendar_full.csv": "28e5cc9c00312a9f5722fe73519d7ded094751037a31732b06989bf67a4c7d4e"
+    },
+    "frozen_sources_sha256": {
+      "399006.csv": "12c16ca9fbe6ef2c6d93594cc970afba9cae24e3875173c67793c34632a34c4c",
+      "etf_159915_actions.csv": "cb86f56270a83dc72648999e78014710b8f81f80bdb9b253a7ed0a0ea9cb4ee5",
+      "etf_159915_raw.csv": "faf6284603e25f83fbc28dc444437b4a58701d68ed64922b7af693f28c1d3e66",
+      "etf_159915_tencent_supplement.csv": "77f2407686f65b4f54cbcbf04b87e6f907b86ef626cec288083fbd9cb3f35683",
+      "etf_512890_actions.csv": "acb8ea0bf40ef63055aaf01a7966603059e6351405ca413b76122e4d850abc6a",
+      "etf_512890_raw.csv": "495ea49679f3159d0a580bd5c2b97b432a6a2deac138dda17233f629c07d21c0",
+      "H30269.csv": "ee4c2f1d4f94bd97925ececaa709a6411cca401dc775e7749c89073db8989d0d",
+      "trading_calendar_sina.csv": "0dc4b45f8a29b05b58d397a9f9885bb6c9682dd3f0162950ba3a8d9aa6634e90"
+    },
+    "frozen_code_sha256": {
+      "src/config.py": "181303b60301a781fbb416ba2dcfebd2f71e8bd2fb059e09987e7cff71432a79",
+      "src/indicator.py": "86dc94f1bbe3304c94659592e549901f8229dd5810e3e5b77bf302d8b03ba38a",
+      "src/market_data.py": "f2f0a85d672fa687b0d047d6aac978c7d37faa08d3efd3fe5c1a4411dd3b8eb6",
+      "src/signal.py": "ba856b6e07fcf36193790fae832732c9160145f05b767b9d8e315043b4d4d12a",
+      "stage2/analysis.py": "46d9ce493039a35b0e1d15442f564007ed8dcf67b05b4dcb01677cf429c53b6f",
+      "stage2/engine.py": "9730883695650aaa3b8db2dbf8c631235acbccb96127841e0aa5c0f6fd77bd1b",
+      "tracker/research.py": "fef4d2f7cd122c6f4b592c9263038ed73648554292e73c94c45a7839665878fd"
+    },
+    "snapshot_id": "3695bc32381b4c9bbf4c0824208b2878",
+    "version": "rotation-75-stage3-frozen-v1",
+    "signal_parameters": {
+      "window": 1250,
+      "confirmation_days": 5,
+      "growth_all": 0.1,
+      "growth_recent": 0.15,
+      "dividend_all": 0.9,
+      "dividend_recent": 0.85,
+      "include_today": false
+    }
+  },
+  "python": "3.12.0",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.11.2"
+  }
+}
