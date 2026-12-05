@@ -1,0 +1,1182 @@
+[
+  {
+    "id": "tx_511010_test",
+    "requested_at_cst": "2026-12-05T15:41:17+08:00",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2024-01-01,2026-12-04,750,"
+    },
+    "http": 200,
+    "bytes": 49214,
+    "sha256": "161da2806e5c986cb51eacb9ad8a89974fef39558395ff152ba3f81e5233c5c2",
+    "content_type": "text/html; charset=UTF-8",
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2024-01-01%2C2026-12-04%2C750%2C",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "em_511010_raw",
+    "requested_at_cst": "2026-12-05T15:41:17+08:00",
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+    "params": {
+      "secid": "1.511010",
+      "klt": "101",
+      "fqt": "0",
+      "beg": "20130325",
+      "end": "20261204",
+      "lmt": "10000",
+      "fields1": "f1,f2,f3,f4,f5,f6",
+      "fields2": "f51,f52,f53,f54,f55,f56,f57"
+    },
+    "http": 200,
+    "bytes": 214194,
+    "sha256": "34bfab0be0dc2ea0b2f84fbf7416ba9bf639dce4680df459711306b63cb61c5c",
+    "content_type": "application/json; charset=UTF-8",
+    "resolved": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511010&klt=101&fqt=0&beg=20130325&end=20261204&lmt=10000&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "nav_511010",
+    "requested_at_cst": "2026-12-05T15:41:17+08:00",
+    "url": "https://fund.eastmoney.com/pingzhongdata/511010.js",
+    "params": {},
+    "http": 200,
+    "bytes": 517818,
+    "sha256": "b94e74fbbd07cb32cbeacdc21b4906661dff5162ed697342c4ef3c86e23dbf8e",
+    "content_type": "application/javascript",
+    "resolved": "https://fund.eastmoney.com/pingzhongdata/511010.js",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "nav_511520",
+    "requested_at_cst": "2026-12-05T15:41:17+08:00",
+    "url": "https://fund.eastmoney.com/pingzhongdata/511520.js",
+    "params": {},
+    "http": 200,
+    "bytes": 167339,
+    "sha256": "445e5f41488637217ff1c1d905b28c2761d2a5771aa506ca6389ae5aa0a05bde",
+    "content_type": "application/javascript",
+    "resolved": "https://fund.eastmoney.com/pingzhongdata/511520.js",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "nav_000015",
+    "requested_at_cst": "2026-12-05T15:41:17+08:00",
+    "url": "https://fund.eastmoney.com/pingzhongdata/000015.js",
+    "params": {},
+    "http": 200,
+    "bytes": 511969,
+    "sha256": "f993a6fb60ec789dc8b819d7e557b981e4dc5c5bac4b5a6573ef96433f8ec0e1",
+    "content_type": "application/javascript",
+    "resolved": "https://fund.eastmoney.com/pingzhongdata/000015.js",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "nav_161119",
+    "requested_at_cst": "2026-12-05T15:41:17+08:00",
+    "url": "https://fund.eastmoney.com/pingzhongdata/161119.js",
+    "params": {},
+    "http": 200,
+    "bytes": 526639,
+    "sha256": "fd0d0cd4820236966cc2a3112d3f8ecf372b37af02c09a25948e3ab2ed565b73",
+    "content_type": "application/javascript",
+    "resolved": "https://fund.eastmoney.com/pingzhongdata/161119.js",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "div_511010",
+    "requested_at_cst": "2026-12-05T15:41:17+08:00",
+    "url": "https://fundf10.eastmoney.com/fhsp_511010.html",
+    "params": {},
+    "http": 200,
+    "bytes": 44670,
+    "sha256": "09bb8be6ccc9f35b9dd747ead65523c3b29393bdd5d3c0ded1c077f5538427f1",
+    "content_type": "text/html; charset=utf-8",
+    "resolved": "https://fundf10.eastmoney.com/fhsp_511010.html",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "div_511520",
+    "requested_at_cst": "2026-12-05T15:41:18+08:00",
+    "url": "https://fundf10.eastmoney.com/fhsp_511520.html",
+    "params": {},
+    "http": 200,
+    "bytes": 43937,
+    "sha256": "6376dab938cb4bb61dfeca44a9d9e84f68e4102ebcc1f33c69daf5774d3bf964",
+    "content_type": "text/html; charset=utf-8",
+    "resolved": "https://fundf10.eastmoney.com/fhsp_511520.html",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "div_000015",
+    "requested_at_cst": "2026-12-05T15:41:18+08:00",
+    "url": "https://fundf10.eastmoney.com/fhsp_000015.html",
+    "params": {},
+    "http": 200,
+    "bytes": 45064,
+    "sha256": "7ea8afc8bb573d1e9def292517a594110e4672f743ecf854080caabbc651b2b3",
+    "content_type": "text/html; charset=utf-8",
+    "resolved": "https://fundf10.eastmoney.com/fhsp_000015.html",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "div_161119",
+    "requested_at_cst": "2026-12-05T15:41:18+08:00",
+    "url": "https://fundf10.eastmoney.com/fhsp_161119.html",
+    "params": {},
+    "http": 200,
+    "bytes": 44300,
+    "sha256": "0ed1c887073b4668ca3c031f81cb5e9ddfc34171fbe7cb61553ff3f0e4eb7192",
+    "content_type": "text/html; charset=utf-8",
+    "resolved": "https://fundf10.eastmoney.com/fhsp_161119.html",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "index_H00140",
+    "requested_at_cst": "2026-12-05T15:41:18+08:00",
+    "url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H00140_Index_Performance.xlsx",
+    "params": {},
+    "http": 404,
+    "bytes": 201426,
+    "sha256": "88258996553c1ba790ed40754facb68d3ee778047128a71a390910eeb32a9393",
+    "content_type": "image/jpeg",
+    "resolved": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H00140_Index_Performance.xlsx",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "index_H11006",
+    "requested_at_cst": "2026-12-05T15:41:18+08:00",
+    "url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H11006_Index_Performance.xlsx",
+    "params": {},
+    "http": 404,
+    "bytes": 201426,
+    "sha256": "88258996553c1ba790ed40754facb68d3ee778047128a71a390910eeb32a9393",
+    "content_type": "image/jpeg",
+    "resolved": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H11006_Index_Performance.xlsx",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "china_bond_tree",
+    "requested_at_cst": "2026-12-05T15:41:18+08:00",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/single_index_query",
+    "params": {},
+    "http": 200,
+    "bytes": 93212,
+    "sha256": "af8271edc80984be9bce9454b7e55933375615ff44fd285de38e130b599a62f8",
+    "content_type": "text/html;charset=UTF-8",
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/single_index_query",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "akshare_cbond",
+    "requested_at_cst": "2026-12-05T15:41:18+08:00",
+    "url": "https://raw.githubusercontent.com/akfamily/akshare/main/akshare/bond/bond_cbond.py",
+    "params": {},
+    "http": 200,
+    "bytes": 12698,
+    "sha256": "979a66a4f1ccac72ce537d119ce5ae698a13235c8a26b48d5a57a95e8213e0c5",
+    "content_type": "text/plain; charset=utf-8",
+    "resolved": "https://raw.githubusercontent.com/akfamily/akshare/main/akshare/bond/bond_cbond.py",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "index_H00140_csi",
+    "requested_at_cst": "2026-12-05T15:41:19+08:00",
+    "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf",
+    "params": {
+      "indexCode": "H00140",
+      "startDate": "2010-01-01",
+      "endDate": "2026-12-04"
+    },
+    "http": 200,
+    "bytes": 1553816,
+    "sha256": "a9f4c1daed911d4bccedb9a72a927e4b760ce8bc400717bc1c5fc8c6fb2a5b10",
+    "content_type": "application/json;charset=UTF-8",
+    "resolved": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00140&startDate=2010-01-01&endDate=2026-12-04",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "fund_company_000015",
+    "requested_at_cst": "2026-12-05T15:41:19+08:00",
+    "url": "https://m.chinaamc.com/fund/000015/index.shtml",
+    "params": {},
+    "http": 200,
+    "bytes": 19855,
+    "sha256": "860dd6623c8c6b932e34836e606354637696c3923a3a26aa5906d12b201161e0",
+    "content_type": "text/html",
+    "resolved": "https://m.chinaamc.com/fund/000015/index.shtml",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "fund_company_511010",
+    "requested_at_cst": "2026-12-05T15:41:19+08:00",
+    "url": "https://www.gtfund.com/product/productlist/zhishu/511010/index.html",
+    "params": {},
+    "http": 200,
+    "bytes": 28471,
+    "sha256": "2745c426a487eed90b4edcca2671da9466c66d2961fde78caa6babc28fb41613",
+    "content_type": "text/html",
+    "resolved": "https://www.gtfund.com/product/productlist/zhishu/511010/index.html",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "em_511010_raw",
+    "method": "GET",
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+    "params": {
+      "secid": "1.511010",
+      "klt": "101",
+      "fqt": "0",
+      "beg": "20130101",
+      "end": "20261204",
+      "lmt": "10000",
+      "fields1": "f1,f2,f3,f4,f5,f6",
+      "fields2": "f51,f52,f53,f54,f55,f56,f57"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511010&klt=101&fqt=0&beg=20130101&end=20261204&lmt=10000&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+    "bytes": 214194,
+    "sha256": "b11e7313a0b0197ee9c5c94d4a7d72862ce0b38402676036231877133006a76c",
+    "content_type": "application/json; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "em_511010_hfq",
+    "method": "GET",
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+    "params": {
+      "secid": "1.511010",
+      "klt": "101",
+      "fqt": "2",
+      "beg": "20130101",
+      "end": "20261204",
+      "lmt": "10000",
+      "fields1": "f1,f2,f3,f4,f5,f6",
+      "fields2": "f51,f52,f53,f54,f55,f56,f57"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511010&klt=101&fqt=2&beg=20130101&end=20261204&lmt=10000&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+    "bytes": 214345,
+    "sha256": "b4a95880f14b32285c20a958a72c668739b842c6fe6685cae1b189a951b820c1",
+    "content_type": "application/json; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_raw_2013",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2013-01-01,2014-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2013-01-01%2C2014-12-31%2C620%2C",
+    "bytes": 29466,
+    "sha256": "0d6c0f631759d1eea2f6a551328e89c45576282c95da4885f1468d41dbb8356d",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_hfq_2013",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2013-01-01,2014-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2013-01-01%2C2014-12-31%2C620%2Chfq",
+    "bytes": 29652,
+    "sha256": "39779fe8bd6cc2640dcb4b4d8d1994af3fcb19002b4f718128a8f5619c8e59c2",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_raw_2015",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2015-01-01,2016-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2015-01-01%2C2016-12-31%2C620%2C",
+    "bytes": 34268,
+    "sha256": "fe96a4ff2ff029fc41833594c6f26e9fe6d66596c5d00cf953675fba9b998755",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_hfq_2015",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2015-01-01,2016-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2015-01-01%2C2016-12-31%2C620%2Chfq",
+    "bytes": 34303,
+    "sha256": "7c57d2fb9f57454c4f2b7966b42924bcee928a18c537d72f7a0cd839657cd42d",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_raw_2017",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2017-01-01,2018-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2017-01-01%2C2018-12-31%2C620%2C",
+    "bytes": 34090,
+    "sha256": "2bb696fd2c8fff615cd59533bf914792fefa9943e56c909954834ea9c45ad24b",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_hfq_2017",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2017-01-01,2018-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:45+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2017-01-01%2C2018-12-31%2C620%2Chfq",
+    "bytes": 34125,
+    "sha256": "528e5f3a4254e3b00033c48715278da9bd5de077c17c1aa230b2156c9ecae509",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_raw_2019",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2019-01-01,2020-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2019-01-01%2C2020-12-31%2C620%2C",
+    "bytes": 33880,
+    "sha256": "8abe33427aae0cd7e53dd6e217532296419d62d7d7b3ac3cf4f4d0a3bd3e7d4c",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_hfq_2019",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2019-01-01,2020-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2019-01-01%2C2020-12-31%2C620%2Chfq",
+    "bytes": 33915,
+    "sha256": "4af095ffa8d07a809fe88d8cd4dd0ffc9f041c14b934cb0b1b6fff42070b947d",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_raw_2021",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2021-01-01,2022-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2021-01-01%2C2022-12-31%2C620%2C",
+    "bytes": 33786,
+    "sha256": "0906329d59c63466f85a08fa51a911bd09c888fda2fe00ed68949d18e6346849",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_hfq_2021",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2021-01-01,2022-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2021-01-01%2C2022-12-31%2C620%2Chfq",
+    "bytes": 33821,
+    "sha256": "fdb70727e084c80892fb13e259ac19f2c4f322c9558b783ab75e2d882076585c",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_raw_2023",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2023-01-01,2024-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2023-01-01%2C2024-12-31%2C620%2C",
+    "bytes": 34036,
+    "sha256": "bc55b603d52189898ce849182fc1ffa4bdd57f9719b9b60d300f0efc7b68e62e",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_hfq_2023",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2023-01-01,2024-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2023-01-01%2C2024-12-31%2C620%2Chfq",
+    "bytes": 34071,
+    "sha256": "aa2f8b348e279522a84478295c6124cee282c62eee47b38cfb4b5106114a1167",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_raw_2025",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2025-01-01,2026-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2025-01-01%2C2026-12-31%2C620%2C",
+    "bytes": 33005,
+    "sha256": "1f4d03e7ad58c16401a4bc4321c0f450d5114105ba2f2ac322b731daccaf38e7",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511010_hfq_2025",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511010,day,2025-01-01,2026-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:46+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511010%2Cday%2C2025-01-01%2C2026-12-31%2C620%2Chfq",
+    "bytes": 33040,
+    "sha256": "ea3d986a8e0f8a5bee9e1d0ffe9d1be55e06b8afe30e16fa55080456c25dd99c",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "em_511520_raw",
+    "method": "GET",
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+    "params": {
+      "secid": "1.511520",
+      "klt": "101",
+      "fqt": "0",
+      "beg": "20220101",
+      "end": "20261204",
+      "lmt": "10000",
+      "fields1": "f1,f2,f3,f4,f5,f6",
+      "fields2": "f51,f52,f53,f54,f55,f56,f57"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511520&klt=101&fqt=0&beg=20220101&end=20261204&lmt=10000&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+    "bytes": 66827,
+    "sha256": "892467e2b5f2bb9d94bb5f77e2a62d1ede5b13f824ac8e6f6a00518e0271fac2",
+    "content_type": "application/json; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "em_511520_hfq",
+    "method": "GET",
+    "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get",
+    "params": {
+      "secid": "1.511520",
+      "klt": "101",
+      "fqt": "2",
+      "beg": "20220101",
+      "end": "20261204",
+      "lmt": "10000",
+      "fields1": "f1,f2,f3,f4,f5,f6",
+      "fields2": "f51,f52,f53,f54,f55,f56,f57"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.511520&klt=101&fqt=2&beg=20220101&end=20261204&lmt=10000&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57",
+    "bytes": 59155,
+    "sha256": "43cc67611f82dc76b2037085c94000bad8e28cea436b0d4cf9c6d68f2dc14fe6",
+    "content_type": "application/json; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511520_raw_2022",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511520,day,2022-01-01,2023-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511520%2Cday%2C2022-01-01%2C2023-12-31%2C620%2C",
+    "bytes": 21079,
+    "sha256": "8166cb81d6ef28564e628a36ccd1c1562974cc9825ff7b4c347277716d8c3c57",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511520_hfq_2022",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511520,day,2022-01-01,2023-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511520%2Cday%2C2022-01-01%2C2023-12-31%2C620%2Chfq",
+    "bytes": 19106,
+    "sha256": "36cb45c58293428563dbf015493ba125d0cfa031662682256fe1d8578f8fbb87",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511520_raw_2024",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511520,day,2024-01-01,2025-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511520%2Cday%2C2024-01-01%2C2025-12-31%2C620%2C",
+    "bytes": 34644,
+    "sha256": "8fc0f75d5da8e2b8e967b1b26a6399cdf69a2c45b237b6870d9c43c6c636899e",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511520_hfq_2024",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511520,day,2024-01-01,2025-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511520%2Cday%2C2024-01-01%2C2025-12-31%2C620%2Chfq",
+    "bytes": 30799,
+    "sha256": "5a7b213cd55233e40e343a25c391cbd8cc36010fa6bbdc6be31f3587ec92a5d6",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511520_raw_2026",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511520,day,2026-01-01,2026-12-31,620,"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511520%2Cday%2C2026-01-01%2C2026-12-31%2C620%2C",
+    "bytes": 16762,
+    "sha256": "34bd3535900aa1f32c579d10b80481bccc4d36d64a257aa615f3d27c956035d1",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "tx_511520_hfq_2026",
+    "method": "GET",
+    "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "params": {
+      "param": "sh511520,day,2026-01-01,2026-12-31,620,hfq"
+    },
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh511520%2Cday%2C2026-01-01%2C2026-12-31%2C620%2Chfq",
+    "bytes": 15013,
+    "sha256": "87d6b4518caf9119c1989cd6f5a23d89896b994649d0fae3dc2960dd1f2e2401",
+    "content_type": "text/html; charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "div_159915",
+    "method": "GET",
+    "url": "https://fundf10.eastmoney.com/fhsp_159915.html",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://fundf10.eastmoney.com/fhsp_159915.html",
+    "bytes": 43953,
+    "sha256": "2905b9f247cdffcf8cd4fdf493a0aea902a892034695f80bedb280e2978fda3b",
+    "content_type": "text/html; charset=utf-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "div_512890",
+    "method": "GET",
+    "url": "https://fundf10.eastmoney.com/fhsp_512890.html",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:47+08:00",
+    "http": 200,
+    "resolved": "https://fundf10.eastmoney.com/fhsp_512890.html",
+    "bytes": 43921,
+    "sha256": "961ff8be5bc598dcc15b331126cbe8614e5504dc2adc4745003f3031048c8680",
+    "content_type": "text/html; charset=utf-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "cb_gov_3_5",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "03",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:48+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=03&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155239,
+    "sha256": "3c4a1d411e3f32d21aac81e2f37b77524f2284991c9aa312182e850ebc344396",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "cb_gov_3_5_query",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "03",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:48+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=03&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155239,
+    "sha256": "3c4a1d411e3f32d21aac81e2f37b77524f2284991c9aa312182e850ebc344396",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "cb_gov_5_7",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "04",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:48+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=04&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155190,
+    "sha256": "13e37f8caa9a8eedc0a9144a9075236addec78daff3052bf90e5cf2c4cd17c43",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "cb_gov_5_7_query",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "04",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:48+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=04&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155190,
+    "sha256": "13e37f8caa9a8eedc0a9144a9075236addec78daff3052bf90e5cf2c4cd17c43",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "cb_gov_total",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "00",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:48+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=00&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155116,
+    "sha256": "f60db157b0a99d1f3b0798bc300c0425b7263c18bfba987b624a61e4b9a50f56",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "cb_gov_total_query",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "00",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:48+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=00&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155116,
+    "sha256": "f60db157b0a99d1f3b0798bc300c0425b7263c18bfba987b624a61e4b9a50f56",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "cb_gov_3_5_duration",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "03",
+      "ltcslx": "",
+      "zslxt": "PJXJLFJQ",
+      "zslxt1": "PJXJLFJQ",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:49+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=03&ltcslx=&zslxt=PJXJLFJQ&zslxt1=PJXJLFJQ&lx=1&locale=zh_CN",
+    "bytes": 142766,
+    "sha256": "35c96d2c7c3f726246b7245f2c283a240e6f0e287e09b28814e7d98d5e71a2dd",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "cb_gov_3_5_duration_query",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery",
+    "params": {
+      "indexid": "2c9081e50e8767dc010e879acb220021",
+      "qxlxt": "03",
+      "ltcslx": "",
+      "zslxt": "PJXJLFJQ",
+      "zslxt1": "PJXJLFJQ",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:49+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery?indexid=2c9081e50e8767dc010e879acb220021&qxlxt=03&ltcslx=&zslxt=PJXJLFJQ&zslxt1=PJXJLFJQ&lx=1&locale=zh_CN",
+    "bytes": 142766,
+    "sha256": "35c96d2c7c3f726246b7245f2c283a240e6f0e287e09b28814e7d98d5e71a2dd",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "cb_broad_wealth",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult",
+    "params": {
+      "indexid": "8a8b2ca0332abed20134ea76d8885831",
+      "qxlxt": "00",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:49+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult?indexid=8a8b2ca0332abed20134ea76d8885831&qxlxt=00&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155192,
+    "sha256": "6410a069668d37a4f64ac176eba844750fbb513e112a271cb8f2eb714d61df57",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "cb_broad_wealth_query",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery",
+    "params": {
+      "indexid": "8a8b2ca0332abed20134ea76d8885831",
+      "qxlxt": "00",
+      "ltcslx": "",
+      "zslxt": "CFZS",
+      "zslxt1": "CFZS",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery?indexid=8a8b2ca0332abed20134ea76d8885831&qxlxt=00&ltcslx=&zslxt=CFZS&zslxt1=CFZS&lx=1&locale=zh_CN",
+    "bytes": 155192,
+    "sha256": "6410a069668d37a4f64ac176eba844750fbb513e112a271cb8f2eb714d61df57",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "cb_broad_duration",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult",
+    "params": {
+      "indexid": "8a8b2ca0332abed20134ea76d8885831",
+      "qxlxt": "00",
+      "ltcslx": "",
+      "zslxt": "PJXJLFJQ",
+      "zslxt1": "PJXJLFJQ",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQueryResult?indexid=8a8b2ca0332abed20134ea76d8885831&qxlxt=00&ltcslx=&zslxt=PJXJLFJQ&zslxt1=PJXJLFJQ&lx=1&locale=zh_CN",
+    "bytes": 142743,
+    "sha256": "4c00dd9349abf6e0415f1b0258684d9843b34ce41d12b108f085ff7bbb35a402",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "cb_broad_duration_query",
+    "method": "POST",
+    "url": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery",
+    "params": {
+      "indexid": "8a8b2ca0332abed20134ea76d8885831",
+      "qxlxt": "00",
+      "ltcslx": "",
+      "zslxt": "PJXJLFJQ",
+      "zslxt1": "PJXJLFJQ",
+      "lx": "1",
+      "locale": "zh_CN"
+    },
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "http": 200,
+    "resolved": "https://yield.chinabond.com.cn/cbweb-mn/indices/singleIndexQuery?indexid=8a8b2ca0332abed20134ea76d8885831&qxlxt=00&ltcslx=&zslxt=PJXJLFJQ&zslxt1=PJXJLFJQ&lx=1&locale=zh_CN",
+    "bytes": 142743,
+    "sha256": "4c00dd9349abf6e0415f1b0258684d9843b34ce41d12b108f085ff7bbb35a402",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_profile",
+    "method": "GET",
+    "url": "https://e.gtfund.com/etrade/Jijin/view/id/511010",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "error": "HTTPSConnectionPool(host='e.gtfund.com', port=443): Max retries exceeded with url: /etrade/Jijin/view/id/511010 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_annual",
+    "method": "GET",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-30/511010_20260330_8BME.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-30/511010_20260330_8BME.pdf",
+    "bytes": 540710,
+    "sha256": "83d9f8ef6c23c2d886b1bcc6cbf9a5f2475fc30e3106cc6899854345c2a64f10",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_202606",
+    "method": "GET",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-06-22/511010_20260622_0EYP.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-06-22/511010_20260622_0EYP.pdf",
+    "bytes": 124047,
+    "sha256": "82418fe2913770fd1ab6211869dbc8a83683e73490fcdb277c9c3be226a992a9",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_202603",
+    "method": "GET",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-20/511010_20260320_Y87H.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-20/511010_20260320_Y87H.pdf",
+    "bytes": 122727,
+    "sha256": "a45a301dd556b3b1f36bad19abf952e7490110fda539a1d716cadb903bd22656",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_initial",
+    "method": "GET",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2023-11-21/511010_20231121_L8PI.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:50+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2023-11-21/511010_20231121_L8PI.pdf",
+    "bytes": 957602,
+    "sha256": "c20ef7f636ba66e4ff7e5b4450d9ec4fd6a678bcd3e5b974c7f5f521d7a656c5",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511520_profile",
+    "method": "GET",
+    "url": "https://www.fullgoal.com.cn/wbs-file/fund_report/20260323/CN_50100000_511520_FA010080_20260003.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:51+08:00",
+    "http": 200,
+    "resolved": "https://www.fullgoal.com.cn/wbs-file/fund_report/20260323/CN_50100000_511520_FA010080_20260003.pdf",
+    "bytes": 242514,
+    "sha256": "191ebd995d25c86df96f909e7edd9c6e574b6f013029c44a6318fb1485c1a8a4",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_000015_profile",
+    "method": "GET",
+    "url": "https://www.chinaamc.com/upload/resources/file/2026/05/29/6d2e3e01e9a840be91746f3446cae784.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:51+08:00",
+    "http": 200,
+    "resolved": "https://www.chinaamc.com/upload/resources/file/2026/05/29/6d2e3e01e9a840be91746f3446cae784.pdf",
+    "bytes": 179149,
+    "sha256": "dd6b55c3d90032aaae15c39733100bd4c51eab4261faae7ed3ef6f77a63ada95",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_161119_profile",
+    "method": "GET",
+    "url": "https://www.efunds.com.cn/Mobile/fund/161119.shtml",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:51+08:00",
+    "http": 200,
+    "resolved": "https://www.efunds.com.cn/Mobile/fund/161119.shtml",
+    "bytes": 335904,
+    "sha256": "f814e6a598770a871b4862254938be0f523d9e31ced7131225c9c7f368b2926a",
+    "content_type": "text/html",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_159915_profile",
+    "method": "GET",
+    "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-02-12/276d17d3-5693-4a40-adec-4fe427042688.PDF",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:51+08:00",
+    "http": 200,
+    "resolved": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-02-12/276d17d3-5693-4a40-adec-4fe427042688.PDF",
+    "bytes": 839703,
+    "sha256": "1e04722d8e711ff5a0a83b2ffb4b6a47c07c9079c8b63740a73783951716fd63",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_512890_annual",
+    "method": "GET",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/512890_20260331_5BME.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:51+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-03-31/512890_20260331_5BME.pdf",
+    "bytes": 2158463,
+    "sha256": "2e8cf7fbcf9f89a355471913dc10ec8a17c4f4c700406e77e3191f3fe13e3b0f",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_H00140_factsheet",
+    "method": "GET",
+    "url": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H00140factsheet.pdf",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:52+08:00",
+    "http": 200,
+    "resolved": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H00140factsheet.pdf",
+    "bytes": 414891,
+    "sha256": "2966d81495959e76f2e85917d8ca84e5214ea63c78ea130413c9d48584e88b4f",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_cb_methods",
+    "method": "GET",
+    "url": "https://indices.chinabond.com.cn/cbweb-mn/int/int_yield_zs_doc",
+    "params": {},
+    "requested_at_cst": "2026-12-05T15:42:52+08:00",
+    "http": 200,
+    "resolved": "https://indices.chinabond.com.cn/cbweb-mn/int/int_yield_zs_doc",
+    "bytes": 26455,
+    "sha256": "90e3963e95b90254fb4d4e7e0e28ae31c22376fc382567d5e869ac1d3a0e7e1d",
+    "content_type": "text/html;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_201306",
+    "url": "https://static.cninfo.com.cn/finalpage/2013-05-28/62530479.PDF",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:36+08:00",
+    "http": 200,
+    "resolved": "https://static.cninfo.com.cn/finalpage/2013-05-28/62530479.PDF",
+    "bytes": 57339,
+    "sha256": "f86486383f91e2821591c17a10f7413bbd859ac008e5de4d79cff39e7bd4d85a",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_201510",
+    "url": "https://static.cninfo.com.cn/finalpage/2015-09-25/1201638076.PDF",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:36+08:00",
+    "http": 200,
+    "resolved": "https://static.cninfo.com.cn/finalpage/2015-09-25/1201638076.PDF",
+    "bytes": 89049,
+    "sha256": "f8bb0b570250b9a1f391c0891eab4419cfb161426dde2f7eb941ff6737059abf",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_202509",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-09-18/511010_20250918_FU3S.pdf",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:36+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-09-18/511010_20250918_FU3S.pdf",
+    "bytes": 123142,
+    "sha256": "ddfaac7c7097b0a15666d6e6787553be48613468e221564bccabfceceb5d0d02",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_202512",
+    "url": "https://eid.csrc.gov.cn/fund/disclose/instance_show_pdf_id.do",
+    "params": {
+      "instanceid": "1405393"
+    },
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:36+08:00",
+    "error": "HTTPSConnectionPool(host='eid.csrc.gov.cn', port=443): Max retries exceeded with url: /fund/disclose/instance_show_pdf_id.do?instanceid=1405393 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000)')))",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_202609",
+    "url": "https://eid.csrc.gov.cn/fund/disclose/instance_show_pdf_id.do",
+    "params": {
+      "instanceid": "1578624"
+    },
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:36+08:00",
+    "error": "HTTPSConnectionPool(host='eid.csrc.gov.cn', port=443): Max retries exceeded with url: /fund/disclose/instance_show_pdf_id.do?instanceid=1578624 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000)')))",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_factsheet",
+    "url": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-09-30/511010_20250930_WRH7.pdf",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:36+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-09-30/511010_20250930_WRH7.pdf",
+    "bytes": 496973,
+    "sha256": "f1a32896c6e572d543565deb9ac4d58fbab5b4050b1e8edc3305a95f726fc861",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_fees",
+    "url": "https://pdf.dfcfw.com/pdf/H2_AN202609201829671538_1.pdf",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:37+08:00",
+    "http": 200,
+    "resolved": "https://pdf.dfcfw.com/pdf/H2_AN202609201829671538_1.pdf",
+    "bytes": 989,
+    "sha256": "7ad36b1d5298077ee7da6de5d1f9d53c9a3af5c78033693c410670da995660bb",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_511010_turnover",
+    "url": "https://www.sse.com.cn/assortment/fund/list/etfinfo/turnover/index.shtml?FUNDID=511010",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:37+08:00",
+    "http": 200,
+    "resolved": "https://www.sse.com.cn/assortment/fund/list/etfinfo/turnover/index.shtml?FUNDID=511010",
+    "bytes": 28918,
+    "sha256": "3843f893c6628ccf1bef112d4a9120cdb4ec284c1aa519272db50811935944e6",
+    "content_type": "text/html",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "index_H00140_tail",
+    "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf",
+    "params": {
+      "indexCode": "H00140",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-04"
+    },
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:37+08:00",
+    "http": 200,
+    "resolved": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H00140&startDate=2026-01-01&endDate=2026-12-04",
+    "bytes": 55,
+    "sha256": "8309cff714d5f872cea03bfa413b0270b30b5db6545e99d9dd2b59bc489344eb",
+    "content_type": "application/json;charset=UTF-8",
+    "evidence_status": "snapshot"
+  },
+  {
+    "id": "docs_cb_index",
+    "url": "https://indices.chinabond.com.cn/cbweb-mn/indices/single_index_query?locale=zh_CN",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:37+08:00",
+    "http": 200,
+    "resolved": "https://indices.chinabond.com.cn/cbweb-mn/indices/single_index_query?locale=zh_CN",
+    "bytes": 93246,
+    "sha256": "438339fe8df2dd13f5dde8f02ed173078ef0272f07b64d18f1c2313996ef9401",
+    "content_type": "text/html;charset=UTF-8",
+    "evidence_status": "reference_or_attempt"
+  },
+  {
+    "id": "docs_growth_method",
+    "url": "https://www.cnindex.com.cn/zh_information/notices_news/2026/202611/P020261106683336733126.pdf?act_menu=2",
+    "params": {},
+    "method": "GET",
+    "requested_at_cst": "2026-12-05T15:44:37+08:00",
+    "http": 200,
+    "resolved": "https://www.cnindex.com.cn/zh_information/notices_news/2026/202611/P020261106683336733126.pdf?act_menu=2",
+    "bytes": 122991,
+    "sha256": "0dc56d90b26284169bc34477741079d843ea27c05466df17ab5604a469c12cac",
+    "content_type": "application/pdf",
+    "evidence_status": "reference_or_attempt"
+  }
+]

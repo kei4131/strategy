@@ -1,0 +1,175 @@
+===== 5.4.1 data checks =====
+test_coverage_keeps_duplicate_and_gap_audit (test_portfolio_data.PortfolioDataTest.test_coverage_keeps_duplicate_and_gap_audit) ... ok
+test_dividend_and_split_per_old_share (test_portfolio_data.PortfolioDataTest.test_dividend_and_split_per_old_share) ... ok
+test_events_without_ex_date_quote_are_rejected (test_portfolio_data.PortfolioDataTest.test_events_without_ex_date_quote_are_rejected) ... ok
+test_exchange_vendor_check_keeps_close_differences (test_portfolio_data.PortfolioDataTest.test_exchange_vendor_check_keeps_close_differences) ... ok
+test_frozen_input_bundle_real_observations (test_portfolio_data.PortfolioDataTest.test_frozen_input_bundle_real_observations) ... ok
+test_future_prices_and_cash_actions_do_not_change_past_returns (test_portfolio_data.PortfolioDataTest.test_future_prices_and_cash_actions_do_not_change_past_returns) ... ok
+test_joint_calendar_uses_intersection (test_portfolio_data.PortfolioDataTest.test_joint_calendar_uses_intersection) ... ok
+test_later_actual_open_is_required (test_portfolio_data.PortfolioDataTest.test_later_actual_open_is_required) ... ok
+test_ohlc_and_zero_volume_never_enter_trade_set (test_portfolio_data.PortfolioDataTest.test_ohlc_and_zero_volume_never_enter_trade_set) ... ok
+test_raw_quote_gap_not_made_into_a_daily_return (test_portfolio_data.PortfolioDataTest.test_raw_quote_gap_not_made_into_a_daily_return) ... ok
+test_validation_rejects_timezone_duplicates_and_instant (test_portfolio_data.PortfolioDataTest.test_validation_rejects_timezone_duplicates_and_instant) ... ok
+test_vendor_timestamps_use_shanghai_dates (test_portfolio_data.PortfolioDataTest.test_vendor_timestamps_use_shanghai_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.114s
+
+OK
+===== tests =====
+test_etf_execution_next_open_and_cost_on_both_legs (test_rotation.RotationTests.test_etf_execution_next_open_and_cost_on_both_legs) ... ok
+test_exact_window_excludes_today_and_skips_invalid_ratios (test_rotation.RotationTests.test_exact_window_excludes_today_and_skips_invalid_ratios) ... ok
+test_signal_confirmation_month_cap_and_no_repeated_targets (test_rotation.RotationTests.test_signal_confirmation_month_cap_and_no_repeated_targets) ... ok
+test_split_and_ex_open_cash_reinvestment (test_rotation.RotationTests.test_split_and_ex_open_cash_reinvestment) ... ok
+test_suspension_and_actual_calendar_month_cap (test_rotation.RotationTests.test_suspension_and_actual_calendar_month_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.090s
+
+OK
+===== stage2/tests =====
+test_drawdown_peak_and_underwater_duration (test_stage2.StageTwoTests.test_drawdown_peak_and_underwater_duration) ... ok
+test_equal_hold_drifts_without_rebalancing (test_stage2.StageTwoTests.test_equal_hold_drifts_without_rebalancing) ... ok
+test_halt_and_both_month_limits (test_stage2.StageTwoTests.test_halt_and_both_month_limits) ... ok
+test_net_trade_and_commission_match_target (test_stage2.StageTwoTests.test_net_trade_and_commission_match_target) ... ok
+test_raw_shares_for_split_and_dividend (test_stage2.StageTwoTests.test_raw_shares_for_split_and_dividend) ... ok
+test_reject_invalid_same_day_or_halt_fill (test_stage2.StageTwoTests.test_reject_invalid_same_day_or_halt_fill) ... ok
+test_stage_attribution_keeps_overnight_with_old_holdings (test_stage2.StageTwoTests.test_stage_attribution_keeps_overnight_with_old_holdings) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.090s
+
+OK
+===== tracker/tests =====
+test_five_pages_and_each_plot_render (test_dashboard.DashboardTests.test_five_pages_and_each_plot_render) ... 2026-12-05 15:52:46.435 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_interval_filter_updates_comparison (test_dashboard.DashboardTests.test_interval_filter_updates_comparison) ... 2026-12-05 15:52:47.912 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_update_button_activates_snapshot_and_refreshes_calculations (test_dashboard.DashboardTests.test_update_button_activates_snapshot_and_refreshes_calculations) ... 2026-12-05 15:52:48.472 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_update_button_reports_error_and_other_pages_still_render (test_dashboard.DashboardTests.test_update_button_reports_error_and_other_pages_still_render) ... 2026-12-05 15:52:49.682 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_all_five_historical_experiments_match_stage_two (test_tracker.TrackerTests.test_all_five_historical_experiments_match_stage_two) ... ok
+test_append_and_recompute_without_mutating_originals_or_overrunning_calendar (test_tracker.TrackerTests.test_append_and_recompute_without_mutating_originals_or_overrunning_calendar) ... ok
+test_busy_update_does_not_publish (test_tracker.TrackerTests.test_busy_update_does_not_publish) ... ok
+test_comparison_range_preserves_previous_positions (test_tracker.TrackerTests.test_comparison_range_preserves_previous_positions) ... ok
+test_existing_incremented_snapshot_remains_usable_offline (test_tracker.TrackerTests.test_existing_incremented_snapshot_remains_usable_offline) ... ok
+test_only_closed_daily_bars_are_eligible (test_tracker.TrackerTests.test_only_closed_daily_bars_are_eligible) ... ok
+test_provider_failures_and_invalid_data_leave_the_pointer_untouched (test_tracker.TrackerTests.test_provider_failures_and_invalid_data_leave_the_pointer_untouched) ... ok
+test_terminal_target_uses_calendar_but_never_fills_a_future_open (test_tracker.TrackerTests.test_terminal_target_uses_calendar_but_never_fills_a_future_open) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.239s
+
+OK
+===== stage4/tests =====
+test_delayed_and_halt_fills_wait_for_actual_open (test_stage4.Stage4Tests.test_delayed_and_halt_fills_wait_for_actual_open) ... ok
+test_event_scanner_matches_frozen_strategy (test_stage4.Stage4Tests.test_event_scanner_matches_frozen_strategy) ... ok
+test_event_scanner_respects_cross_month_and_halt (test_stage4.Stage4Tests.test_event_scanner_respects_cross_month_and_halt) ... ok
+test_random_families_repeat_and_satisfy_matching_constraints (test_stage4.Stage4Tests.test_random_families_repeat_and_satisfy_matching_constraints) ... ok
+test_recovery_from_actual_worst_trough_or_right_censoring (test_stage4.Stage4Tests.test_recovery_from_actual_worst_trough_or_right_censoring) ... ok
+test_shock_happens_after_open_and_preserves_later_relative_returns (test_stage4.Stage4Tests.test_shock_happens_after_open_and_preserves_later_relative_returns) ... ok
+test_vectorized_cost_and_nav_match_single_engine (test_stage4.Stage4Tests.test_vectorized_cost_and_nav_match_single_engine) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.657s
+
+OK
+===== stage5/capital/tests =====
+test_actual_fee_balance_and_no_extra_orders (test_capital.CapitalTests.test_actual_fee_balance_and_no_extra_orders) ... ok
+test_blocked_open_and_same_or_future_signal_are_rejected (test_capital.CapitalTests.test_blocked_open_and_same_or_future_signal_are_rejected) ... ok
+test_exact_integer_allocation_against_exhaustive_search (test_capital.CapitalTests.test_exact_integer_allocation_against_exhaustive_search) ... ok
+test_future_prices_do_not_change_existing_integer_trades_or_daily_nav (test_capital.CapitalTests.test_future_prices_do_not_change_existing_integer_trades_or_daily_nav) ... ok
+test_per_order_fee_and_slippage (test_capital.CapitalTests.test_per_order_fee_and_slippage) ... ok
+test_real_frozen_daily_replay_and_real_split (test_capital.CapitalTests.test_real_frozen_daily_replay_and_real_split) ... ok
+test_round_lot_and_odd_remainder_policy (test_capital.CapitalTests.test_round_lot_and_odd_remainder_policy) ... ok
+test_split_and_cash_credit_without_fake_profit_or_fee (test_capital.CapitalTests.test_split_and_cash_credit_without_fake_profit_or_fee) ... ok
+test_zero_fill_when_no_lot_is_affordable_and_no_negative_cash (test_capital.CapitalTests.test_zero_fill_when_no_lot_is_affordable_and_no_negative_cash) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.511s
+
+OK
+===== stage5/mechanism/tests =====
+test_event_merge_and_nonoverlap (test_mechanism.MechanismTests.test_event_merge_and_nonoverlap) ... ok
+test_forward_uses_exact_sessions_and_truncates_suffix (test_mechanism.MechanismTests.test_forward_uses_exact_sessions_and_truncates_suffix) ... ok
+test_half_life_boundaries (test_mechanism.MechanismTests.test_half_life_boundaries) ... ok
+test_known_cointegration_with_non_unit_beta (test_mechanism.MechanismTests.test_known_cointegration_with_non_unit_beta) ... ok
+test_known_mean_shift (test_mechanism.MechanismTests.test_known_mean_shift) ... ok
+test_no_interpolation_of_missing_quotes (test_mechanism.MechanismTests.test_no_interpolation_of_missing_quotes) ... ok
+test_prior_stages_unchanged (test_mechanism.MechanismTests.test_prior_stages_unchanged) ... ok
+test_random_walk (test_mechanism.MechanismTests.test_random_walk) ... ok
+test_rolling_unchanged_after_future_perturbation (test_mechanism.MechanismTests.test_rolling_unchanged_after_future_perturbation) ... ok
+test_stationary_ar1 (test_mechanism.MechanismTests.test_stationary_ar1) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.957s
+
+OK
+===== stage5/mechanism_supplement/tests =====
+test_bin_edges_and_missing (test_supplement.SupplementTests.test_bin_edges_and_missing) ... ok
+test_constructed_state_interactions_recover_separate_slopes (test_supplement.SupplementTests.test_constructed_state_interactions_recover_separate_slopes) ... ok
+test_empty_forecast_with_too_few_training_labels (test_supplement.SupplementTests.test_empty_forecast_with_too_few_training_labels) ... ok
+test_four_anchors_and_short_interval (test_supplement.SupplementTests.test_four_anchors_and_short_interval) ... ok
+test_frozen_projects_and_original_mechanism_unchanged (test_supplement.SupplementTests.test_frozen_projects_and_original_mechanism_unchanged) ... ok
+test_future_calendar_gap_and_tail (test_supplement.SupplementTests.test_future_calendar_gap_and_tail) ... ok
+test_future_perturbation_preserves_earlier_predictions (test_supplement.SupplementTests.test_future_perturbation_preserves_earlier_predictions) ... ok
+test_post_fill_uses_only_fill_open_and_future_close (test_supplement.SupplementTests.test_post_fill_uses_only_fill_open_and_future_close) ... ok
+test_state_classification_does_not_use_warmup (test_supplement.SupplementTests.test_state_classification_does_not_use_warmup) ... ok
+test_training_labels_are_mature_and_purged (test_supplement.SupplementTests.test_training_labels_are_mature_and_purged) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.657s
+
+OK
+===== stage5/execution/tests =====
+test_artificial_switch_restores_original_state (test_execution.ExecutionTests.test_artificial_switch_restores_original_state) ... ok
+test_delays_skip_halts_and_may_cross_months (test_execution.ExecutionTests.test_delays_skip_halts_and_may_cross_months) ... ok
+test_entry_reads_previous_actual_weight_and_respects_truncation (test_execution.ExecutionTests.test_entry_reads_previous_actual_weight_and_respects_truncation) ... ok
+test_frozen_daily_paths_and_trades (test_execution.ExecutionTests.test_frozen_daily_paths_and_trades) ... ok
+test_future_quotes_do_not_change_past_and_same_day_signal_rejected (test_execution.ExecutionTests.test_future_quotes_do_not_change_past_and_same_day_signal_rejected) ... ok
+test_integer_fees_and_unfilled_steps (test_execution.ExecutionTests.test_integer_fees_and_unfilled_steps) ... ok
+test_linear_migration_and_quantification (test_execution.ExecutionTests.test_linear_migration_and_quantification) ... ok
+test_new_signal_cancels_outstanding_delayed_order (test_execution.ExecutionTests.test_new_signal_cancels_outstanding_delayed_order) ... ok
+test_no_rebalance_after_natural_drift (test_execution.ExecutionTests.test_no_rebalance_after_natural_drift) ... ok
+test_one_target_uses_several_suborders_across_month_boundary (test_execution.ExecutionTests.test_one_target_uses_several_suborders_across_month_boundary) ... ok
+test_protected_artifacts_match_pre_execution_snapshot (test_execution.ExecutionTests.test_protected_artifacts_match_pre_execution_snapshot) ... ok
+test_realistic_one_day_matches_capital_ledger_including_corporate_actions (test_execution.ExecutionTests.test_realistic_one_day_matches_capital_ledger_including_corporate_actions) ... ok
+test_repeated_active_target_does_not_restart (test_execution.ExecutionTests.test_repeated_active_target_does_not_restart) ... ok
+test_restart_does_not_inherit_position (test_execution.ExecutionTests.test_restart_does_not_inherit_position) ... ok
+test_reverse_in_progress_lock_and_replace (test_execution.ExecutionTests.test_reverse_in_progress_lock_and_replace) ... ok
+test_signal_quotes_align_and_do_not_fill_gaps (test_execution.ExecutionTests.test_signal_quotes_align_and_do_not_fill_gaps) ... ok
+test_window_boundary (test_execution.ExecutionTests.test_window_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.356s
+
+OK
+===== stage5/execution_supplement/tests =====
+test_actual_weight_and_previous_target_distinct_and_no_future (test_supplement.SupplementTests.test_actual_weight_and_previous_target_distinct_and_no_future) ... ok
+test_cash_interest_order_is_causal_and_does_not_double_count (test_supplement.SupplementTests.test_cash_interest_order_is_causal_and_does_not_double_count) ... ok
+test_cash_target_minimization_matches_full_feasible_grid (test_supplement.SupplementTests.test_cash_target_minimization_matches_full_feasible_grid) ... ok
+test_constructed_target_conflict_both_policy_paths (test_supplement.SupplementTests.test_constructed_target_conflict_both_policy_paths) ... ok
+test_delay_cancel_only_after_new_confirmed_and_sample_end (test_supplement.SupplementTests.test_delay_cancel_only_after_new_confirmed_and_sample_end) ... ok
+test_delay_one_event_and_skip_halts_across_month (test_supplement.SupplementTests.test_delay_one_event_and_skip_halts_across_month) ... ok
+test_full_target_reuses_both_allocators (test_supplement.SupplementTests.test_full_target_reuses_both_allocators) ... ok
+test_future_perturbation_leaves_prior_ledger_stable (test_supplement.SupplementTests.test_future_perturbation_leaves_prior_ledger_stable) ... ok
+test_integer_position_and_fee_cash_balance (test_supplement.SupplementTests.test_integer_position_and_fee_cash_balance) ... ok
+test_nested_horizons_right_censor_and_wait_reason (test_supplement.SupplementTests.test_nested_horizons_right_censor_and_wait_reason) ... ok
+test_not_enough_for_lot_then_next_target_can_fill (test_supplement.SupplementTests.test_not_enough_for_lot_then_next_target_can_fill) ... ok
+test_old_holdings_overnight_and_new_intraday_reconcile (test_supplement.SupplementTests.test_old_holdings_overnight_and_new_intraday_reconcile) ... ok
+test_pair_clone_from_same_shares_and_cash (test_supplement.SupplementTests.test_pair_clone_from_same_shares_and_cash) ... ok
+test_protected_original_5_3_and_prior_artifacts (test_supplement.SupplementTests.test_protected_original_5_3_and_prior_artifacts) ... ok
+test_q_floor_differs_from_peak_drawdown (test_supplement.SupplementTests.test_q_floor_differs_from_peak_drawdown) ... ok
+test_raw_cash_dividend_begins_earning_next_session (test_supplement.SupplementTests.test_raw_cash_dividend_begins_earning_next_session) ... ok
+test_zero_cash_replicates_original_both_frozen_paths (test_supplement.SupplementTests.test_zero_cash_replicates_original_both_frozen_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.274s
+
+OK
+
+===== published output validation =====
+PASS: 12 data tests and 94 historical regression tests.
+PASS: source and derived SHA-256, frozen version, both quote vendors, seven cash events and all key joint-date counts.
+Resolved preparation failures: an empty CSI tail could coerce numeric columns, and Series epoch dates required explicit DatetimeIndex conversion. Re-execution passed.
