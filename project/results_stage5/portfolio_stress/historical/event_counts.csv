@@ -1,0 +1,9 @@
+scope,category,selected,complete_post,right_censored_post,left_censored,same_category_overlap,unconfirmed,valid_formation
+etf_main,equity_crash,0,0,0,0,0,0,1886
+etf_main,joint_decline,0,0,0,0,0,0,1886
+etf_main,no_positive_bond,2,2,0,0,0,0,1886
+etf_main,long_weak_equity,1,1,0,0,13,0,1152
+theory_main,equity_crash,2,2,0,1,1,0,2737
+theory_main,joint_decline,0,0,0,0,0,0,2737
+theory_main,no_positive_bond,2,2,0,0,0,0,2737
+theory_main,long_weak_equity,2,2,0,1,22,0,2001
