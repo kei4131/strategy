@@ -5,3 +5,5 @@
 - [项目说明](../project/README_stage1.md) · [指标与回测代码](../project/src/)。
 
 [返回研究首页](../README.md)
+
+[历史档案：原始任务、审查与决策](历史档案/README.md)

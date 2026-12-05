@@ -5,3 +5,5 @@
 - [冻结策略清单](../project/results_stage4/frozen_baseline.json) · [全部结果及图表](../project/results_stage4/) · [研究代码](../project/stage4/)。
 
 [返回研究首页](../README.md)
+
+[历史档案：原始任务、审查与决策](历史档案/README.md)

@@ -6,3 +6,5 @@
 - [完整结果](../../project/results_stage5/capital/) · [代码和重跑说明](../../project/stage5/capital/README.md)。
 
 [返回第五阶段](../README.md) · [返回研究首页](../../README.md)
+
+[历史档案：原始任务、审查与决策](历史档案/README.md)

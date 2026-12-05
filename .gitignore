@@ -7,3 +7,6 @@ __pycache__/
 .env.*
 project/.streamlit/secrets.toml
 project/runtime/update.lock
+
+# Local source excerpts for the public historical archive.
+/历史恢复/
