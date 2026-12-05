@@ -1,8 +1,10 @@
 # 5.3 长周期、初始入场与执行方式
 
-**研究状态：补充研究完成，待 GPT 综合正式审查。**
+**研究状态：原 5.3 与 5.3-B 均通过 GPT 综合正式审查，已结项。**
 
 [研究报告](../../project/results_stage5/execution/5.3长周期与执行方式研究报告.md) · [结果索引与图表](../../project/results_stage5/execution/README.md) · [代码和重跑](../../project/stage5/execution/README.md)
+
+[正式结项与后续规划](结项与后续规划.md)
 
 [5.3-B 补充报告](../../project/results_stage5/execution_supplement/5.3补充研究报告.md) · [补充结果、图表和日志](../../project/results_stage5/execution_supplement/README.md)
 
