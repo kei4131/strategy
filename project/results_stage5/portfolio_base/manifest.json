@@ -1,0 +1,140 @@
+{
+  "version": "stage5.4.2-v1",
+  "strategy": "rotation-75-stage3-frozen-v1",
+  "cutoff": "2026-12-04",
+  "review_baseline": "a3233797d54d09b637557094c9e032ea2888e44b",
+  "preregistration": "d5471e00fabd68e20c3e1e70f06113afbcb28387",
+  "capital": 100000.0,
+  "weights": {
+    "A": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "B": [
+      0.125,
+      0.375,
+      0.5
+    ],
+    "C": [
+      0.25,
+      0.25,
+      0.5
+    ],
+    "D": [
+      0.375,
+      0.125,
+      0.5
+    ],
+    "E": [
+      0.5,
+      0.0,
+      0.5
+    ]
+  },
+  "transaction_fee_bps": {
+    "commission": 3,
+    "slippage": 2
+  },
+  "cash_rate": 0,
+  "rf": 0,
+  "case_order": [
+    "etf_main",
+    "etf_zero_outer_fee",
+    "etf_reinvest_economic",
+    "theory_main",
+    "same_period_511010",
+    "same_period_511520"
+  ],
+  "securities": {
+    "ETF": [
+      "159915",
+      "512890",
+      "511010",
+      "511520"
+    ],
+    "index_signal": [
+      "399006",
+      "H30269"
+    ],
+    "index_return": [
+      "399606",
+      "H20269",
+      "CB_GOV_3_5_WEALTH"
+    ]
+  },
+  "start_main": "2019-01-18",
+  "start_theory": "2015-07-29",
+  "start_common": "2022-10-25",
+  "rolling_sessions_per_year": 252,
+  "rolling_years": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "rolling_step": 21,
+  "independent_checks": 89,
+  "sources_sha256": {
+    "results_stage4\\frozen_baseline.json": "7fc83e28cb62a52b2a87539302c67a5966c5fea18c92a2ccde016e008f568564",
+    "results_stage4\\frozen_rotation_75_daily.csv": "a6a4bbd9cfd090369d6dbfa40912a2369773903e8c1132a81c112e07110be5f2",
+    "results_stage4\\frozen_rotation_75_trades.csv": "486ba956cd33a2fe10ec0859ba4b2564b085226c592c682ae6831e2d14ca9674",
+    "results_stage4\\source_data\\calendar_full.csv": "28e5cc9c00312a9f5722fe73519d7ded094751037a31732b06989bf67a4c7d4e",
+    "results_stage5\\execution\\frozen_validation.json": "f677fe0216761c64217c81f86a4fe80bf396a5ef61378c8465d3304f86e0a1b1",
+    "results_stage5\\mechanism\\data_coverage.csv": "645b2e846eef3135bb8aa22b82ccfe49179a92cbc3e5cf67e8b9de005c8ea139",
+    "results_stage5\\mechanism\\index_series.csv": "b15fc26d43eb8412982f69488eb3b9010af344580cfe2aee7db4f8c1c7bcf82e",
+    "results_stage5\\portfolio_contract\\notice_recheck.csv": "e38b463aa75f28bfaf896be677fbedcfb21bf51d3e18a540a586f1e5b024f3f1",
+    "results_stage5\\portfolio_data\\cash_action_checks.csv": "4b0c3251943112ebc488d559bbdc2f2fee8e3319c3ed9f0d739d806afc2312d6",
+    "results_stage5\\portfolio_data\\common_intervals.csv": "4cd08371573fa6ef48104155f772b1a5adf134e07788408ba51cb5b80d374a82",
+    "results_stage5\\portfolio_data\\market\\511010_cash_actions.csv": "6ef9e84baac2b5b07eb0394dbaefa572ef3dc84c20aaeb5d9d933088436abeed",
+    "results_stage5\\portfolio_data\\market\\511010_unadjusted.csv": "0c6895b5074e67b51fd16d672064c365991c2c34e4206313f36a1f84a616ba41",
+    "results_stage5\\portfolio_data\\market\\511520_cash_actions.csv": "5de31c944108735ca3c078c9625702d19a03edfa68d5d1d861186c9b4262c319",
+    "results_stage5\\portfolio_data\\market\\511520_unadjusted.csv": "4e4a2c94a4b710af740599e916ddf4c745c30fede2184fd97a9a59969021473c",
+    "results_stage5\\portfolio_data\\market\\cb_gov_3_5.csv": "6813962f526f89d1c1d3a121ecbbc5d455ab48488653b05af177563f1b99631d",
+    "frozen_snapshot/data/399006.csv": "12c16ca9fbe6ef2c6d93594cc970afba9cae24e3875173c67793c34632a34c4c",
+    "frozen_snapshot/data/etf_159915_actions.csv": "cb86f56270a83dc72648999e78014710b8f81f80bdb9b253a7ed0a0ea9cb4ee5",
+    "frozen_snapshot/data/etf_159915_raw.csv": "faf6284603e25f83fbc28dc444437b4a58701d68ed64922b7af693f28c1d3e66",
+    "frozen_snapshot/data/etf_159915_tencent_supplement.csv": "77f2407686f65b4f54cbcbf04b87e6f907b86ef626cec288083fbd9cb3f35683",
+    "frozen_snapshot/data/etf_512890_actions.csv": "acb8ea0bf40ef63055aaf01a7966603059e6351405ca413b76122e4d850abc6a",
+    "frozen_snapshot/data/etf_512890_raw.csv": "495ea49679f3159d0a580bd5c2b97b432a6a2deac138dda17233f629c07d21c0",
+    "frozen_snapshot/data/H30269.csv": "ee4c2f1d4f94bd97925ececaa709a6411cca401dc775e7749c89073db8989d0d",
+    "frozen_snapshot/data/trading_calendar_sina.csv": "0dc4b45f8a29b05b58d397a9f9885bb6c9682dd3f0162950ba3a8d9aa6634e90"
+  },
+  "frozen_code_sha256": {
+    "src/config.py": "181303b60301a781fbb416ba2dcfebd2f71e8bd2fb059e09987e7cff71432a79",
+    "src/indicator.py": "86dc94f1bbe3304c94659592e549901f8229dd5810e3e5b77bf302d8b03ba38a",
+    "src/market_data.py": "f2f0a85d672fa687b0d047d6aac978c7d37faa08d3efd3fe5c1a4411dd3b8eb6",
+    "src/signal.py": "ba856b6e07fcf36193790fae832732c9160145f05b767b9d8e315043b4d4d12a",
+    "stage2/analysis.py": "46d9ce493039a35b0e1d15442f564007ed8dcf67b05b4dcb01677cf429c53b6f",
+    "stage2/engine.py": "9730883695650aaa3b8db2dbf8c631235acbccb96127841e0aa5c0f6fd77bd1b",
+    "tracker/research.py": "fef4d2f7cd122c6f4b592c9263038ed73648554292e73c94c45a7839665878fd"
+  },
+  "runtime": {
+    "python": "3.12.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "output_sha256": {
+    "allocations.csv": "29afed0716f91bb66126700a0f470d9f20f7916e3cd3c1054c1fec37b6e4b2f5",
+    "bond_fee_dividend_comparisons.csv": "614b97cb3ad1e6c7f876401165ce52d0651ff58b1368de634bbe9dff4eab3038",
+    "calendar_and_marks.csv.gz": "73ceec7301419e218771cb1ce8aa5e770d00ebcae85178da82eab75dad223fdc",
+    "corporate_action_journal.csv": "729112e6bdd610e5bb3be208b4cd61d35569c57ddaa2242689d26240d189bd8b",
+    "coverage.csv": "f7cd7639adcfb461d9c9636a854e09104e8c49d5cb960f2b4e4d31afb3f5735f",
+    "etf_daily.csv.gz": "bb193925aa745269c3e5430f92499a0323c05cdf4a01a990af74ae07892f153f",
+    "execution_plan.csv": "0fb1fa1e60e45bbb31854afbe3268082d84c7197ab01a246da0bd8716f7fb1d8",
+    "exposure_summary.csv": "3e8bbb2b73342d23e68cf195234e054bc6740dc4159bcd4b1df57dc53c88c6f5",
+    "holding_phases.csv": "f61d56e5d030576e15324b159af1fd492f36adb1313fff2b176c5b6302c40c46",
+    "independent_C_paths.csv.gz": "27880791a88dee1717153d56526620f1f0c5a3e401f1244efd35e2dea270900c",
+    "independent_reconciliation.csv": "683a6e489be2133847bb18aa422284923d2226803f70af5826282ee69f3339f5",
+    "module_attribution.csv": "605cfe6cc1be4d97f5c3c235238f7599e78a28e9419ec96cecfb6a2a364c2895",
+    "module_ledger.csv.gz": "d3a6c1dae1d9ba730cbe1b72e1d3848696f09de3ab6b9b0d1428201823e3e008",
+    "performance.csv": "6c3f1642c9afad92d776b29a3fc82fd0260b0712213a63be8801e829ca198767",
+    "period_performance.csv": "310ae0db2a67701568515d3659023c9d2edda92798d5ceb930e83e3989b2f73c",
+    "relative_to_A.csv": "75c8b964804b749ab58851ca130a73e31a05872646f811fa3a90196c6495ac61",
+    "rolling.csv.gz": "2e5f47d595e7edcd1df66d3c3a6b42a36037157bbfcc47348a6ad0663a226e6c",
+    "rolling_summary.csv": "6e49c66354a63e227f6b8ac818e35b57ad36852a7ce4ac2003fe4457802f002d",
+    "theory_daily.csv.gz": "9fc25b1e3e4e960962dd1b9e94a1c7a694a56a2b62f783fbc2d53c1e67b61997",
+    "trades_and_costs.csv": "1b1b5a28e2057dd028de89f8eba017dcd88b1a71bdcc62b073304fffd25a4ad4"
+  }
+}

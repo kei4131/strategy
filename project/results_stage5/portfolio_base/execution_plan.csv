@@ -1,0 +1,24 @@
+﻿date,signal_date,reason,target_growth,target_dividend,scenario,position_effect,copied_old_target_from
+2019-05-13,2019-05-10,growth,0.75,0.25,etf_main,at_open,
+2020-07-17,2020-07-16,dividend,0.25,0.75,etf_main,at_open,
+2024-01-10,2024-01-09,growth,0.75,0.25,etf_main,at_open,
+2026-05-13,2026-05-12,dividend,0.25,0.75,etf_main,at_open,
+2019-05-13,2019-05-10,growth,0.75,0.25,etf_zero_outer_fee,at_open,
+2020-07-17,2020-07-16,dividend,0.25,0.75,etf_zero_outer_fee,at_open,
+2024-01-10,2024-01-09,growth,0.75,0.25,etf_zero_outer_fee,at_open,
+2026-05-13,2026-05-12,dividend,0.25,0.75,etf_zero_outer_fee,at_open,
+2019-05-13,2019-05-10,growth,0.75,0.25,etf_reinvest_economic,at_open,
+2020-07-17,2020-07-16,dividend,0.25,0.75,etf_reinvest_economic,at_open,
+2024-01-10,2024-01-09,growth,0.75,0.25,etf_reinvest_economic,at_open,
+2026-05-13,2026-05-12,dividend,0.25,0.75,etf_reinvest_economic,at_open,
+2015-08-11,2015-08-10,dividend,0.25,0.75,theory_main,after_close,
+2019-01-07,2019-01-04,growth,0.75,0.25,theory_main,after_close,
+2020-07-02,2020-07-01,dividend,0.25,0.75,theory_main,after_close,
+2024-01-31,2024-01-30,growth,0.75,0.25,theory_main,after_close,
+2026-05-13,2026-05-12,dividend,0.25,0.75,theory_main,after_close,
+2022-10-25,2020-07-17,copy_previous_executed_target,0.25,0.75,same_period_511010,at_open,2020-07-17 00:00:00
+2024-01-10,2024-01-09,growth,0.75,0.25,same_period_511010,at_open,2020-07-17 00:00:00
+2026-05-13,2026-05-12,dividend,0.25,0.75,same_period_511010,at_open,2020-07-17 00:00:00
+2022-10-25,2020-07-17,copy_previous_executed_target,0.25,0.75,same_period_511520,at_open,2020-07-17 00:00:00
+2024-01-10,2024-01-09,growth,0.75,0.25,same_period_511520,at_open,2020-07-17 00:00:00
+2026-05-13,2026-05-12,dividend,0.25,0.75,same_period_511520,at_open,2020-07-17 00:00:00

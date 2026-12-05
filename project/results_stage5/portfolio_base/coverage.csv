@@ -1,0 +1,7 @@
+﻿scenario,start,end,valuation_days,joint_observations,not_joint_dates,initial_static_entry,copied_target_execution,first_dynamic_execution,real_open,bond
+etf_main,2019-01-18,2026-12-04,1910,1908,2021-02-08|2021-10-22,2019-01-18,,2019-05-13,True,511010
+etf_zero_outer_fee,2019-01-18,2026-12-04,1910,1908,2021-02-08|2021-10-22,2019-01-18,,2019-05-13,True,511010
+etf_reinvest_economic,2019-01-18,2026-12-04,1910,1908,2021-02-08|2021-10-22,2019-01-18,,2019-05-13,True,511010
+theory_main,2015-07-29,2026-12-03,2757,2757,,2015-07-29,,2015-08-11,False,CB_GOV_3_5_WEALTH
+same_period_511010,2022-10-25,2026-12-04,999,999,,2022-10-25,2020-07-17,2022-10-25,True,511010
+same_period_511520,2022-10-25,2026-12-04,999,999,,2022-10-25,2020-07-17,2022-10-25,True,511520

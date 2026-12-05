@@ -1,0 +1,21 @@
+{
+  "review_baseline": "a3233797d54d09b637557094c9e032ea2888e44b",
+  "preregistration": "d5471e00fabd68e20c3e1e70f06113afbcb28387",
+  "unchanged_tracked_paths": {
+    "project": 465,
+    "01-第一阶段": 6,
+    "02-第二阶段": 6,
+    "03-第三阶段": 7,
+    "04-第四阶段": 6,
+    "05-第五阶段/5.1-本金敏感性与交易约束": 5,
+    "05-第五阶段/5.2-长期有效性与经济机制": 4,
+    "05-第五阶段/5.3-长周期与执行方式": 7,
+    "研究档案/第四阶段结项路线.md": 1
+  },
+  "unchanged_prior_5_4_documents": 18,
+  "diff_in_protected_paths": [],
+  "scope": "Git byte comparison against the original review baseline.",
+  "new_code_directory": "project/stage5/portfolio_base",
+  "new_results_directory": "project/results_stage5/portfolio_base",
+  "immutable_5_4_1_closeout_not_touched_after_prereg": true
+}
