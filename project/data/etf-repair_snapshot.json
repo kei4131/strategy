@@ -1,0 +1,12 @@
+{
+  "retrieved_at_utc": "2026-12-04T12:57:28.306628+00:00",
+  "akshare_version": "1.20.74",
+  "window_end": "2026-12-01",
+  "sources": {
+    "quotes": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get",
+    "volume": "Tencent lots converted to shares"
+  },
+  "sha256": {
+    "etf_159915_tencent_supplement.csv": "77f2407686f65b4f54cbcbf04b87e6f907b86ef626cec288083fbd9cb3f35683"
+  }
+}

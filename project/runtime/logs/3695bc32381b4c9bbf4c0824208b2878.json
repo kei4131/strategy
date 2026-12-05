@@ -1,0 +1,26 @@
+{
+  "id": "3695bc32381b4c9bbf4c0824208b2878",
+  "started_at": "2026-12-04T21:39:52+08:00",
+  "previous_date": "2026-12-01",
+  "data_date": "2026-12-04",
+  "requested_date": "2026-12-04",
+  "status": "updated",
+  "snapshot": "3695bc32381b4c9bbf4c0824208b2878",
+  "message": "已通过校验并追加 3 个交易日",
+  "diagnostics": {
+    "added_sessions": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "added_rows": {
+      "399006.csv": 3,
+      "H30269.csv": 3,
+      "etf_159915_raw.csv": 3,
+      "etf_512890_raw.csv": 3
+    },
+    "ignored_index_dates": [],
+    "warnings": {}
+  },
+  "finished_at": "2026-12-04T21:39:59+08:00"
+}

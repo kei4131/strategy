@@ -1,0 +1,68 @@
+[
+  {
+    "scenario": "five_outages",
+    "id": "b0e004c800d94d83b8b10401be0ffba0",
+    "started_at": "2026-12-04T22:39:24+08:00",
+    "previous_date": "2026-12-04",
+    "data_date": "2026-12-04",
+    "requested_date": "2026-12-07",
+    "status": "error",
+    "message": "TimeoutError: 第四阶段人工演练：公开行情连续超时",
+    "finished_at": "2026-12-04T22:39:24+08:00"
+  },
+  {
+    "scenario": "five_outages",
+    "id": "c10ffe9160744c9bbcb8cee9ddf03f27",
+    "started_at": "2026-12-04T22:39:24+08:00",
+    "previous_date": "2026-12-04",
+    "data_date": "2026-12-04",
+    "requested_date": "2026-12-08",
+    "status": "error",
+    "message": "TimeoutError: 第四阶段人工演练：公开行情连续超时",
+    "finished_at": "2026-12-04T22:39:24+08:00"
+  },
+  {
+    "scenario": "five_outages",
+    "id": "4fb0f908f0b648b7a250633ba94bc50b",
+    "started_at": "2026-12-04T22:39:24+08:00",
+    "previous_date": "2026-12-04",
+    "data_date": "2026-12-04",
+    "requested_date": "2026-12-09",
+    "status": "error",
+    "message": "TimeoutError: 第四阶段人工演练：公开行情连续超时",
+    "finished_at": "2026-12-04T22:39:24+08:00"
+  },
+  {
+    "scenario": "five_outages",
+    "id": "5c7f9cb81e604361bfb0a0ad9d5e91c1",
+    "started_at": "2026-12-04T22:39:24+08:00",
+    "previous_date": "2026-12-04",
+    "data_date": "2026-12-04",
+    "requested_date": "2026-12-10",
+    "status": "error",
+    "message": "TimeoutError: 第四阶段人工演练：公开行情连续超时",
+    "finished_at": "2026-12-04T22:39:24+08:00"
+  },
+  {
+    "scenario": "five_outages",
+    "id": "2a1baf676d0e4f2e860015bc92d616f3",
+    "started_at": "2026-12-04T22:39:24+08:00",
+    "previous_date": "2026-12-04",
+    "data_date": "2026-12-04",
+    "requested_date": "2026-12-11",
+    "status": "error",
+    "message": "TimeoutError: 第四阶段人工演练：公开行情连续超时",
+    "finished_at": "2026-12-04T22:39:24+08:00"
+  },
+  {
+    "scenario": "missing_512890",
+    "id": "4cb9149853ee407a9551803efaed9f79",
+    "started_at": "2026-12-04T22:39:25+08:00",
+    "previous_date": "2026-12-01",
+    "data_date": "2026-12-01",
+    "requested_date": "2026-12-04",
+    "status": "error",
+    "message": "ValueError: etf_512890_raw.csv 日期不完整。缺失 ['2026-12-02']，多余 []",
+    "finished_at": "2026-12-04T22:39:25+08:00"
+  }
+]

@@ -1,0 +1,4 @@
+# Preserve original bytes on checkout. The frozen baseline verifies SHA-256 for data and code.
+* -text
+*.png binary
+*.parquet binary

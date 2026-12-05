@@ -1,0 +1,50 @@
+.stApp { background: #f7f9fc; }
+.stApp, .stApp button, .stApp input {
+  font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+}
+[data-testid="stAppDeployButton"], button[aria-label="Deploy"] { display: none; }
+[data-testid="stAppViewContainer"] .block-container {
+  padding-top: 3.1rem;
+  padding-bottom: 3rem;
+  max-width: 1420px;
+}
+[data-testid="stSidebar"] {
+  background: #eaf0f6;
+  border-right: 1px solid #d8e3ed;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label {
+  padding: .48rem .35rem;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+  background: #fff;
+  border-radius: .5rem;
+}
+h1, h2, h3 { color: #122d44; letter-spacing: -.02em; }
+[data-testid="stMetric"] {
+  padding: 1rem 1.15rem;
+  background: #fff;
+  border: 1px solid #dce7ef;
+  border-radius: .65rem;
+  min-height: 6.7rem;
+}
+[data-testid="stMetricLabel"] p { color: #344f68; font-weight: 600; }
+[data-testid="stMetricValue"] { color: #123650; font-variant-numeric: tabular-nums; }
+[data-testid="stPlotlyChart"] > div {
+  background: #fff;
+  border: 1px solid #dce7ef;
+  border-radius: .65rem;
+  overflow: hidden;
+}
+.research-hero {
+  border-left: .32rem solid #087e77;
+  border-radius: .65rem;
+  background: #e6f2f2;
+  padding: 1.1rem 1.35rem;
+  margin-bottom: 1.05rem;
+}
+.research-hero p { color: #224655; margin: 0; font-size: 1rem; line-height: 1.65; }
+.research-hero strong { color: #0c4650; }
+@media (max-width: 700px) {
+  [data-testid="stAppViewContainer"] .block-container { padding-top: 2.2rem; }
+  [data-testid="stMetric"] { padding: .8rem; min-height: auto; }
+}

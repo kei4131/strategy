@@ -1,0 +1,17 @@
+{
+  "retrieved_at_utc": "2026-12-04T12:50:19.399262+00:00",
+  "akshare_version": "1.20.74",
+  "window_end": "2026-12-01",
+  "sources": {
+    "quotes": "AKShare fund_etf_hist_sina",
+    "calendar": "AKShare calendar_trade_date_hist_sina",
+    "actions": "https://fundf10.eastmoney.com/fhsp_{code}.html"
+  },
+  "sha256": {
+    "trading_calendar_sina.csv": "8fd28fa7cecbc496130b68f67b964f0639eeea5e827fc46311eb269a63302e7f",
+    "etf_159915_raw.csv": "e11d5d9f313ed2044d8e4c41c407ed0f86c23b967be3dfea098f101f83a57000",
+    "etf_159915_actions.csv": "cb86f56270a83dc72648999e78014710b8f81f80bdb9b253a7ed0a0ea9cb4ee5",
+    "etf_512890_raw.csv": "065a0d98302cebb9567842bad0d4e07ec6373928ce25f9e30de9423a46618ba7",
+    "etf_512890_actions.csv": "acb8ea0bf40ef63055aaf01a7966603059e6351405ca413b76122e4d850abc6a"
+  }
+}

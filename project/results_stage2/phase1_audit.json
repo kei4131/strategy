@@ -1,0 +1,53 @@
+{
+  "ending_nav": 632286.0152406202,
+  "total_return": 5.322860152406203,
+  "cagr": 0.27595837916628607,
+  "max_drawdown": -0.33719193427931293,
+  "mdd_peak_date": "2024-10-08",
+  "mdd_trough_date": "2025-04-07",
+  "corporate_actions_held": [
+    {
+      "date": "2021-10-25",
+      "code": "512890",
+      "old_shares": 137699.2139289913,
+      "new_shares": 275398.4278579826,
+      "shares_multiplier": 2.0,
+      "cash_per_old_share": 0.0,
+      "prior_raw_close": 1.639,
+      "raw_close": 0.801,
+      "economic_close_return": -0.022574740695546103
+    }
+  ],
+  "halt_marks": [
+    {
+      "date": "2021-02-08",
+      "code": "159915",
+      "previous_raw_close": 3.084,
+      "holding_at_open": false,
+      "no_execution": true
+    },
+    {
+      "date": "2021-10-22",
+      "code": "512890",
+      "previous_raw_close": 1.639,
+      "holding_at_open": true,
+      "no_execution": true
+    }
+  ],
+  "index_sessions_recomputed": 3139,
+  "etf_sessions_reconciled": 1907,
+  "raw_candidates_and_ranks_match": true,
+  "max_abs_nav_difference_cny": 3.4924596548080444e-10,
+  "trades_reconciled": 4,
+  "cumulative_cost": 1082.0315103200971,
+  "prefix_and_future_shock_cutoffs": [
+    "2019-05-10",
+    "2020-07-16",
+    "2021-02-08",
+    "2021-10-22",
+    "2024-01-09",
+    "2026-05-12"
+  ],
+  "historical_cash_dividend_events": 0,
+  "status": "passed"
+}

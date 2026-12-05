@@ -1,0 +1,20 @@
+{
+  "id": "3695bc32381b4c9bbf4c0824208b2878",
+  "end_date": "2026-12-04",
+  "updated_at": "2026-12-04T21:39:59+08:00",
+  "diagnostics": {
+    "added_sessions": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "added_rows": {
+      "399006.csv": 3,
+      "H30269.csv": 3,
+      "etf_159915_raw.csv": 3,
+      "etf_512890_raw.csv": 3
+    },
+    "ignored_index_dates": [],
+    "warnings": {}
+  }
+}

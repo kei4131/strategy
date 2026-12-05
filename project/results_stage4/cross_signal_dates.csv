@@ -1,0 +1,13 @@
+﻿experiment,signal_date,execution_date,direction
+frozen,2019-05-10,2019-05-13,growth
+frozen,2020-07-16,2020-07-17,dividend
+frozen,2024-01-09,2024-01-10,growth
+frozen,2026-05-12,2026-05-13,dividend
+alt_indices,2019-05-10,2019-05-13,growth
+alt_indices,2020-07-16,2020-07-17,dividend
+alt_indices,2024-01-09,2024-01-10,growth
+alt_indices,2026-05-12,2026-05-13,dividend
+both,2019-05-10,2019-05-13,growth
+both,2020-07-16,2020-07-17,dividend
+both,2024-01-09,2024-01-10,growth
+both,2026-05-12,2026-05-13,dividend

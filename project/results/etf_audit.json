@@ -1,0 +1,51 @@
+{
+  "159915": {
+    "raw_sina_rows": 3138,
+    "raw_first": "2014-01-02",
+    "raw_last": "2026-12-01",
+    "aligned_rows": 1907,
+    "aligned_first": "2019-01-18",
+    "aligned_last": "2026-12-01",
+    "cash_dividend_dates": [],
+    "split_dates": [],
+    "verified_suspensions": [
+      "2021-02-08"
+    ],
+    "tencent_supplement_dates": [
+      "2023-12-12",
+      "2023-12-14",
+      "2023-12-15",
+      "2024-11-01"
+    ],
+    "raw_large_daily_moves": {
+      "2024-09-30": 0.19999999999999996,
+      "2024-10-08": 0.19982078853046592,
+      "2024-10-09": -0.16280806572068707
+    },
+    "adjusted_large_daily_moves": {
+      "2024-09-30": 0.19999999999999996,
+      "2024-10-08": 0.19982078853046592,
+      "2024-10-09": -0.16280806572068707
+    }
+  },
+  "512890": {
+    "raw_sina_rows": 1906,
+    "raw_first": "2019-01-18",
+    "raw_last": "2026-12-01",
+    "aligned_rows": 1907,
+    "aligned_first": "2019-01-18",
+    "aligned_last": "2026-12-01",
+    "cash_dividend_dates": [],
+    "split_dates": [
+      "2021-10-25"
+    ],
+    "verified_suspensions": [
+      "2021-10-22"
+    ],
+    "tencent_supplement_dates": [],
+    "raw_large_daily_moves": {
+      "2021-10-25": -0.5112873703477729
+    },
+    "adjusted_large_daily_moves": {}
+  }
+}

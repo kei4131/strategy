@@ -1,0 +1,98 @@
+{
+  "sha256": {
+    "399006.csv": "12c16ca9fbe6ef2c6d93594cc970afba9cae24e3875173c67793c34632a34c4c",
+    "H30269.csv": "549109fa9036036aaab14a1b10dc0c9e7b535ae1bbd0685f316d1a6cf14f41cf",
+    "trading_calendar_sina.csv": "8fd28fa7cecbc496130b68f67b964f0639eeea5e827fc46311eb269a63302e7f",
+    "etf_159915_raw.csv": "e11d5d9f313ed2044d8e4c41c407ed0f86c23b967be3dfea098f101f83a57000",
+    "etf_159915_actions.csv": "cb86f56270a83dc72648999e78014710b8f81f80bdb9b253a7ed0a0ea9cb4ee5",
+    "etf_512890_raw.csv": "065a0d98302cebb9567842bad0d4e07ec6373928ce25f9e30de9423a46618ba7",
+    "etf_512890_actions.csv": "acb8ea0bf40ef63055aaf01a7966603059e6351405ca413b76122e4d850abc6a",
+    "etf_159915_tencent_supplement.csv": "77f2407686f65b4f54cbcbf04b87e6f907b86ef626cec288083fbd9cb3f35683"
+  },
+  "index": {
+    "index_sources": {
+      "399006": {
+        "rows": 4010,
+        "first": "2010-06-01",
+        "last": "2026-12-04",
+        "outside_research_dates": 871
+      },
+      "H30269": {
+        "rows": 3141,
+        "first": "2014-01-01",
+        "last": "2026-12-01",
+        "outside_research_dates": 1
+      }
+    },
+    "outlier_limit": 0.15,
+    "only_growth_dates": [],
+    "only_dividend_dates": [
+      "2018-06-18"
+    ],
+    "index_dates_checked_against_calendar": true,
+    "shared_rows": 3139,
+    "shared_start": "2014-01-02",
+    "shared_end": "2026-12-01",
+    "index_large_daily_moves": {
+      "close_growth": {
+        "2024-09-30": 0.15359251631804782,
+        "2024-10-08": 0.17249432895986638
+      },
+      "close_dividend": {},
+      "ratio": {
+        "2024-10-08": 0.1582594847506269
+      }
+    }
+  },
+  "etf": {
+    "159915": {
+      "raw_sina_rows": 3138,
+      "raw_first": "2014-01-02",
+      "raw_last": "2026-12-01",
+      "aligned_rows": 1907,
+      "aligned_first": "2019-01-18",
+      "aligned_last": "2026-12-01",
+      "cash_dividend_dates": [],
+      "split_dates": [],
+      "verified_suspensions": [
+        "2021-02-08"
+      ],
+      "tencent_supplement_dates": [
+        "2023-12-12",
+        "2023-12-14",
+        "2023-12-15",
+        "2024-11-01"
+      ],
+      "raw_large_daily_moves": {
+        "2024-09-30": 0.19999999999999996,
+        "2024-10-08": 0.19982078853046592,
+        "2024-10-09": -0.16280806572068707
+      },
+      "adjusted_large_daily_moves": {
+        "2024-09-30": 0.19999999999999996,
+        "2024-10-08": 0.19982078853046592,
+        "2024-10-09": -0.16280806572068707
+      }
+    },
+    "512890": {
+      "raw_sina_rows": 1906,
+      "raw_first": "2019-01-18",
+      "raw_last": "2026-12-01",
+      "aligned_rows": 1907,
+      "aligned_first": "2019-01-18",
+      "aligned_last": "2026-12-01",
+      "cash_dividend_dates": [],
+      "split_dates": [
+        "2021-10-25"
+      ],
+      "verified_suspensions": [
+        "2021-10-22"
+      ],
+      "tencent_supplement_dates": [],
+      "raw_large_daily_moves": {
+        "2021-10-25": -0.5112873703477729
+      },
+      "adjusted_large_daily_moves": {}
+    }
+  }
+}

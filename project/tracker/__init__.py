@@ -1,0 +1,1 @@
+"""Local historical research tracker."""

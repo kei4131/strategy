@@ -1,0 +1,20 @@
+{
+  "index_days_using_frozen_quote": {
+    "close_growth": 0,
+    "close_dividend": 1070
+  },
+  "etf_days_using_frozen_quote": {
+    "159915": 0,
+    "512890": 0
+  },
+  "index_days_replaced_by_source": {
+    "cni_399006": 3141,
+    "tx_399006": 1,
+    "tv_H30269": 2072
+  },
+  "ratio_max_abs_difference": 8.084694700755124e-05,
+  "expanding_rank_max_abs_difference": 0.001908396946564861,
+  "recent_rank_max_abs_difference": 0.0008000000000000229,
+  "candidate_days_changed": 0,
+  "confirmed_days_changed": 0
+}

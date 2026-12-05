@@ -1,0 +1,120 @@
+{
+  "acquired_at": "2026-12-04T22:17:38+08:00",
+  "end_date": "2026-12-04",
+  "akshare": "1.20.74",
+  "sources": {
+    "cni_399006": {
+      "provider": "国证指数",
+      "symbol": "399006",
+      "errors": [],
+      "rows": 4009,
+      "start": "2010-06-01",
+      "end": "2026-12-03",
+      "sha256": "6dfcf2ad9937788138461e2b40511ae394a5695b2eafa07d783914d2ad3359ea"
+    },
+    "cni_399606": {
+      "provider": "国证指数",
+      "symbol": "399606",
+      "errors": [],
+      "rows": 4009,
+      "start": "2010-06-01",
+      "end": "2026-12-03",
+      "sha256": "40799daff722729ca695e445e04d62af4d1044acb40f08409a1232f6d3fbdc2a"
+    },
+    "csi_H30269": {
+      "provider": "中证指数",
+      "symbol": "H30269",
+      "errors": [
+        "2005-12-30–2005-12-31 ValueError: Provider returned an empty segment"
+      ],
+      "rows": 5100,
+      "start": "2006-01-01",
+      "end": "2026-12-04",
+      "sha256": "1d430f9d0e872be0a56721f8da1fc2899594f32bd85b9c8d042ab9b48be8b050"
+    },
+    "csi_H20269": {
+      "provider": "中证指数",
+      "symbol": "H20269",
+      "errors": [],
+      "rows": 5102,
+      "start": "2005-12-30",
+      "end": "2026-12-04",
+      "sha256": "f710a138c5e267ab56d8abddd84c8eebdbb6267a1c6091fd6bf290af63cebd75"
+    },
+    "tx_399006": {
+      "provider": "腾讯行情",
+      "symbol": "sz399006",
+      "errors": [],
+      "rows": 4009,
+      "start": "2010-06-02",
+      "end": "2026-12-04",
+      "sha256": "a86dcf679e5b7dde716dfaabc8129f6b1d4f23c04fc931b9ae01817a41484ab7"
+    },
+    "tx_159915": {
+      "provider": "腾讯行情",
+      "symbol": "sz159915",
+      "errors": [],
+      "rows": 3141,
+      "start": "2014-01-02",
+      "end": "2026-12-04",
+      "sha256": "27422046c7cf2ab1ea508bc8e985250bece27486810a4f3cba4200e4d9b6ebe7"
+    },
+    "tx_512890": {
+      "provider": "腾讯行情",
+      "symbol": "sh512890",
+      "errors": [],
+      "rows": 1909,
+      "start": "2019-01-18",
+      "end": "2026-12-04",
+      "sha256": "78856d2671e60f650139e13b8ac758f7af7591b737ee3879e63bd4eb487344f8"
+    },
+    "tx_159915_hfq": {
+      "provider": "腾讯行情",
+      "symbol": "sz159915",
+      "errors": [],
+      "rows": 1909,
+      "start": "2019-01-18",
+      "end": "2026-12-04",
+      "sha256": "60eed397a474973b1dec853f46126e6b7102c4d7df53048a0d4fe84d18b28db3"
+    },
+    "tx_512890_hfq": {
+      "provider": "腾讯行情",
+      "symbol": "sh512890",
+      "errors": [],
+      "rows": 1909,
+      "start": "2019-01-18",
+      "end": "2026-12-04",
+      "sha256": "f256e0c43acee940df40bd12b82f410e2fd4b1e584a1837a171b38ff93e3a6a3"
+    },
+    "em_H30269": {
+      "provider": "东方财富",
+      "symbol": "2.H30269",
+      "errors": [
+        "2013-12-19–2014-12-31 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "2015-01-01–2016-12-31 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "2017-01-01–2018-12-31 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "2019-01-01–2020-12-31 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "2021-01-01–2022-12-31 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "2023-01-01–2024-12-31 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "2025-01-01–2026-12-04 ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      ]
+    },
+    "calendar_full": {
+      "provider": "新浪交易日历",
+      "errors": [],
+      "rows": 8797,
+      "start": "1990-12-19",
+      "end": "2026-12-31",
+      "sha256": "28e5cc9c00312a9f5722fe73519d7ded094751037a31732b06989bf67a4c7d4e"
+    },
+    "tv_H30269": {
+      "provider": "TradingView",
+      "symbol": "SSE:H30269",
+      "errors": [],
+      "rows": 2072,
+      "start": "2018-05-24",
+      "end": "2026-12-04",
+      "sha256": "089d3346e13d1d0cdd1f36bedf3b2730c3bcfc1bf3da390a894f836be0bb2267"
+    }
+  }
+}
