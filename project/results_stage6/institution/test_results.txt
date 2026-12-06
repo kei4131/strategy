@@ -1,0 +1,13 @@
+test_atomic_failure_and_duplicate (test_funds.Verification.test_atomic_failure_and_duplicate) ... ok
+test_confirmed_proposal_posts_only_the_external_amount (test_funds.Verification.test_confirmed_proposal_posts_only_the_external_amount) ... ok
+test_distribution_priority_and_conservation (test_funds.Verification.test_distribution_priority_and_conservation) ... ok
+test_external_spend_and_internal_pool_transfer_have_distinct_totals (test_funds.Verification.test_external_spend_and_internal_pool_transfer_have_distinct_totals) ... ok
+test_invalid_schema_and_amounts (test_funds.Verification.test_invalid_schema_and_amounts) ... ok
+test_no_invented_release_or_emergency (test_funds.Verification.test_no_invented_release_or_emergency) ... ok
+test_same_account_many_pools_and_inverse (test_funds.Verification.test_same_account_many_pools_and_inverse) ... ok
+test_separate_return_and_capital (test_funds.Verification.test_separate_return_and_capital) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

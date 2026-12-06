@@ -1,0 +1,54 @@
+
+=== test_ledger.py; exit=0 ===
+test_copy_and_backup_preserve_original_bytes (test_ledger.LedgerTests.test_copy_and_backup_preserve_original_bytes) ... ok
+test_invalid_balances_stale_version_and_lock_do_not_write (test_ledger.LedgerTests.test_invalid_balances_stale_version_and_lock_do_not_write) ... ok
+test_quote_refresh_partial_and_total_failure (test_ledger.LedgerTests.test_quote_refresh_partial_and_total_failure) ... ok
+test_quote_refresh_success (test_ledger.LedgerTests.test_quote_refresh_success) ... ok
+test_record_and_correct_without_reordering_or_duplicating (test_ledger.LedgerTests.test_record_and_correct_without_reordering_or_duplicating) ... ok
+test_save_balances_and_keep_history (test_ledger.LedgerTests.test_save_balances_and_keep_history) ... ok
+test_unknown_quote_and_oversell (test_ledger.LedgerTests.test_unknown_quote_and_oversell) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.193s
+
+OK
+
+=== test_paths.py; exit=0 ===
+test_installed_source_and_separate_checkout (test_paths.LayoutTests.test_installed_source_and_separate_checkout) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+
+=== test_reference_model.py; exit=0 ===
+test_review_at_both_edges_and_float_roundoff (test_reference_model.ReferenceModelTests.test_review_at_both_edges_and_float_roundoff) ... ok
+test_stage_ranges_are_left_inclusive_and_separate_from_recorded_stage (test_reference_model.ReferenceModelTests.test_stage_ranges_are_left_inclusive_and_separate_from_recorded_stage) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+
+=== test_ui.py; exit=1 ===
+test_ui (unittest.loader._FailedTest.test_ui) ... ERROR
+
+======================================================================
+ERROR: test_ui (unittest.loader._FailedTest.test_ui)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_ui
+Traceback (most recent call last):
+  File "<python-runtime>/Lib\unittest\loader.py", line 382, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/Lib\unittest\loader.py", line 325, in _get_module_from_name
+    __import__(name)
+  File "<isolated-workspace>\legacy_source\tests\test_ui.py", line 6, in <module>
+    from PySide6.QtCore import QPoint, Qt
+ModuleNotFoundError: No module named 'PySide6'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
