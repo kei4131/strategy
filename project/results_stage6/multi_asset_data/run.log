@@ -1,0 +1,9 @@
+2026-12-06 (Asia/Shanghai) 6.3.4-B1 data build and verification
+Historical cutoff 2026-12-04; baseline 3c6b819d13adbc8854bbda023fd8514f5ec1f604; pre-work checkpoint 9ef6371.
+Acquisition final request log: 19 cache hits, 2 downloads, 1 unavailable (FRED FX tail read timeout). Cumulative cached provider inputs: 21 payloads. Archived FX retained without extension.
+During integration fixed unnamed scheduled calendar index, empty action column type, legacy execution constructor and cross-market datetime precision. Excluded halted 513500 mark and verified economic bridge.
+Final build completed: 43 processed sequence records, no blocked records. Admissibility is a separate check.
+58 tests passed: 20 new and 38 targeted regressions. See test_results.txt for the standalone invocation.
+Frozen manifest SHA-256 check: 27/27 files match. Git diff against base: no changes to previously tracked project or stage 01–05 files.
+Published only metadata, selected validation statistics, literature links, code and logs. External raw cache and standardized daily data remain outside the public repository.
+No proper portfolio experiment launched. B2, B3, C and D remain pending authorization.

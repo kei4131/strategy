@@ -1,0 +1,17 @@
+﻿asset_id,category,exposure,tenor_or_duration,previous_tool_library_id,previous_architecture_id
+CN_GROWTH,equity,domestic_growth,not_applicable,growth,EQ_GROWTH
+CN_DIV,equity,domestic_dividend_low_vol,not_applicable,dividend,EQ_DIV
+CN_300,equity,CSI300,not_applicable,cn300,EQ_CN
+CN_500,equity,CSI500,not_applicable,cn500,EQ_CN
+CN_A500,equity,CSIA500,not_applicable,a500,EQ_CN
+GOV_MID,bond,central_government,3–5y / ETF approx. 5y,bond_mid_gov,BOND_GOV
+POLICY_SHORT,bond,policy_bank,1–3y,bond_short_policy,BOND_POLICY
+POLICY_LONG,bond,policy_bank,7–10y,bond_long_policy,BOND_POLICY
+GOV_POLICY_SHORT,bond,government_and_policy_bank,0–3y,511580_post,BOND_SHORT
+POLICY_MID_OLD,bond,policy_bank,3–5y,511580_pre,BOND_POLICY
+CREDIT_SHORT,bond,credit_and_rate_mix,short,credit_short,BOND_CREDIT
+GOLD,commodity,gold_spot_exposure,not_applicable,gold,GOLD
+US_500,equity,SP500,not_applicable,us500,EQ_US
+US_100,equity,NASDAQ100,not_applicable,nasdaq100,EQ_US_GROWTH
+FX_USDCNY,fx,CNY_per_USD,not_applicable,DEXCHUS,FX
+CASH_INV,cash,investment_cash_only,on_demand_model,cash,CASH_INV
