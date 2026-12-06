@@ -32,3 +32,7 @@ python -m unittest discover -s project/stage6/asset_research_b2 -p "test_*.py" -
 ```
 
 统计表含数据等级、区间和右截尾；环境输出为描述结果；先前结果以`pre_final_b2_2_`保留。
+
+## B2-3复现
+
+运行 `python project/stage6/asset_research_b2/catalogue_b23.py`、`python project/stage6/asset_research_b2/costs_b23.py` 和 `python -m unittest discover -s project/stage6/asset_research_b2 -p "test_*.py" -v`。情景表采用gzip压缩；持续费用代理仅为假设，联接基金费用豁免与实际渠道费用须复核。
