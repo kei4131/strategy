@@ -28,16 +28,25 @@ class Verification(unittest.TestCase):
         self.assertEqual(sum(d.values()), 9000)
 
     def test_planned_spending_is_budget_line_not_pool(self):
+        # Match the proposal's stated 9,000/10,000 starting balances exactly.
+        ledger = Ledger({'A': 19000, 'B': 5000}, {('A', 'living'): 9000,
+                        ('A', 'reserve'): 10000, ('B', 'investment'): 5000})
         d = distribution(5000, 9000, 10000, 10000, 10000, planned_spending=2000)
         self.assertEqual(d, dict(living=1000, reserve=0, planned_spending=2000, investment=2000))
         self.assertNotIn('planned_spending', ('living', 'reserve', 'investment'))
+        self.assertEqual(distribution(2500, 9000, 8000, 10000, 10000, planned_spending=2000),
+                         dict(living=1000, reserve=1500, planned_spending=0, investment=0))
         for name, amount in d.items():
             pool = 'living' if name == 'planned_spending' else name
-            self.ledger.post(name, 'income', amount, account='A', pool=pool)
-        self.assertEqual(sum(self.ledger.accounts.values()), 20000)
-        self.assertEqual(self.ledger.total('living'), 9000)
-        self.assertEqual(self.ledger.total('reserve'), 4000)
-        self.assertEqual(self.ledger.total('investment'), 7000)
+            ledger.post(name, 'income', amount, account='A', pool=pool)
+        self.assertEqual(sum(ledger.accounts.values()), 29000)
+        self.assertEqual(ledger.accounts['A'], 24000)
+        self.assertEqual(ledger.total('living'), 12000)
+        self.assertEqual(ledger.total('reserve'), 10000)
+        self.assertEqual(ledger.total('investment'), 7000)
+        self.assertEqual({pool for _, pool in ledger.allocations}, {'living', 'reserve', 'investment'})
+        self.assertEqual([event['id'] for event in ledger.events if event['pool'] == 'living'],
+                         ['living', 'planned_spending'])
 
     def test_same_account_many_pools_and_inverse(self):
         self.ledger.post('1', 'account_transfer', 1000, account='A', pool='reserve', destination='B')

@@ -1,0 +1,9 @@
+2026-12-06 6.3.2-B1 public research run
+Checkpoint before experiment: 5b2a417c7d208933bbb3b4f1e5c694ca56b49305, pushed to origin/main.
+Sources: existing stage5 511010/511520 economic return diagnostics; existing stage5 strict equity returns; new ChinaBond government yield 2018-2026; new Eastmoney 006646 A unit NAV with manager dividend and annual-return cross-check.
+Cutoff: 2026-12-04. Fetch: 9 yearly ChinaBond queries selected 2229 government-curve dates; 006646 NAV 1921 rows. No interpolation or future data.
+Analysis: 12 basic statistics rows; 21 condition/asset rows; 27 capital/tool rows; 7 manager annual checks passed. No combination backtest.
+Tests: 8 B1 + 10 institution + 3 asset-foundation unittest = 21 pass; institution artificial scenarios 16/16; annual fund checks 7/7. See test_results.txt and institution_recheck/.
+6.2 correction: planned-spending test now matches actual starting pool balances and checks reserve priority as well as allocation and conservation. No production ledger extension.
+Frozen stage5 strategy/data/results diff: none. Only new stage6 B1 files, research documentation, and requested 6.2 test were changed.
+Known limitations: ETF bid-ask spread and broker contract not observed; 006646 daily NAV third-party series was audited against manager endpoints, not every official daily point; 511580 changed mandate; full economic returns missing for several other products; no selected historical equity crash by 20-session -15% in ETF matched sample.

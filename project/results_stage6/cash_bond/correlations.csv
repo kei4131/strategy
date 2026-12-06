@@ -1,0 +1,7 @@
+﻿asset,equity,n,start,end,pearson,spearman,basis
+511010,growth,1905,2019-01-21,2026-12-04,-0.20499276569179853,-0.14946298264708519,strict common daily market/economic returns
+511010,dividend,1905,2019-01-21,2026-12-04,-0.22518743142241865,-0.1410225433564024,strict common daily market/economic returns
+511520,growth,998,2022-10-26,2026-12-04,-0.2178992839083613,-0.20139222086554046,strict common daily market/economic returns
+511520,dividend,998,2022-10-26,2026-12-04,-0.0986946752305645,-0.06902772179845733,strict common daily market/economic returns
+006646,growth,1905,2019-01-21,2026-12-04,-0.053800629133663645,-0.006107418737470857,strict common daily market/economic returns
+006646,dividend,1905,2019-01-21,2026-12-04,-0.00071497611110836,0.03915441009704628,strict common daily market/economic returns
