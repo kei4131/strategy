@@ -25,6 +25,7 @@ def pair_exact_intervals(a,b):
  def validate(x):
   if not isinstance(x,pd.DataFrame) or not required.issubset(x.columns): raise ValueError("explicit interval metadata required")
   if x[list(required)].isna().any().any(): raise ValueError("missing interval metadata")
+  if not x.basis.isin({"return","price_index","fund_nav","fund_nav_verified_annual","economic_return"}).all(): raise ValueError("incompatible or unknown return basis")
   if not np.isfinite(pd.to_numeric(x.v,errors="coerce")).all(): raise ValueError("nonfinite returns")
   start=pd.to_datetime(x.start);end=pd.to_datetime(x.end)
   if not end.is_monotonic_increasing or end.duplicated().any() or (start>=end).any(): raise ValueError("invalid intervals")
@@ -46,11 +47,14 @@ def segment_returns(r,change_date,segment):
 def main():
  actions=[];aud=[];series=[]
  for code in ["510300","510500","159338","518880","513500","513100","511580","007364","270048"]:
-  u=pd.read_csv(RAW/f"{code}_unit.csv",parse_dates=["date"]).set_index("date")["value"].sort_index(); cp=RAW/f"{code}_cum.csv"; cum=pd.read_csv(cp,parse_dates=["date"]).set_index("date")["value"].sort_index()
+  u=pd.read_csv(RAW/f"{code}_unit.csv",parse_dates=["date"]).set_index("date")["value"]; cp=RAW/f"{code}_cum.csv"; cum=pd.read_csv(cp,parse_dates=["date"]).set_index("date")["value"];
+  if cum.index.has_duplicates or not cum.index.is_monotonic_increasing or not np.isfinite(cum.to_numpy()).all():raise ValueError("invalid cumulative NAV chronology")
   file=RAW/f"{code}_distribution.csv";d=pd.read_csv(file) if file.exists() else pd.DataFrame()
   cash={}
   if len(d):
-   d.ex_date=pd.to_datetime(d.ex_date); values=d.distribution_per_10.str.extract(r"([0-9]+\.[0-9]+)")[0].astype(float)/10
+   d.ex_date=pd.to_datetime(d.ex_date);
+   if d.ex_date.duplicated().any(): raise ValueError("duplicate distribution date requires review")
+   values=d.distribution_per_10.str.extract(r"([0-9]+\.[0-9]+)")[0].astype(float)/10
    for (_,v),c in zip(d.iterrows(),values):
     cash[v.ex_date]=cash.get(v.ex_date,0)+c
     known={("007364","2024-10-15"):(.0087,"https://cdn.efunds.com.cn/owch/data/bulletin/20241012/%E6%98%93%E6%96%B9%E8%BE%BE%E4%B8%AD%E5%80%BA1-3%E5%B9%B4%E6%94%BF%E7%AD%96%E6%80%A7%E9%87%91%E8%9E%8D%E5%80%BA%E6%8C%87%E6%95%B0%E8%AF%81%E5%88%B8%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E5%88%86%E7%BA%A2%E5%85%AC%E5%91%8A.pdf"),("270048","2024-01-11"):(.0109,"https://www.gffunds.com.cn/jjgg/zdsj/202401/t20240110_389457.shtml")}

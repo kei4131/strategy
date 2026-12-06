@@ -25,6 +25,9 @@ class QualityTests(unittest.TestCase):
   a=pd.DataFrame([row("2020-01-01","2020-01-02"),row("2020-01-03","2020-01-04")]);b=pd.DataFrame([row("2020-01-02","2020-01-04")])
   self.assertTrue(pair_exact_intervals(a,b).empty)
   with self.assertRaises(ValueError):pair_exact_intervals(a.drop(columns="start"),b)
+ def test_incompatible_basis_rejected(self):
+  a=pd.DataFrame([dict(start=pd.Timestamp("2020-01-01"),end=pd.Timestamp("2020-01-02"),v=.01,basis="price_level",market="CN",valuation_time="close")])
+  with self.assertRaises(ValueError):pair_exact_intervals(a,a)
  def test_invalid_values_and_order(self):
   for values in [[1,np.inf],[1,0],[1,np.nan]]:
    with self.assertRaises(ValueError):nav_returns(self.seq(values),self.empty(),self.empty())
