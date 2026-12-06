@@ -1,0 +1,164 @@
+[
+  {
+    "code": "510300",
+    "kind": "unit",
+    "rows": 3546,
+    "sha256": "7815380868cff482f8e21b275dff9de90fd1faa77dec8602db0df8b73bb9b26e",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "510300",
+    "kind": "cum",
+    "rows": 3546,
+    "sha256": "89383ab841668d8dbd6da63f50db0d8b0a42feda19d148bfae9a06536c93a28e",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "510300",
+    "kind": "distribution",
+    "rows": 14,
+    "sha256": "ffc896f84d590150d1791c07e5fc31be931cbae40103404fbb62fa2724beb862",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "510500",
+    "kind": "unit",
+    "rows": 3350,
+    "sha256": "fe5bf4ba2c2ee12c948e3575b719a57ec20ce8ad1e14d5f5cecf0af61691b3df",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "510500",
+    "kind": "cum",
+    "rows": 3350,
+    "sha256": "9430186026a9baf9c45eba1b691dd3008f67fa01213fe87811c801689ab5cdb6",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "510500",
+    "kind": "distribution",
+    "rows": 4,
+    "sha256": "1262a49f16a568eaca50f896b167148c06bd74747d102c23aa0b6f13329ae110",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "159338",
+    "kind": "unit",
+    "rows": 525,
+    "sha256": "f196facbbc19985e886195312855f86aebdb1ecb0d981712f408dc87cc14f721",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "159338",
+    "kind": "cum",
+    "rows": 525,
+    "sha256": "979ec77ec8b19898a549b2fc82cb6a99b9c2c204ae47cc0cd2c8ea0a6d53203a",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "159338",
+    "kind": "distribution",
+    "rows": 0,
+    "sha256": "cfba60ac662b5e1f6d33225d7e00c5f1255e56c942ce42fcc8c59dbcbdae9f51",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "518880",
+    "kind": "unit",
+    "rows": 3260,
+    "sha256": "33adf5b299c7386d1e5c839650b39ca9972f0f368bbbe4c252e4b521a13fc6ed",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "518880",
+    "kind": "cum",
+    "rows": 3260,
+    "sha256": "68e2b0fbb79f1064e371f49408d53058f98a8dc0a7808794149630ba110c6c50",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "518880",
+    "kind": "distribution",
+    "rows": 0,
+    "sha256": "cfba60ac662b5e1f6d33225d7e00c5f1255e56c942ce42fcc8c59dbcbdae9f51",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "513500",
+    "kind": "unit",
+    "rows": 3063,
+    "sha256": "6d6a8284966b02c1e18512e4c649d9ebb26230d7550bfb447a6eda1c7a4f5757",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "513500",
+    "kind": "cum",
+    "rows": 3063,
+    "sha256": "10fe425754ef896f8e757b125289121b327e767df67cd2897682a6b8b5278450",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "513500",
+    "kind": "distribution",
+    "rows": 0,
+    "sha256": "cfba60ac662b5e1f6d33225d7e00c5f1255e56c942ce42fcc8c59dbcbdae9f51",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "513100",
+    "kind": "unit",
+    "rows": 3267,
+    "sha256": "190582f71a4b0bb2ac033340e7b545ec389b9c2534009450066e2107ade174db",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "513100",
+    "kind": "cum",
+    "rows": 3267,
+    "sha256": "e75e6166531ea18b68519f90e04622514533b86b46eb4d7abf5f4b1e5d29d989",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  },
+  {
+    "code": "513100",
+    "kind": "distribution",
+    "rows": 0,
+    "sha256": "cfba60ac662b5e1f6d33225d7e00c5f1255e56c942ce42fcc8c59dbcbdae9f51",
+    "source": "AKShare fund_open_fund_info_em/Eastmoney",
+    "checked": "2026-12-06",
+    "version": "1.20.74"
+  }
+]

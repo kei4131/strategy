@@ -1,0 +1,16 @@
+﻿asset_a,asset_b,n,pearson,spearman,note
+007364,270048,522,0.7247843426756426,0.6499964374489451,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+007364,159338,522,-0.07460503185040092,-0.00830650243405883,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+007364,growth,522,-0.05943784162737722,0.006957030702061572,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+007364,dividend,522,-0.0849043821927285,-0.03692892135640933,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+007364,bond,522,0.7692384833000618,0.6880962972767203,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+270048,growth,522,-0.12882210068880115,-0.09492448343740317,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+270048,dividend,522,-0.06451782264815996,0.04838075506766486,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+270048,bond,522,0.7094230558092672,0.6644190061196427,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+159338,270048,522,-0.13049217413745962,-0.09564746834901015,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+159338,growth,522,0.9280688651942777,0.9133153300255444,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+159338,dividend,522,0.12404325971169958,0.005384223764923436,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+159338,bond,522,-0.16392023735424335,-0.14354306886008025,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+dividend,growth,522,-0.056989546180196554,-0.16276664097494967,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+bond,growth,522,-0.14707686559231542,-0.12370512272182782,same endpoint and preceding native observation; ETF carry includes possible stale valuation
+bond,dividend,522,-0.10182940913998197,-0.08026199551660487,same endpoint and preceding native observation; ETF carry includes possible stale valuation
