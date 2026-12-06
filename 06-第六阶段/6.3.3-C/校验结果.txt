@@ -1,0 +1,5 @@
+PASS: 10 unique nodes; all prerequisite references valid; graph acyclic
+PASS: 15 documented scenarios; transfer and market gain/loss examples recalculated
+PASS: 3 ordered milestone sets; 12 candidate stages across three architectures
+PASS: new Markdown local links resolve
+PASS: 27 frozen baseline file hashes match
