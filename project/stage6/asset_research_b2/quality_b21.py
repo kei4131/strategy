@@ -13,17 +13,25 @@ SOURCE={"510300":"https://epaper.stcn.com/paper/zqsb/html/2012-05/23/content_372
 
 def nav_returns(nav,cash,split,*,input_basis="raw_unit_nav"):
  if input_basis!="raw_unit_nav": raise ValueError("refuse double adjustment")
- if nav.index.has_duplicates or nav.isna().any() or (nav<=0).any(): raise ValueError("invalid nav")
+ if nav.index.has_duplicates or not nav.index.is_monotonic_increasing or not np.isfinite(nav.to_numpy()).all() or (nav<=0).any(): raise ValueError("invalid nav")
+ if cash.index.has_duplicates or split.index.has_duplicates or not np.isfinite(cash.to_numpy()).all() or not np.isfinite(split.to_numpy()).all(): raise ValueError("invalid or duplicate action")
  if not cash.index.isin(nav.index).all() or not split.index.isin(nav.index).all(): raise ValueError("unmatched event date")
  c=cash.reindex(nav.index,fill_value=0); f=split.reindex(nav.index,fill_value=1)
  if (f<=0).any() or (c<0).any():raise ValueError("invalid action")
  return ((nav*f+c)/nav.shift(1)-1).iloc[1:]
 
 def pair_exact_intervals(a,b):
- def frames(x):
-  return pd.DataFrame({"v":x,"start":x.index.to_series().shift(1)})
- z=frames(a).merge(frames(b),left_index=True,right_index=True,how="inner",suffixes=("_a","_b")).dropna()
- return z[z.start_a==z.start_b]
+ required={"start","end","v","basis","market","valuation_time"}
+ def validate(x):
+  if not isinstance(x,pd.DataFrame) or not required.issubset(x.columns): raise ValueError("explicit interval metadata required")
+  if x[list(required)].isna().any().any(): raise ValueError("missing interval metadata")
+  if not np.isfinite(pd.to_numeric(x.v,errors="coerce")).all(): raise ValueError("nonfinite returns")
+  start=pd.to_datetime(x.start);end=pd.to_datetime(x.end)
+  if not end.is_monotonic_increasing or end.duplicated().any() or (start>=end).any(): raise ValueError("invalid intervals")
+  return x
+ a=validate(a);b=validate(b)
+ z=a.merge(b,on=["start","end"],suffixes=("_a","_b"),validate="one_to_one")
+ return z[(z.market_a==z.market_b)&(z.valuation_time_a==z.valuation_time_b)]
 
 def fx_convert(local,fx):
  if (local<=0).any() or (fx<=0).any():raise ValueError("nonpositive")
