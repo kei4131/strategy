@@ -19,6 +19,26 @@ class Verification(unittest.TestCase):
             if d['investment']:
                 self.assertEqual(d['reserve']+4000, 10000)
 
+    def test_planned_spending_follows_necessary_reserve(self):
+        d = distribution(5000, 9000, 4000, 10000, 10000, planned_spending=2000)
+        self.assertEqual(d, dict(living=1000, reserve=4000, planned_spending=0, investment=0))
+        self.assertEqual(sum(d.values()), 5000)
+        d = distribution(9000, 9000, 4000, 10000, 10000, planned_spending=2000)
+        self.assertEqual(d, dict(living=1000, reserve=6000, planned_spending=2000, investment=0))
+        self.assertEqual(sum(d.values()), 9000)
+
+    def test_planned_spending_is_budget_line_not_pool(self):
+        d = distribution(5000, 9000, 10000, 10000, 10000, planned_spending=2000)
+        self.assertEqual(d, dict(living=1000, reserve=0, planned_spending=2000, investment=2000))
+        self.assertNotIn('planned_spending', ('living', 'reserve', 'investment'))
+        for name, amount in d.items():
+            pool = 'living' if name == 'planned_spending' else name
+            self.ledger.post(name, 'income', amount, account='A', pool=pool)
+        self.assertEqual(sum(self.ledger.accounts.values()), 20000)
+        self.assertEqual(self.ledger.total('living'), 9000)
+        self.assertEqual(self.ledger.total('reserve'), 4000)
+        self.assertEqual(self.ledger.total('investment'), 7000)
+
     def test_same_account_many_pools_and_inverse(self):
         self.ledger.post('1', 'account_transfer', 1000, account='A', pool='reserve', destination='B')
         self.assertEqual(sum(self.ledger.accounts.values()), 15000)
@@ -28,7 +48,8 @@ class Verification(unittest.TestCase):
     def test_confirmed_proposal_posts_only_the_external_amount(self):
         suggestion = distribution(15000, 6000, 4000, 10000, 10000)
         for pool, amount in suggestion.items():
-            self.ledger.post('confirmed_' + pool, 'income', amount, account='A', pool=pool)
+            if pool != 'planned_spending':
+                self.ledger.post('confirmed_' + pool, 'income', amount, account='A', pool=pool)
         self.assertEqual(sum(self.ledger.accounts.values()), 30000)
         self.assertEqual([self.ledger.total(pool) for pool in ('living', 'reserve', 'investment')],
                          [10000, 10000, 10000])

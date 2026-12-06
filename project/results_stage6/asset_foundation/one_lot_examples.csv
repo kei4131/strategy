@@ -1,0 +1,17 @@
+﻿asset,quote_date,raw_close,sampled_capital,assumption,one_lot_notional,one_lot_commission,one_lot_slippage,one_lot_cash_needed,one_lot_feasible,one_lot_friction_pct_of_capital
+growth_etf,2026-12-04,2.37,1000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",237.0,5,0.0474,242.0474,True,0.50474
+growth_etf,2026-12-04,2.37,1500,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",237.0,5,0.0474,242.0474,True,0.33649
+growth_etf,2026-12-04,2.37,5000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",237.0,5,0.0474,242.0474,True,0.10095
+growth_etf,2026-12-04,2.37,30000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",237.0,5,0.0474,242.0474,True,0.01682
+dividend_etf,2026-12-04,1.245,1000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",124.5,5,0.0249,129.5249,True,0.50249
+dividend_etf,2026-12-04,1.245,1500,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",124.5,5,0.0249,129.5249,True,0.33499
+dividend_etf,2026-12-04,1.245,5000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",124.5,5,0.0249,129.5249,True,0.1005
+dividend_etf,2026-12-04,1.245,30000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",124.5,5,0.0249,129.5249,True,0.01675
+treasury_etf,2026-12-04,141.595,1000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",14159.5,5,2.8319,14167.3319,False,0.78319
+treasury_etf,2026-12-04,141.595,1500,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",14159.5,5,2.8319,14167.3319,False,0.52213
+treasury_etf,2026-12-04,141.595,5000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",14159.5,5,2.8319,14167.3319,False,0.15664
+treasury_etf,2026-12-04,141.595,30000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",14159.5,5,2.8319,14167.3319,True,0.02611
+backup_policy_bond_etf,2026-12-04,119.18,1000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",11918.0,5,2.3836,11925.3836,False,0.73836
+backup_policy_bond_etf,2026-12-04,119.18,1500,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",11918.0,5,2.3836,11925.3836,False,0.49224
+backup_policy_bond_etf,2026-12-04,119.18,5000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",11918.0,5,2.3836,11925.3836,False,0.14767
+backup_policy_bond_etf,2026-12-04,119.18,30000,"100 shares; 3bp commission, 2bp slippage, CNY5 floor",11918.0,5,2.3836,11925.3836,True,0.02461

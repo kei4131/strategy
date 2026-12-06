@@ -16,15 +16,26 @@ def scenarios():
                          matches=expected == actual, status=status, basis=basis))
 
     for number, title, values, expected in [
-        (1, '收入足够保障后有余量', [15000, 6000, 4000, 10000, 10000], [4000, 6000, 5000]),
-        (2, '收入不足生活缺口', [2000, 6000, 4000, 10000, 10000], [2000, 0, 0]),
-        (3, '生活已足储备未足', [5000, 10000, 4000, 10000, 10000], [0, 5000, 0]),
-        (4, '目标均已满足', [3000, 10000, 10000, 10000, 10000], [0, 0, 3000]),
-        (7, '预先预算非必要消费已含生活保障目标', [5000, 9000, 10000, 12000, 10000], [3000, 0, 2000]),
+        (1, '收入足够保障后有余量', [15000, 6000, 4000, 10000, 10000], [4000, 6000, 0, 5000]),
+        (2, '收入不足生活缺口', [2000, 6000, 4000, 10000, 10000], [2000, 0, 0, 0]),
+        (3, '生活已足储备未足', [5000, 10000, 4000, 10000, 10000], [0, 5000, 0, 0]),
+        (4, '目标均已满足', [3000, 10000, 10000, 10000, 10000], [0, 0, 0, 3000]),
+        (7, '已规划非必要消费在必要储备之后', [5000, 9000, 10000, 10000, 10000, 2000], [1000, 0, 2000, 2000]),
     ]:
         actual = distribution(*values)
         assert sum(actual.values()) == values[0]
-        record(number, title, values, expected, list(actual.values()), '6.2.2 生活优先、储备其次，目标为人工输入；输出只是分配建议')
+        record(number, title, values, expected, list(actual.values()), '审查修正：基本生活、必要储备、计划消费、投资；目标为人工输入，输出只是分配建议')
+
+    for number, title, values, expected in [
+        (15, '储备缺口占用全部余款，计划消费暂不获分配',
+         [5000, 9000, 4000, 10000, 10000, 2000], [1000, 4000, 0, 0]),
+        (16, '储备补足后才分配计划消费',
+         [9000, 9000, 4000, 10000, 10000, 2000], [1000, 6000, 2000, 0]),
+    ]:
+        actual = distribution(*values)
+        assert sum(actual.values()) == values[0]
+        record(number, title, values, expected, list(actual.values()),
+               '人工边界：必要储备优先；计划消费是预算项目，不是新增资金池')
 
     record(5, '生活周期末余量', [12000, 10000],
            {'status': 'pending_decision', 'reviewable_surplus': 2000, 'executed': 0},
@@ -32,7 +43,7 @@ def scenarios():
     changed = {'increased_target': list(distribution(1000, 10000, 6000, 10000, 9000).values()),
                'decreased_target': release_review(6000, 4000)}
     record(6, '专项需求增加或减少', {'reserve': 6000, 'old_target': 6000, 'new_targets': [9000, 4000]},
-           {'increased_target': [0, 1000, 0], 'decreased_target': {
+           {'increased_target': [0, 1000, 0, 0], 'decreased_target': {
                'status': 'pending_decision', 'reviewable_surplus': 2000, 'executed': 0}}, changed,
            '专项与应急内部顺序未定，外层只检查给定合计目标', 'pending_decision')
     record(8, '必要支出超过可用储备', [20000, 5000, 5000, 15000],

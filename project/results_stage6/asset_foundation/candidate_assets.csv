@@ -1,0 +1,17 @@
+类别,子类,研究代理或例子,可用工具,主要经济来源,主要风险,可能功能,暴露重叠,现有研究数据,候选状态,来源
+现金,银行存款,活期或定期存款,银行存款,约定利息,机构与期限流动性及通胀,生活与储备候选,与货币基金的短端利率暴露,无个人账户数据且不采集,仅研究,https://xzfg.moj.gov.cn/front/law/detail?LawID=419
+现金,货币市场基金,无指定单只产品,场外基金或场内货币ETF,短期货币工具利息,净值及流动性与赎回,储备候选待流动性核验,存款及短债共同受短端利率影响,无一致历史序列,仅研究,https://www.investor.org.cn/xxzx/tjzl/tjnrgmjytx/bk/kj/202302/P020230227578532974708.pdf
+债券,直接国债,无指定券种,银行或交易所等渠道,票息与价格变动,久期与再投资及流动性,低信用风险固定收益候选,与国债ETF同利率风险,有中债财富指数但不是可成交价,仅研究,https://investor.szse.cn/warning/activities/bondIntroduction/t20210429_585717.html
+债券,国债ETF,511010仅作已研究工具,场内ETF,债券票息与价格,利率久期及ETF折溢价,组合债券模块候选,与直接国债重叠,2013-03-25至2026-12-04本地原始价及公司行动,既有研究候选,https://e.gtfund.com/etrade/Jijin/view/id/511010
+债券,政金债ETF,511520仅作已研究备用,场内ETF,政策性金融债票息与价格,更长久期与政策性银行信用及折溢价,备用债券研究,与国债但期限风险不同,2022-10-25至2026-12-04本地行情,既有研究备用,https://www.fullgoal.com.cn/contents/2022/11/10-696998a5be844ebbae0d1f8596ede5a8.html
+债券,纯债基金,无指定单只产品,场外开放式基金,债券票息与主动管理结果,信用久期及净值流动性,小额债券工具候选,与债券ETF同底层利率信用风险,无可靠配对净值,仅研究,https://www.investor.org.cn/xxzx/tzzkt/jj/jczs/202608/t20260818_928224.shtml
+红利权益,中证红利低波,指数H30269及ETF512890,场内ETF或场外联接基金,股息与股票价格,权益下跌与行业风格集中,红利权益模块,与高股息和宽基A股重叠,价格及全收益指数与ETF公司行动已有,既有研究标的,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H30269factsheet.pdf
+红利权益,高股息指数,中证红利等不同方法指数,ETF或场外指数基金,股息与股票价格,行业集中与股息陷阱,红利风格比较候选,与红利低波重叠显著,无统一历史工具数据,仅研究,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/researches/files/zh_CN/20260327180029-%E7%AD%96%E7%95%A5%E6%8C%87%E6%95%B0%E5%8F%8A%E6%8C%87%E6%95%B0%E5%8C%96%E6%8A%95%E8%B5%84%E5%8F%91%E5%B1%95%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%EF%BC%882025%EF%BC%89.pdf
+宽基权益,沪深300,000300指数,ETF或场外指数基金,大中盘股票盈利股息与估值,权益系统风险及权重集中,境内宽基候选,覆盖红利及成长部分股票,仅方法资料无本地同口径全收益与工具价,仅研究,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/000300_Index_Methodology_cn.pdf
+宽基权益,中证A500,000510指数,ETF或场外指数基金,跨行业A股股票回报,权益市场与行业风险,境内宽基候选,与沪深300及成长红利部分重叠,仅方法资料无本地同口径全收益与工具价,仅研究,https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/000510_Index_Methodology_cn.pdf
+成长权益,创业板指,399006及ETF159915,场内ETF或场外联接基金,成长企业盈利与估值变化,高波动及行业集中,成长风格候选,与科创及宽基共享科技和成长风险,价格及全收益指数和ETF公司行动已有,既有研究标的,https://static.efunds.com.cn/html/fund/159915_fundinfo.htm
+成长权益,科创类指数,科创50等须逐个核对方法,ETF或场外指数基金,科技企业盈利与估值,高波动与样本集中,成长风格扩展候选,与创业板和宽基成长股重叠,无本地统一数据,仅研究,https://www.szse.cn/www/investor/warning/t20210122_584364.html
+海外权益,标普500,标普500指数,境内QDII场外或跨境ETF,海外股票盈利与估值和人民币汇率,境外市场汇率额度时差溢价,海外分散候选,与纳指100共享美股巨头,无本地可靠配对工具数据,仅研究,https://investor.szse.cn/knowledge/fund/other/t20150128_538862.html
+海外权益,纳斯达克100,纳斯达克100指数,境内QDII场外或跨境ETF,海外科技股盈利与估值和人民币汇率,科技集中汇率额度时差溢价,海外成长候选,与标普500和境内成长的科技因子重叠,无本地可靠配对工具数据,仅研究,https://investor.szse.cn/knowledge/fund/other/t20150128_538862.html
+贵金属,黄金,黄金现货,黄金ETF或其他合规工具,金价变化无内生票息,价格汇率与保管及折溢价,非股债冲击研究候选,与美元和真实利率风险相关,无本地统一可用数据,仅研究,https://investor.szse.cn/knowledge/fund/etf/t20170503_538836.html
+其他,基础设施公募REITs,无指定单只产品,场内REITs,基础设施运营现金流与分配,项目经营估值流动性及价格折溢价,另类现金流研究候选,兼有权益利率和实体经营风险,无本地可比历史数据,仅研究,https://www.investor.org.cn/xxzx/tjzl/tjnrgmjytx/bk/kj/202302/P020230227574336525120.pdf

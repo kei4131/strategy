@@ -83,13 +83,20 @@ class Ledger:
             raise
 
 
-def distribution(income, living, reserve, living_target, reserve_target):
-    """Proposal only. Targets and spendable income are supplied artificial inputs."""
-    for value in (income, living, reserve, living_target, reserve_target):
+def distribution(income, living, reserve, living_target, reserve_target, planned_spending=0):
+    """Proposal: essential living, necessary reserve, planned optional spending, investment.
+
+    ``planned_spending`` is a budget line, not a fourth logical pool. If confirmed,
+    its cash is attributed to the living pool with a distinct budget record.
+    Targets and spendable income are supplied artificial inputs, not policy values.
+    """
+    for value in (income, living, reserve, living_target, reserve_target, planned_spending):
         money(value)
     living_add = min(income, max(0, living_target-living))
     reserve_add = min(income-living_add, max(0, reserve_target-reserve))
-    return dict(living=living_add, reserve=reserve_add, investment=income-living_add-reserve_add)
+    planned_add = min(income-living_add-reserve_add, planned_spending)
+    return dict(living=living_add, reserve=reserve_add, planned_spending=planned_add,
+                investment=income-living_add-reserve_add-planned_add)
 
 
 def release_review(balance, target):

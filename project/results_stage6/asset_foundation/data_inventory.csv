@@ -1,0 +1,9 @@
+﻿rows,valid_rows,invalid_rows,duplicate_valid_dates,first,last,series,basis
+3141,3141,0,0,2014-01-02,2026-12-04,growth_etf,raw unadjusted secondary-market price
+1909,1909,0,0,2019-01-18,2026-12-04,dividend_etf,raw unadjusted secondary-market price
+3329,3329,0,0,2013-03-25,2026-12-04,treasury_etf,raw unadjusted secondary-market price
+999,999,0,0,2022-10-25,2026-12-04,backup_policy_bond_etf,raw unadjusted secondary-market price
+4010,4009,1,0,2010-06-01,2026-12-03,growth_price_index,index price
+4010,4008,2,0,2010-06-01,2026-12-04,dividend_price_index,index price
+4010,4009,1,0,2010-06-01,2026-12-03,growth_total_index,index total return
+4010,4009,1,0,2010-06-01,2026-12-04,dividend_total_index,index total return

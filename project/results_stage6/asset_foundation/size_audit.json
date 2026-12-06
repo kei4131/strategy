@@ -1,0 +1,250 @@
+{
+  "worktree_bytes": 615008623,
+  "git_bytes": 441330677,
+  "pack_bytes": 246619413,
+  "file_count": 791,
+  "tracked_count": 783,
+  "top_level": [
+    {
+      "path": "project",
+      "bytes": 614070981
+    },
+    {
+      "path": "05-第五阶段",
+      "bytes": 417417
+    },
+    {
+      "path": "03-第三阶段",
+      "bytes": 157819
+    },
+    {
+      "path": "历史恢复",
+      "bytes": 103441
+    },
+    {
+      "path": "研究档案",
+      "bytes": 91335
+    },
+    {
+      "path": "04-第四阶段",
+      "bytes": 62979
+    },
+    {
+      "path": "02-第二阶段",
+      "bytes": 34504
+    },
+    {
+      "path": "06-第六阶段",
+      "bytes": 32505
+    },
+    {
+      "path": "01-第一阶段",
+      "bytes": 30775
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 3900
+    },
+    {
+      "path": "README.md",
+      "bytes": 1542
+    },
+    {
+      "path": "启动仪表盘.cmd",
+      "bytes": 1081
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 211
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 133
+    }
+  ],
+  "largest_files": [
+    {
+      "path": "project/results_stage5/portfolio_rebalancing/risk_rolling.csv.gz",
+      "bytes": 31657964
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/100000.parquet",
+      "bytes": 20649100
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/50000.parquet",
+      "bytes": 20640718
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/30000.parquet",
+      "bytes": 20621642
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/15000.parquet",
+      "bytes": 20541665
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/20000.parquet",
+      "bytes": 20375606
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/10000.parquet",
+      "bytes": 20337747
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/8000.parquet",
+      "bytes": 20332906
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/3000.parquet",
+      "bytes": 20268764
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/4000.parquet",
+      "bytes": 19975998
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/5000.parquet",
+      "bytes": 19854498
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/2000.parquet",
+      "bytes": 19812596
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/1500.parquet",
+      "bytes": 19699242
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/1498.parquet",
+      "bytes": 19686835
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/2500.parquet",
+      "bytes": 19619706
+    },
+    {
+      "path": "project/results_stage5/capital/daily_ledgers/1000.parquet",
+      "bytes": 19503825
+    },
+    {
+      "path": "project/results_stage5/execution/initial_entry_results.csv",
+      "bytes": 17034161
+    },
+    {
+      "path": "project/results_stage5/portfolio_rebalancing/daily_ideal_theory.npz",
+      "bytes": 15045228
+    },
+    {
+      "path": "project/results_stage5/portfolio_rebalancing/daily_flow.npz",
+      "bytes": 13861521
+    },
+    {
+      "path": "project/results_stage5/portfolio_risk/risk_rolling.csv.gz",
+      "bytes": 12675949
+    }
+  ],
+  "largest_historical_blobs": [
+    {
+      "bytes": 31657964,
+      "oid": "90933016a3079a3068fa53520e2efee7cbd02d82",
+      "path": "project/results_stage5/portfolio_rebalancing/risk_rolling.csv.gz"
+    },
+    {
+      "bytes": 20649100,
+      "oid": "d2ad92ab3c89c9e3f294bb71351ca3aefff9c07c",
+      "path": "project/results_stage5/capital/daily_ledgers/100000.parquet"
+    },
+    {
+      "bytes": 20640718,
+      "oid": "98565278e8212ad77f9abc151da1887975c180d5",
+      "path": "project/results_stage5/capital/daily_ledgers/50000.parquet"
+    },
+    {
+      "bytes": 20621642,
+      "oid": "ea4823fcdedfd6951fe82dd9ac8253590e2bf9eb",
+      "path": "project/results_stage5/capital/daily_ledgers/30000.parquet"
+    },
+    {
+      "bytes": 20541665,
+      "oid": "083f5df2b570aa2d6e3e74cdc8cad510c41e8f33",
+      "path": "project/results_stage5/capital/daily_ledgers/15000.parquet"
+    },
+    {
+      "bytes": 20375606,
+      "oid": "819aef496877502228e5b539591a1c3e684b5c79",
+      "path": "project/results_stage5/capital/daily_ledgers/20000.parquet"
+    },
+    {
+      "bytes": 20337747,
+      "oid": "7f239fa3d021770eb57ac70ae70b7168d9913e9e",
+      "path": "project/results_stage5/capital/daily_ledgers/10000.parquet"
+    },
+    {
+      "bytes": 20332906,
+      "oid": "13d12b88e324588fb21a8285f18854bd95c3cd5f",
+      "path": "project/results_stage5/capital/daily_ledgers/8000.parquet"
+    },
+    {
+      "bytes": 20268764,
+      "oid": "29af8c58d59aec07aae23c0c48209b3c3168272c",
+      "path": "project/results_stage5/capital/daily_ledgers/3000.parquet"
+    },
+    {
+      "bytes": 19975998,
+      "oid": "cf71b8c08f254e92903e862baa8c5483e7d46257",
+      "path": "project/results_stage5/capital/daily_ledgers/4000.parquet"
+    },
+    {
+      "bytes": 19854498,
+      "oid": "9ec76b2b2c86639595f1a80f3755b12a176f3929",
+      "path": "project/results_stage5/capital/daily_ledgers/5000.parquet"
+    },
+    {
+      "bytes": 19812596,
+      "oid": "f9c42b28abeb4f319aaa21934bda8c940b7da8e4",
+      "path": "project/results_stage5/capital/daily_ledgers/2000.parquet"
+    },
+    {
+      "bytes": 19699242,
+      "oid": "c28086ae490e9ac581a4b6b114cfa2fa5c882368",
+      "path": "project/results_stage5/capital/daily_ledgers/1500.parquet"
+    },
+    {
+      "bytes": 19686835,
+      "oid": "8861782c06572b6694fa5008784645878683cb42",
+      "path": "project/results_stage5/capital/daily_ledgers/1498.parquet"
+    },
+    {
+      "bytes": 19619706,
+      "oid": "2429af48428101d817ab68b4e63b325fe7e32785",
+      "path": "project/results_stage5/capital/daily_ledgers/2500.parquet"
+    },
+    {
+      "bytes": 19503825,
+      "oid": "524c228635106b206db6be3d50899e0bf37d92df",
+      "path": "project/results_stage5/capital/daily_ledgers/1000.parquet"
+    },
+    {
+      "bytes": 17034161,
+      "oid": "91c031d7f1e763385a3656d52bbd7cd5d3890395",
+      "path": "project/results_stage5/execution/initial_entry_results.csv"
+    },
+    {
+      "bytes": 15045228,
+      "oid": "5004fab5668cdd613cadaea8ea2926c9c2f593fa",
+      "path": "project/results_stage5/portfolio_rebalancing/daily_ideal_theory.npz"
+    },
+    {
+      "bytes": 13861521,
+      "oid": "d4d7b28c9ed664b1f6400b226b7ab1c32e944640",
+      "path": "project/results_stage5/portfolio_rebalancing/daily_flow.npz"
+    },
+    {
+      "bytes": 12675949,
+      "oid": "85ef01e35da4579555d52558d35a6327f07c2d73",
+      "path": "project/results_stage5/portfolio_risk/risk_rolling.csv.gz"
+    }
+  ],
+  "identical_large_file_groups": []
+}

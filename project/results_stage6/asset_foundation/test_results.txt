@@ -1,0 +1,8 @@
+test_drawdown (test_run.FoundationTests.test_drawdown) ... ok
+test_inventory_keeps_bad_and_duplicate_rows_visible (test_run.FoundationTests.test_inventory_keeps_bad_and_duplicate_rows_visible) ... ok
+test_lot_floor_and_budget (test_run.FoundationTests.test_lot_floor_and_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK
