@@ -1,0 +1,13 @@
+﻿domestic,foreign,us_previous_observation_lag,n,start,end,pearson,method
+沪深300,标普500,0,503,2024-10-15,2026-12-03,0.13457247357957802,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+沪深300,标普500,1,503,2024-10-15,2026-12-03,0.24068572259084978,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+沪深300,纳斯达克100,0,504,2024-10-15,2026-12-04,0.19163510286177451,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+沪深300,纳斯达克100,1,504,2024-10-15,2026-12-04,0.23279869684838275,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+创业板ETF,标普500,0,503,2024-10-15,2026-12-03,0.16638376976933542,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+创业板ETF,标普500,1,503,2024-10-15,2026-12-03,0.2326517713212623,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+创业板ETF,纳斯达克100,0,504,2024-10-15,2026-12-04,0.22777061119232386,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+创业板ETF,纳斯达克100,1,504,2024-10-15,2026-12-04,0.22679347160063237,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+红利低波ETF,标普500,0,503,2024-10-15,2026-12-03,-0.0882070017269154,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+红利低波ETF,标普500,1,503,2024-10-15,2026-12-03,0.09810033542192885,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+红利低波ETF,纳斯达克100,0,504,2024-10-15,2026-12-04,-0.09618983700668439,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing
+红利低波ETF,纳斯达克100,1,504,2024-10-15,2026-12-04,0.05650102832787577,date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing

@@ -12,17 +12,32 @@ def validate_dates(d):
  return d
 
 def level_returns(path,code,col,date,basis,market):
- x=pd.read_csv(path);d=validate_dates(x[date]);v=pd.to_numeric(x[col],errors="coerce");ok=v.notna()&np.isfinite(v)&(v>0);d=d[ok];v=v[ok];
+ x=pd.read_csv(path);d=validate_dates(x[date]);v=pd.to_numeric(x[col],errors="coerce")
+ if ((v.notna()) & ((~np.isfinite(v)) | (v<=0))).any():raise ValueError("invalid price")
+ if market!="US" and v.isna().any():raise ValueError("missing price")
+ if market=="US" and v.isna().any():print(f"{code}: {v.isna().sum()} FRED blank dates excluded; bridges remain explicit and require calendar verification")
+ ok=v.notna();d=d[ok];v=v[ok];
  return pd.DataFrame(dict(start=d.shift(1),end=d,v=v.pct_change(fill_method=None),basis=basis,market=market,valuation_time="close" if market=="CN" else "different_time")).iloc[1:].reset_index(drop=True)
+
+def complete_period_returns(f,freq):
+ periods=pd.DatetimeIndex(f.end).to_period(freq); vals=[]
+ for period in periods.unique():
+  g=f.loc[periods==period]; boundary=period.start_time; previous_business=boundary-pd.offsets.BDay(1); last_business=period.end_time.normalize()
+  if last_business.day_of_week>=5:last_business=last_business-pd.offsets.BDay(1)
+  if g.start.iloc[0]<=previous_business and g.end.iloc[-1]>=last_business:
+   vals.append(float((1+g.v).prod()-1))
+ return vals
 
 def calc(f,start=None):
  if start is not None:f=f[f.start>=pd.Timestamp(start)]
  if len(f)<3:return None
- if f.v.isna().any() or not np.isfinite(f.v).all():raise ValueError("nonfinite return")
- r=f.v.to_numpy();w=np.cumprod(1+r);peak=np.maximum.accumulate(np.r_[1,w])[1:];dd=w/peak-1;t=int(np.argmin(dd));recovery=np.flatnonzero(w[t:]>=peak[t]-1e-12);n=(f.end.iloc[-1]-f.start.iloc[0]).days/365.2425
- monthly=pd.Series(r,index=pd.DatetimeIndex(f.end)).groupby(pd.DatetimeIndex(f.end).to_period("M")).apply(lambda x:(1+x).prod()-1).iloc[1:-1]
- yearly=pd.Series(r,index=pd.DatetimeIndex(f.end)).groupby(pd.DatetimeIndex(f.end).to_period("Y")).apply(lambda x:(1+x).prod()-1).iloc[1:-1]
- return dict(worst_day=min(r),worst_complete_month=monthly.min() if len(monthly) else None,worst_complete_year=yearly.min() if len(yearly) else None,start=f.start.iloc[0].date(),end=f.end.iloc[-1].date(),observations=len(f),cumulative=w[-1]-1,cagr=w[-1]**(1/n)-1,vol=np.std(r,ddof=1)*np.sqrt(252),mdd=dd[t],recovery_obs=int(recovery[0]) if len(recovery) else None,recovery_status="recovered" if len(recovery) else "right_censored")
+ f=f.reset_index(drop=True)
+ if f[["start","end","v"]].isna().any().any() or not np.isfinite(f.v.to_numpy()).all() or (f.v<=-1).any():raise ValueError("invalid return")
+ if not f.end.is_monotonic_increasing or f.end.duplicated().any() or (f.start>=f.end).any():raise ValueError("invalid dates")
+ if not (f.start.iloc[1:].to_numpy()==f.end.iloc[:-1].to_numpy()).all():raise ValueError("discontinuous return path")
+ r=f.v.to_numpy();wealth=np.r_[1.,np.cumprod(1+r)];peaks=np.maximum.accumulate(wealth);draw=wealth/peaks-1;trough=int(np.argmin(draw));peak=int(np.flatnonzero(wealth[:trough+1]>=peaks[trough]-1e-12)[-1]);after=np.flatnonzero(wealth[trough:]>=peaks[trough]-1e-12);recovered=bool(len(after));end_idx=trough+int(after[0]) if recovered else len(wealth)-1
+ dates=pd.DatetimeIndex([f.start.iloc[0],*f.end.tolist()]);years=(dates[-1]-dates[0]).days/365.2425;monthly=complete_period_returns(f,"M");yearly=complete_period_returns(f,"Y")
+ return dict(start=dates[0].date(),end=dates[-1].date(),observations=len(f),cumulative=wealth[-1]-1,cagr=wealth[-1]**(1/years)-1,vol=np.std(r,ddof=1)*np.sqrt(252),mdd=draw[trough],peak_date=dates[peak].date(),trough_date=dates[trough].date(),recovery_date=str(dates[end_idx].date()) if recovered else "",peak_to_end_obs=end_idx-peak,trough_to_end_obs=end_idx-trough,peak_to_end_days=(dates[end_idx]-dates[peak]).days,trough_to_end_days=(dates[end_idx]-dates[trough]).days,recovery_status="recovered" if recovered else "right_censored",worst_day=min(r),worst_complete_month=min(monthly) if monthly else None,worst_complete_year=min(yearly) if yearly else None,complete_period_rule="conservative weekday endpoints; holiday periods may be excluded")
 
 def main():
  datasets={}
@@ -43,7 +58,8 @@ def main():
   if code=="511580": datasets[code]=datasets[code][datasets[code].start>=pd.Timestamp("2024-12-31")].reset_index(drop=True)
  rows=[];rolling=[]
  for name,f in datasets.items():
-  f=f.dropna(subset=["start","v"]);datasets[name]=f
+  if f[["start","v"]].isna().any().any(): raise ValueError(f"{name}: missing start or return; no silent removal")
+  datasets[name]=f
   for period in [20,60,252]:
    if len(f)<period:continue
    ser=f.v.rolling(period,min_periods=period).apply(lambda v:np.prod(1+v)-1,raw=True).dropna()
@@ -74,5 +90,10 @@ def main():
     q=a.join(b.assign(us=b.us.shift(lag)),how="inner").dropna();q=q[q.index>=pd.Timestamp("2024-10-15")]
     cross.append(dict(domestic=cn,foreign=us,us_previous_observation_lag=lag,n=len(q),start=q.index.min(),end=q.index.max(),pearson=q.cn.corr(q.us),method="date labels only; lag refers to previous US observation; markets asynchronous and intervals may differ; not strict pairing"))
  pd.DataFrame(cross).to_csv(OUT/"b2_2_cross_market_descriptive.csv",index=False,encoding="utf-8-sig")
+ gold=[];g=datasets["人民币黄金"][["end","v"]].set_index("end").rename(columns={"v":"gold"})
+ for name in ["沪深300","创业板ETF","红利低波ETF","国债ETF511010","007364","518880"]:
+  a=datasets[name][["end","v"]].set_index("end").rename(columns={"v":"asset"});q=g.join(a,how="inner").dropna();q=q[q.index>=pd.Timestamp("2024-10-15")]
+  gold.append(dict(asset=name,first=q.index.min(),last=q.index.max(),n=len(q),pearson=q.gold.corr(q.asset),spearman=q.gold.rank().corr(q.asset.rank()),note="same end-date labels only; SGE session timing unverified; intervals and price/NAV basis may differ; not synchronized"))
+ pd.DataFrame(gold).to_csv(OUT/"b2_2_gold_label_correlations.csv",index=False,encoding="utf-8-sig")
  print("statistics",len(rows),"pairs",len(corr))
 if __name__=="__main__":main()

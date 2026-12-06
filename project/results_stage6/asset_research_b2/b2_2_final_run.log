@@ -1,0 +1,9 @@
+COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/asset_research_b2/research_b22.py
+标普500: 96 FRED blank dates excluded; bridges remain explicit and require calendar verification
+纳斯达克100: 156 FRED blank dates excluded; bridges remain explicit and require calendar verification
+statistics 35 pairs 66
+EXIT: 0
+
+COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/asset_research_b2/environments_b22.py
+conditions 7
+EXIT: 0

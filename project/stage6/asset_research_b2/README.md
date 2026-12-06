@@ -22,3 +22,13 @@ python -m unittest discover -s project/stage6/asset_research_b2 -p "test_*.py" -
 ```
 
 `fetch_b21.py`已存在的输入直接作为缓存，缺失文件才下载；遇限流即停止。公司行动、累计净值与年度核验详情见结果目录的 `b2_1_*.csv`。QDII不同市场收盘及FRED中午汇率不同时，禁止视为同步成交。原有 `fetch.py` 不能替代公司行动独立核验。
+
+## B2-2 收尾复现
+
+```powershell
+python project/stage6/asset_research_b2/research_b22.py
+python project/stage6/asset_research_b2/environments_b22.py
+python -m unittest discover -s project/stage6/asset_research_b2 -p "test_*.py" -v
+```
+
+统计表含数据等级、区间和右截尾；环境输出为描述结果；先前结果以`pre_final_b2_2_`保留。
