@@ -1,0 +1,17 @@
+Checkpoint e5ccc4d pushed before experimentation.
+python -B project/stage6/portfolio_feasibility/run_b.py --out <empty-directory>
+{'portfolios': 1536, 'holdings': 5650, 'maintenance': 864, 'maintenance_steps': 3780, 'tool_evidence': 17, 'prior_pair_evidence': 10, 'historical_risk': 99}
+algorithm_status
+optimal_solver_tolerance    736
+independent_budget          352
+greedy_strict_descent       352
+infeasible                   96
+status
+independent_budget          288
+greedy_strict_descent       288
+optimal_solver_tolerance    288
+elapsed 17.6s
+Exit 0.
+Initial pip installation to the user directory failed with WinError 5. Installed scipy 1.18.1 to a writable dependency directory and set PYTHONPATH.
+Initial complete run returned 6 HiGHS status 4 rows for mixed T7, capital 100000. Final code retries these without presolve and logs the first error and optimal retry in portfolios.csv.gz. All 96 infeasible rows in the 5pp cap tests are preserved.
+Final Python, SciPy, NumPy, pandas and Matplotlib versions are in manifest.json. PYTHONHASHSEED=0.
