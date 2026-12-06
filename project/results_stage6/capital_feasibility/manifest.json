@@ -1,0 +1,40 @@
+{
+  "snapshot": "2026-12-04",
+  "python": "3.12.0",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "inputs": [
+    {
+      "path": "project/results_stage5/portfolio_data/market/511010_unadjusted.csv",
+      "sha256": "0c6895b5074e67b51fd16d672064c365991c2c34e4206313f36a1f84a616ba41"
+    },
+    {
+      "path": "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/etf_159915_raw.csv",
+      "sha256": "faf6284603e25f83fbc28dc444437b4a58701d68ed64922b7af693f28c1d3e66"
+    },
+    {
+      "path": "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/etf_512890_raw.csv",
+      "sha256": "495ea49679f3159d0a580bd5c2b97b432a6a2deac138dda17233f629c07d21c0"
+    },
+    {
+      "path": "project/results_stage6/asset_research_b2/b2_3_tools.csv",
+      "sha256": "660679556d601472419e70d21ee050ede6d5b6b74e45c8ba7179d0b38b902b50"
+    },
+    {
+      "path": "project/results_stage6/asset_research_b2/b2_3_cost_feasibility.csv.gz",
+      "sha256": "46c957c317ccd70ec9b5ac1a4d05df5af1f8192875db33e079599c044a97cb56"
+    },
+    {
+      "path": "project/stage6/asset_research_b2/costs_b23.py",
+      "sha256": "afcacc959b74db29c9a7b4641c7d61a73dac6ff0201b104870a24006fd8cb556"
+    },
+    {
+      "path": "project/results_stage5/capital/capital_performance.csv",
+      "sha256": "cd7bfcab4987fab0627cf84cb8054129d227edd6f384231ccae85fb3dc99cde6"
+    }
+  ],
+  "code_sha256": "c8c4e740ca332d9e48d4324dfeff3025162ed5c56be9534978bb701643092aab",
+  "etf_rows": 5544,
+  "fund_rows": 11264,
+  "threshold_rows": 2016
+}

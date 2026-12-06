@@ -1,0 +1,5 @@
+COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/capital_feasibility/run.py --out <empty-output-directory>
+ETF 5544 fund 11264 threshold 2016
+COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/capital_feasibility/audit.py
+manual audit passed: 159915 budget conservation; 511010 first lot and 10% P=C/w
+EXIT: 0
