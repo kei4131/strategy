@@ -1,0 +1,26 @@
+[
+  {
+    "symbol": "sh000300",
+    "rows": 4109,
+    "source": "Sina via AKShare index_zh_daily_sina",
+    "sha256": "9775e2643341020854440893797397a8f959dfb5841ac6968a3753935c7f3288",
+    "checked": "2026-12-06",
+    "basis": "price index; 000510 prepublication backcast"
+  },
+  {
+    "symbol": "sh000905",
+    "rows": 4109,
+    "source": "Sina via AKShare index_zh_daily_sina",
+    "sha256": "f2df7ae72309a3ea32c95a71c219a3ffdc5b5a633e0f87d0dc6e65b18cd81197",
+    "checked": "2026-12-06",
+    "basis": "price index; 000510 prepublication backcast"
+  },
+  {
+    "symbol": "sh000510",
+    "rows": 4109,
+    "source": "Sina via AKShare index_zh_daily_sina",
+    "sha256": "c1b2fbbcc9a2e4d0d72209455197a50337b79ce7a06ffecd3c8f7ef13b841111",
+    "checked": "2026-12-06",
+    "basis": "price index; 000510 prepublication backcast"
+  }
+]

@@ -1,0 +1,10 @@
+COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/asset_research_b2/quality_b21.py
+EXIT: 0
+
+COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/asset_research_b2/inventory_b21.py
+inventory 16 hashed 48
+EXIT: 0
+
+COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/asset_research_b2/prepare_fx_b21.py
+rows 6684
+EXIT: 0
