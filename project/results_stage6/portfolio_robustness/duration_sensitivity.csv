@@ -1,0 +1,13 @@
+﻿duration_years,yield_shock_bps,price_change,evidence
+1,50,-0.005,artificial
+1,100,-0.01,artificial
+1,200,-0.02,artificial
+3,50,-0.015,artificial
+3,100,-0.03,artificial
+3,200,-0.06,artificial
+5,50,-0.025,artificial
+5,100,-0.05,artificial
+5,200,-0.1,artificial
+8,50,-0.04,artificial
+8,100,-0.08,artificial
+8,200,-0.16,artificial

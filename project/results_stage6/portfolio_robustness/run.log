@@ -1,0 +1,8 @@
+2026-12-07 (Asia/Shanghai). Pre-registered checkpoint 39f1b93, reviewed B2 03f2df6.
+Read-only verification of prior source, private and public manifests before analysis. 27 frozen SHA-256 hashes matched, original B2 preregistration checked unchanged across da92ca7..03f2df6.
+First integration attempt stopped while constructing the corrected indicator row because the two independent risk-HHI calculations shared a field name. Merged reporting dictionaries explicitly; no criterion changed.
+First combined regression run found one wording mismatch in the evidence-scope test. Made the partial-execution exclusion of portfolio CAGR scaling explicit. Final 102 tests passed.
+109 representative IDs, 98 archived paths reused, 89 identical-endpoint pairs, 11,565 rolling rows, 24 one-time period reinitializations and 5+5 one-shot shocks plus 12 duration cases. No new strategy path.
+18 B3 independent checks passed. B2 independent tally corrected to 18, original unchanged.
+Commands: python -m stage6.portfolio_robustness.run --cache CACHE --b1 STANDARDIZED --b2 FROZEN_PATHS --public EMPTY_SUMMARY --private EMPTY_PRIVATE. Full repeat manifest SHA-256 83edbc1698c998249cc5cbb9b7dbe35476a2e988913fa4ccc98562fafbb05f9c.
+Private window, underwater episode and calendar-level correlation files remain local. No acquisition, no optimization, no C or D.
