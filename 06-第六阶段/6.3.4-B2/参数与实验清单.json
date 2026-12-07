@@ -1,0 +1,5630 @@
+{
+  "review_base": "127e9923cf2d630d18e78116728201ec7b1f4165",
+  "cutoff": "2026-12-04",
+  "capital": 100000.0,
+  "fee_bps": [
+    3,
+    2
+  ],
+  "weight_order": [
+    "D",
+    "G",
+    "W",
+    "B",
+    "C",
+    "A"
+  ],
+  "experiments": [
+    {
+      "id": "E01_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E02_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E03_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E04_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E05_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E06_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E07_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E08_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E09_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E10_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E11_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.375,
+        0.375,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E12_M1",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_EQ100_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_B25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_C25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_B50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_C50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_B75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_C75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_EQ100_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_B25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.375,
+        0.375,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_C25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.375,
+        0.375,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_B50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_C50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_B75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.125,
+        0.125,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_C75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.125,
+        0.125,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_EQ100_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_B25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_C25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_B50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_C50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_B75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_C75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_EQ100_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_B25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.375,
+        0.1875,
+        0.1875,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_C25_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.375,
+        0.1875,
+        0.1875,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_B50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_C50_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_B75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.125,
+        0.0625,
+        0.0625,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_C75_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0.125,
+        0.0625,
+        0.0625,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "B100_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "C100_M1",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M1",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_BASE_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B5_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B5_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E5_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E5_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P5_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P5_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B10_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B10_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E10_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E10_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P10_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P10_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B20_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B20_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E20_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E20_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P20_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P20_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_BASE_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B5_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B5_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E5_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E5_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P5_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P5_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B10_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B10_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E10_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E10_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P10_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P10_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B20_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B20_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E20_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E20_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P20_AU_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P20_C_M1",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_BASE_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B5_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B5_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E5_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E5_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P5_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P5_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B10_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B10_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E10_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E10_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P10_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P10_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B20_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B20_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E20_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E20_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P20_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P20_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_BASE_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B5_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B5_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E5_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E5_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P5_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P5_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B10_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B10_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E10_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E10_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P10_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P10_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B20_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B20_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E20_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E20_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P20_AU_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P20_C_M1",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M1",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "E01_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E02_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E03_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E04_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E05_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E06_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E07_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E08_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E09_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E10_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E11_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.375,
+        0.375,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E12_M2",
+      "family": "style",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_EQ100_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_B25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_C25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_B50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_C50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_B75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q1_C75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_EQ100_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_B25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.375,
+        0.375,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_C25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.375,
+        0.375,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_B50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_C50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_B75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.125,
+        0.125,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_C75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.125,
+        0.125,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_EQ100_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_B25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_C25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_B50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_C50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_B75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q3_C75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_EQ100_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_B25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.375,
+        0.1875,
+        0.1875,
+        0.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_C25_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.375,
+        0.1875,
+        0.1875,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_B50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_C50_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_B75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.125,
+        0.0625,
+        0.0625,
+        0.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q4_C75_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0.125,
+        0.0625,
+        0.0625,
+        0.0,
+        0.75,
+        0.0
+      ]
+    },
+    {
+      "id": "B100_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "C100_M2",
+      "family": "bond",
+      "panel": "domestic",
+      "mechanism": "M2",
+      "weights": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_BASE_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B5_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B5_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E5_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E5_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P5_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P5_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B10_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B10_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E10_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E10_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P10_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P10_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B20_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_B20_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E20_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_E20_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P20_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ1_P20_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_BASE_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B5_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B5_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E5_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E5_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P5_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P5_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B10_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B10_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E10_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E10_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P10_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P10_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B20_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_B20_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E20_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_E20_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P20_AU_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_label_GQ2_P20_C_M2",
+      "family": "gold",
+      "panel": "gold_label",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_BASE_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B5_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B5_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E5_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E5_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P5_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P5_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.475,
+        0.0,
+        0.0,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B10_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B10_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E10_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E10_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P10_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P10_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.45,
+        0.0,
+        0.0,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B20_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_B20_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E20_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_E20_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.3,
+        0.0,
+        0.0,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P20_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ1_P20_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.4,
+        0.0,
+        0.0,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_BASE_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B5_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B5_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.45,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E5_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E5_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.5,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P5_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.0,
+        0.05
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P5_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.2375,
+        0.11875,
+        0.11875,
+        0.475,
+        0.05,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B10_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B10_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.4,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E10_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E10_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.5,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P10_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.0,
+        0.1
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P10_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.225,
+        0.1125,
+        0.1125,
+        0.45,
+        0.1,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B20_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_B20_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.25,
+        0.125,
+        0.125,
+        0.3,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E20_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_E20_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.15,
+        0.075,
+        0.075,
+        0.5,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P20_AU_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "id": "gold_week_GQ2_P20_C_M2",
+      "family": "gold",
+      "panel": "gold_week",
+      "mechanism": "M2",
+      "weights": [
+        0.2,
+        0.1,
+        0.1,
+        0.4,
+        0.2,
+        0.0
+      ]
+    },
+    {
+      "id": "E05_Q",
+      "family": "frequency_sensitivity",
+      "panel": "domestic",
+      "mechanism": "Q",
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "E11_Q",
+      "family": "frequency_sensitivity",
+      "panel": "domestic",
+      "mechanism": "Q",
+      "weights": [
+        0.375,
+        0.375,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "Q2_B50_Q",
+      "family": "frequency_sensitivity",
+      "panel": "domestic",
+      "mechanism": "Q",
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "pairs": [
+    [
+      "E04_M1",
+      "E01_M1",
+      "growth_for_dividend_25"
+    ],
+    [
+      "E07_M1",
+      "E01_M1",
+      "broad_for_dividend_25"
+    ],
+    [
+      "E10_M1",
+      "E04_M1",
+      "broad_for_dividend_25"
+    ],
+    [
+      "E10_M1",
+      "E05_M1",
+      "broad_for_growth_25"
+    ],
+    [
+      "E11_M1",
+      "E05_M1",
+      "broad_for_proportional_equity_25"
+    ],
+    [
+      "E12_M1",
+      "E06_M1",
+      "broad_for_growth_25"
+    ],
+    [
+      "Q1_B25_M1",
+      "Q1_C25_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q1_B25_M1",
+      "Q1_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q1_C25_M1",
+      "Q1_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q1_B50_M1",
+      "Q1_C50_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q1_B50_M1",
+      "Q1_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q1_C50_M1",
+      "Q1_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q1_B75_M1",
+      "Q1_C75_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q1_B75_M1",
+      "Q1_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q1_C75_M1",
+      "Q1_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B25_M1",
+      "Q2_C25_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q2_B25_M1",
+      "Q2_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q2_C25_M1",
+      "Q2_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B50_M1",
+      "Q2_C50_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q2_B50_M1",
+      "Q2_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q2_C50_M1",
+      "Q2_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B75_M1",
+      "Q2_C75_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q2_B75_M1",
+      "Q2_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q2_C75_M1",
+      "Q2_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B50_M1",
+      "Q1_B50_M1",
+      "equity_structure_same_bond_share"
+    ],
+    [
+      "Q3_B25_M1",
+      "Q3_C25_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q3_B25_M1",
+      "Q3_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q3_C25_M1",
+      "Q3_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q3_B50_M1",
+      "Q3_C50_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q3_B50_M1",
+      "Q3_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q3_C50_M1",
+      "Q3_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q3_B75_M1",
+      "Q3_C75_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q3_B75_M1",
+      "Q3_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q3_C75_M1",
+      "Q3_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q3_B50_M1",
+      "Q1_B50_M1",
+      "equity_structure_same_bond_share"
+    ],
+    [
+      "Q4_B25_M1",
+      "Q4_C25_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q4_B25_M1",
+      "Q4_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q4_C25_M1",
+      "Q4_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q4_B50_M1",
+      "Q4_C50_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q4_B50_M1",
+      "Q4_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q4_C50_M1",
+      "Q4_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q4_B75_M1",
+      "Q4_C75_M1",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q4_B75_M1",
+      "Q4_EQ100_M1",
+      "bond_for_equity"
+    ],
+    [
+      "Q4_C75_M1",
+      "Q4_EQ100_M1",
+      "cash_for_equity"
+    ],
+    [
+      "Q4_B50_M1",
+      "Q1_B50_M1",
+      "equity_structure_same_bond_share"
+    ],
+    [
+      "gold_label_GQ1_B5_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_B5_AU_M1",
+      "gold_label_GQ1_B5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_B5_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_E5_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_E5_AU_M1",
+      "gold_label_GQ1_E5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_E5_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_P5_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_P5_AU_M1",
+      "gold_label_GQ1_P5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_P5_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_B10_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_B10_AU_M1",
+      "gold_label_GQ1_B10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_B10_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_E10_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_E10_AU_M1",
+      "gold_label_GQ1_E10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_E10_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_P10_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_P10_AU_M1",
+      "gold_label_GQ1_P10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_P10_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_B20_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_B20_AU_M1",
+      "gold_label_GQ1_B20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_B20_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_E20_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_E20_AU_M1",
+      "gold_label_GQ1_E20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_E20_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_P20_AU_M1",
+      "gold_label_GQ1_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_P20_AU_M1",
+      "gold_label_GQ1_P20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_P20_C_M1",
+      "gold_label_GQ1_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_B5_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_B5_AU_M1",
+      "gold_label_GQ2_B5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_B5_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_E5_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_E5_AU_M1",
+      "gold_label_GQ2_E5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_E5_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_P5_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_P5_AU_M1",
+      "gold_label_GQ2_P5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_P5_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_B10_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_B10_AU_M1",
+      "gold_label_GQ2_B10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_B10_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_E10_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_E10_AU_M1",
+      "gold_label_GQ2_E10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_E10_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_P10_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_P10_AU_M1",
+      "gold_label_GQ2_P10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_P10_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_B20_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_B20_AU_M1",
+      "gold_label_GQ2_B20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_B20_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_E20_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_E20_AU_M1",
+      "gold_label_GQ2_E20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_E20_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_P20_AU_M1",
+      "gold_label_GQ2_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_P20_AU_M1",
+      "gold_label_GQ2_P20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_P20_C_M1",
+      "gold_label_GQ2_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_B5_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_B5_AU_M1",
+      "gold_week_GQ1_B5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_B5_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_E5_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_E5_AU_M1",
+      "gold_week_GQ1_E5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_E5_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_P5_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_P5_AU_M1",
+      "gold_week_GQ1_P5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_P5_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_B10_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_B10_AU_M1",
+      "gold_week_GQ1_B10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_B10_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_E10_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_E10_AU_M1",
+      "gold_week_GQ1_E10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_E10_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_P10_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_P10_AU_M1",
+      "gold_week_GQ1_P10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_P10_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_B20_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_B20_AU_M1",
+      "gold_week_GQ1_B20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_B20_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_E20_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_E20_AU_M1",
+      "gold_week_GQ1_E20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_E20_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_P20_AU_M1",
+      "gold_week_GQ1_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_P20_AU_M1",
+      "gold_week_GQ1_P20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_P20_C_M1",
+      "gold_week_GQ1_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_B5_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_B5_AU_M1",
+      "gold_week_GQ2_B5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_B5_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_E5_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_E5_AU_M1",
+      "gold_week_GQ2_E5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_E5_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_P5_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_P5_AU_M1",
+      "gold_week_GQ2_P5_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_P5_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_B10_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_B10_AU_M1",
+      "gold_week_GQ2_B10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_B10_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_E10_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_E10_AU_M1",
+      "gold_week_GQ2_E10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_E10_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_P10_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_P10_AU_M1",
+      "gold_week_GQ2_P10_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_P10_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_B20_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_B20_AU_M1",
+      "gold_week_GQ2_B20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_B20_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_E20_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_E20_AU_M1",
+      "gold_week_GQ2_E20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_E20_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_P20_AU_M1",
+      "gold_week_GQ2_BASE_M1",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_P20_AU_M1",
+      "gold_week_GQ2_P20_C_M1",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_P20_C_M1",
+      "gold_week_GQ2_BASE_M1",
+      "cash_replacement_P"
+    ],
+    [
+      "E04_M2",
+      "E01_M2",
+      "growth_for_dividend_25"
+    ],
+    [
+      "E07_M2",
+      "E01_M2",
+      "broad_for_dividend_25"
+    ],
+    [
+      "E10_M2",
+      "E04_M2",
+      "broad_for_dividend_25"
+    ],
+    [
+      "E10_M2",
+      "E05_M2",
+      "broad_for_growth_25"
+    ],
+    [
+      "E11_M2",
+      "E05_M2",
+      "broad_for_proportional_equity_25"
+    ],
+    [
+      "E12_M2",
+      "E06_M2",
+      "broad_for_growth_25"
+    ],
+    [
+      "Q1_B25_M2",
+      "Q1_C25_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q1_B25_M2",
+      "Q1_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q1_C25_M2",
+      "Q1_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q1_B50_M2",
+      "Q1_C50_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q1_B50_M2",
+      "Q1_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q1_C50_M2",
+      "Q1_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q1_B75_M2",
+      "Q1_C75_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q1_B75_M2",
+      "Q1_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q1_C75_M2",
+      "Q1_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B25_M2",
+      "Q2_C25_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q2_B25_M2",
+      "Q2_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q2_C25_M2",
+      "Q2_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B50_M2",
+      "Q2_C50_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q2_B50_M2",
+      "Q2_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q2_C50_M2",
+      "Q2_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B75_M2",
+      "Q2_C75_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q2_B75_M2",
+      "Q2_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q2_C75_M2",
+      "Q2_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q2_B50_M2",
+      "Q1_B50_M2",
+      "equity_structure_same_bond_share"
+    ],
+    [
+      "Q3_B25_M2",
+      "Q3_C25_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q3_B25_M2",
+      "Q3_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q3_C25_M2",
+      "Q3_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q3_B50_M2",
+      "Q3_C50_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q3_B50_M2",
+      "Q3_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q3_C50_M2",
+      "Q3_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q3_B75_M2",
+      "Q3_C75_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q3_B75_M2",
+      "Q3_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q3_C75_M2",
+      "Q3_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q3_B50_M2",
+      "Q1_B50_M2",
+      "equity_structure_same_bond_share"
+    ],
+    [
+      "Q4_B25_M2",
+      "Q4_C25_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q4_B25_M2",
+      "Q4_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q4_C25_M2",
+      "Q4_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q4_B50_M2",
+      "Q4_C50_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q4_B50_M2",
+      "Q4_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q4_C50_M2",
+      "Q4_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q4_B75_M2",
+      "Q4_C75_M2",
+      "bond_for_cash_same_equity"
+    ],
+    [
+      "Q4_B75_M2",
+      "Q4_EQ100_M2",
+      "bond_for_equity"
+    ],
+    [
+      "Q4_C75_M2",
+      "Q4_EQ100_M2",
+      "cash_for_equity"
+    ],
+    [
+      "Q4_B50_M2",
+      "Q1_B50_M2",
+      "equity_structure_same_bond_share"
+    ],
+    [
+      "gold_label_GQ1_B5_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_B5_AU_M2",
+      "gold_label_GQ1_B5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_B5_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_E5_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_E5_AU_M2",
+      "gold_label_GQ1_E5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_E5_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_P5_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_P5_AU_M2",
+      "gold_label_GQ1_P5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_P5_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_B10_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_B10_AU_M2",
+      "gold_label_GQ1_B10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_B10_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_E10_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_E10_AU_M2",
+      "gold_label_GQ1_E10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_E10_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_P10_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_P10_AU_M2",
+      "gold_label_GQ1_P10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_P10_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_B20_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_B20_AU_M2",
+      "gold_label_GQ1_B20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_B20_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ1_E20_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_E20_AU_M2",
+      "gold_label_GQ1_E20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_E20_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ1_P20_AU_M2",
+      "gold_label_GQ1_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ1_P20_AU_M2",
+      "gold_label_GQ1_P20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ1_P20_C_M2",
+      "gold_label_GQ1_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_B5_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_B5_AU_M2",
+      "gold_label_GQ2_B5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_B5_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_E5_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_E5_AU_M2",
+      "gold_label_GQ2_E5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_E5_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_P5_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_P5_AU_M2",
+      "gold_label_GQ2_P5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_P5_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_B10_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_B10_AU_M2",
+      "gold_label_GQ2_B10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_B10_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_E10_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_E10_AU_M2",
+      "gold_label_GQ2_E10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_E10_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_P10_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_P10_AU_M2",
+      "gold_label_GQ2_P10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_P10_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_B20_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_B20_AU_M2",
+      "gold_label_GQ2_B20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_B20_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_label_GQ2_E20_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_E20_AU_M2",
+      "gold_label_GQ2_E20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_E20_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_label_GQ2_P20_AU_M2",
+      "gold_label_GQ2_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_label_GQ2_P20_AU_M2",
+      "gold_label_GQ2_P20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_label_GQ2_P20_C_M2",
+      "gold_label_GQ2_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_B5_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_B5_AU_M2",
+      "gold_week_GQ1_B5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_B5_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_E5_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_E5_AU_M2",
+      "gold_week_GQ1_E5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_E5_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_P5_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_P5_AU_M2",
+      "gold_week_GQ1_P5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_P5_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_B10_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_B10_AU_M2",
+      "gold_week_GQ1_B10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_B10_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_E10_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_E10_AU_M2",
+      "gold_week_GQ1_E10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_E10_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_P10_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_P10_AU_M2",
+      "gold_week_GQ1_P10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_P10_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_B20_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_B20_AU_M2",
+      "gold_week_GQ1_B20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_B20_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ1_E20_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_E20_AU_M2",
+      "gold_week_GQ1_E20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_E20_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ1_P20_AU_M2",
+      "gold_week_GQ1_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ1_P20_AU_M2",
+      "gold_week_GQ1_P20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ1_P20_C_M2",
+      "gold_week_GQ1_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_B5_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_B5_AU_M2",
+      "gold_week_GQ2_B5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_B5_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_E5_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_E5_AU_M2",
+      "gold_week_GQ2_E5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_E5_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_P5_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_P5_AU_M2",
+      "gold_week_GQ2_P5_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_P5_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_B10_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_B10_AU_M2",
+      "gold_week_GQ2_B10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_B10_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_E10_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_E10_AU_M2",
+      "gold_week_GQ2_E10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_E10_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_P10_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_P10_AU_M2",
+      "gold_week_GQ2_P10_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_P10_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_B20_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_B20_AU_M2",
+      "gold_week_GQ2_B20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_B20_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_B"
+    ],
+    [
+      "gold_week_GQ2_E20_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_E20_AU_M2",
+      "gold_week_GQ2_E20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_E20_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_E"
+    ],
+    [
+      "gold_week_GQ2_P20_AU_M2",
+      "gold_week_GQ2_BASE_M2",
+      "gold_replacement_P"
+    ],
+    [
+      "gold_week_GQ2_P20_AU_M2",
+      "gold_week_GQ2_P20_C_M2",
+      "gold_for_cash_same_other_weights"
+    ],
+    [
+      "gold_week_GQ2_P20_C_M2",
+      "gold_week_GQ2_BASE_M2",
+      "cash_replacement_P"
+    ],
+    [
+      "E05_Q",
+      "E05_M2",
+      "quarterly_vs_annual"
+    ],
+    [
+      "E11_Q",
+      "E11_M2",
+      "quarterly_vs_annual"
+    ],
+    [
+      "Q2_B50_Q",
+      "Q2_B50_M2",
+      "quarterly_vs_annual"
+    ],
+    [
+      "E01_M2",
+      "E01_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E02_M2",
+      "E02_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E03_M2",
+      "E03_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E04_M2",
+      "E04_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E05_M2",
+      "E05_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E06_M2",
+      "E06_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E07_M2",
+      "E07_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E08_M2",
+      "E08_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E09_M2",
+      "E09_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E10_M2",
+      "E10_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E11_M2",
+      "E11_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "E12_M2",
+      "E12_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q1_EQ100_M2",
+      "Q1_EQ100_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q1_B25_M2",
+      "Q1_B25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q1_C25_M2",
+      "Q1_C25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q1_B50_M2",
+      "Q1_B50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q1_C50_M2",
+      "Q1_C50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q1_B75_M2",
+      "Q1_B75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q1_C75_M2",
+      "Q1_C75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q2_EQ100_M2",
+      "Q2_EQ100_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q2_B25_M2",
+      "Q2_B25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q2_C25_M2",
+      "Q2_C25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q2_B50_M2",
+      "Q2_B50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q2_C50_M2",
+      "Q2_C50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q2_B75_M2",
+      "Q2_B75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q2_C75_M2",
+      "Q2_C75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q3_EQ100_M2",
+      "Q3_EQ100_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q3_B25_M2",
+      "Q3_B25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q3_C25_M2",
+      "Q3_C25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q3_B50_M2",
+      "Q3_B50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q3_C50_M2",
+      "Q3_C50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q3_B75_M2",
+      "Q3_B75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q3_C75_M2",
+      "Q3_C75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q4_EQ100_M2",
+      "Q4_EQ100_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q4_B25_M2",
+      "Q4_B25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q4_C25_M2",
+      "Q4_C25_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q4_B50_M2",
+      "Q4_B50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q4_C50_M2",
+      "Q4_C50_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q4_B75_M2",
+      "Q4_B75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "Q4_C75_M2",
+      "Q4_C75_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "B100_M2",
+      "B100_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "C100_M2",
+      "C100_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_BASE_M2",
+      "gold_label_GQ1_BASE_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_B5_AU_M2",
+      "gold_label_GQ1_B5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_B5_C_M2",
+      "gold_label_GQ1_B5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_E5_AU_M2",
+      "gold_label_GQ1_E5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_E5_C_M2",
+      "gold_label_GQ1_E5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_P5_AU_M2",
+      "gold_label_GQ1_P5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_P5_C_M2",
+      "gold_label_GQ1_P5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_B10_AU_M2",
+      "gold_label_GQ1_B10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_B10_C_M2",
+      "gold_label_GQ1_B10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_E10_AU_M2",
+      "gold_label_GQ1_E10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_E10_C_M2",
+      "gold_label_GQ1_E10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_P10_AU_M2",
+      "gold_label_GQ1_P10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_P10_C_M2",
+      "gold_label_GQ1_P10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_B20_AU_M2",
+      "gold_label_GQ1_B20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_B20_C_M2",
+      "gold_label_GQ1_B20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_E20_AU_M2",
+      "gold_label_GQ1_E20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_E20_C_M2",
+      "gold_label_GQ1_E20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_P20_AU_M2",
+      "gold_label_GQ1_P20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ1_P20_C_M2",
+      "gold_label_GQ1_P20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_BASE_M2",
+      "gold_label_GQ2_BASE_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_B5_AU_M2",
+      "gold_label_GQ2_B5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_B5_C_M2",
+      "gold_label_GQ2_B5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_E5_AU_M2",
+      "gold_label_GQ2_E5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_E5_C_M2",
+      "gold_label_GQ2_E5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_P5_AU_M2",
+      "gold_label_GQ2_P5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_P5_C_M2",
+      "gold_label_GQ2_P5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_B10_AU_M2",
+      "gold_label_GQ2_B10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_B10_C_M2",
+      "gold_label_GQ2_B10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_E10_AU_M2",
+      "gold_label_GQ2_E10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_E10_C_M2",
+      "gold_label_GQ2_E10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_P10_AU_M2",
+      "gold_label_GQ2_P10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_P10_C_M2",
+      "gold_label_GQ2_P10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_B20_AU_M2",
+      "gold_label_GQ2_B20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_B20_C_M2",
+      "gold_label_GQ2_B20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_E20_AU_M2",
+      "gold_label_GQ2_E20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_E20_C_M2",
+      "gold_label_GQ2_E20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_P20_AU_M2",
+      "gold_label_GQ2_P20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_label_GQ2_P20_C_M2",
+      "gold_label_GQ2_P20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_BASE_M2",
+      "gold_week_GQ1_BASE_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_B5_AU_M2",
+      "gold_week_GQ1_B5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_B5_C_M2",
+      "gold_week_GQ1_B5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_E5_AU_M2",
+      "gold_week_GQ1_E5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_E5_C_M2",
+      "gold_week_GQ1_E5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_P5_AU_M2",
+      "gold_week_GQ1_P5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_P5_C_M2",
+      "gold_week_GQ1_P5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_B10_AU_M2",
+      "gold_week_GQ1_B10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_B10_C_M2",
+      "gold_week_GQ1_B10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_E10_AU_M2",
+      "gold_week_GQ1_E10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_E10_C_M2",
+      "gold_week_GQ1_E10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_P10_AU_M2",
+      "gold_week_GQ1_P10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_P10_C_M2",
+      "gold_week_GQ1_P10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_B20_AU_M2",
+      "gold_week_GQ1_B20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_B20_C_M2",
+      "gold_week_GQ1_B20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_E20_AU_M2",
+      "gold_week_GQ1_E20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_E20_C_M2",
+      "gold_week_GQ1_E20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_P20_AU_M2",
+      "gold_week_GQ1_P20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ1_P20_C_M2",
+      "gold_week_GQ1_P20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_BASE_M2",
+      "gold_week_GQ2_BASE_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_B5_AU_M2",
+      "gold_week_GQ2_B5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_B5_C_M2",
+      "gold_week_GQ2_B5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_E5_AU_M2",
+      "gold_week_GQ2_E5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_E5_C_M2",
+      "gold_week_GQ2_E5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_P5_AU_M2",
+      "gold_week_GQ2_P5_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_P5_C_M2",
+      "gold_week_GQ2_P5_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_B10_AU_M2",
+      "gold_week_GQ2_B10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_B10_C_M2",
+      "gold_week_GQ2_B10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_E10_AU_M2",
+      "gold_week_GQ2_E10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_E10_C_M2",
+      "gold_week_GQ2_E10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_P10_AU_M2",
+      "gold_week_GQ2_P10_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_P10_C_M2",
+      "gold_week_GQ2_P10_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_B20_AU_M2",
+      "gold_week_GQ2_B20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_B20_C_M2",
+      "gold_week_GQ2_B20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_E20_AU_M2",
+      "gold_week_GQ2_E20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_E20_C_M2",
+      "gold_week_GQ2_E20_C_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_P20_AU_M2",
+      "gold_week_GQ2_P20_AU_M1",
+      "annual_vs_drift"
+    ],
+    [
+      "gold_week_GQ2_P20_C_M2",
+      "gold_week_GQ2_P20_C_M1",
+      "annual_vs_drift"
+    ]
+  ],
+  "etf_weight_order": [
+    "rotation",
+    "dividend",
+    "growth",
+    "bond"
+  ],
+  "etf": {
+    "R0": [
+      0,
+      0.5,
+      0,
+      0.5
+    ],
+    "R1": [
+      0,
+      0.25,
+      0.25,
+      0.5
+    ],
+    "R2": [
+      0.25,
+      0.25,
+      0,
+      0.5
+    ],
+    "R3": [
+      0.25,
+      0.125,
+      0.125,
+      0.5
+    ],
+    "R4": [
+      0.5,
+      0,
+      0,
+      0.5
+    ],
+    "S5_B": [
+      0.125,
+      0.375,
+      0,
+      0.5
+    ],
+    "S5_D": [
+      0.375,
+      0.125,
+      0,
+      0.5
+    ],
+    "R2_D75": [
+      0,
+      0.4375,
+      0.0625,
+      0.5
+    ],
+    "R2_G75": [
+      0,
+      0.3125,
+      0.1875,
+      0.5
+    ],
+    "R2_EQ": [
+      0,
+      0.375,
+      0.125,
+      0.5
+    ],
+    "R3_D75": [
+      0,
+      0.3125,
+      0.1875,
+      0.5
+    ],
+    "R3_G75": [
+      0,
+      0.1875,
+      0.3125,
+      0.5
+    ],
+    "R3_EQ": [
+      0,
+      0.25,
+      0.25,
+      0.5
+    ],
+    "R4_D75": [
+      0,
+      0.375,
+      0.125,
+      0.5
+    ],
+    "R4_G75": [
+      0,
+      0.125,
+      0.375,
+      0.5
+    ],
+    "R4_EQ": [
+      0,
+      0.25,
+      0.25,
+      0.5
+    ]
+  },
+  "etf_reused": {
+    "R0": "A",
+    "S5_B": "B",
+    "R2": "C",
+    "S5_D": "D",
+    "R4": "E"
+  },
+  "paused": {
+    "F2_ETF_510300": "行动及历史执行条件未完成核验",
+    "F4_GOLD_ETF_EXEC": "黄金工具行动及执行条件不完整",
+    "F5_F6_OVERSEAS_EXEC_AND_RANK": "无海外日频全收益及点时披露，暂停正式组合和工具执行",
+    "F5_STRICT_SYNC": "双边估值、发布和历史可得时点未充分核验",
+    "ETF_M2": "ETF 层保留 5.4.2 无外层调拨逐笔口径，年度场内调拨不补做",
+    "L2_POLICY_TOOL": "场外披露和执行证据不足，保留条件净值及核验年度"
+  },
+  "scale": {
+    "theory_paths": 74,
+    "conditional_gold_paths": 152,
+    "references": 16,
+    "reused_full_etf_groups": 5,
+    "new_full_etf_groups": 7,
+    "registered_pairs_before_etf": 427,
+    "paused_branches": 6
+  }
+}
