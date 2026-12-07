@@ -1,0 +1,13 @@
+{
+  "paths": 93,
+  "historical": 77,
+  "synthetic_paths": 16,
+  "valuations": 136314,
+  "trades": 1035,
+  "demands": 23,
+  "b2_events": 220,
+  "b2_exceptions": 15,
+  "frozen": 27,
+  "gate_tests": 19,
+  "max_exact_residual": 0.0
+}

@@ -1,0 +1,12 @@
+Independent verification from CSV and the frozen C3-B verifier.
+Deterministic main outputs: 17 files including manifest; SHA-256 matches.
+Deterministic supplement: supplementary cases and 1035-row denominator table were independently reproduced.
+First-run and final-run differences: manifest.json, performance.csv, run.log; all cash, risk and order event artifacts are identical.
+193 tests passed (19 added and 174 prior), 0 failed, 0 skipped.
+outputs SHA-256 verified: 16
+inputs SHA-256 verified: 17
+code SHA-256 verified: 57
+CSV ledger: paths=93, marks=136314, fills=1035, sale demands=22
+Maximum absolute residuals in CNY (marks, PnL and flows, net flows): 0 0 0
+Whole demands audited: 23; demands with actual fills: 22; anchor-ratio error: 0
+Ticket cost rows: 1035
