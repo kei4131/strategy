@@ -1,0 +1,5 @@
+registered 53; methods 371; detail rows 1652; seed 63511; synthetic 18
+complete enumerations 47; mismatches 0; maximum actual L1 proxy penalty 0.00714609180125
+fault branches 6; passed 6; unsolicited solver or program failures 0
+exact economic reconciliation for 364 verified state projections; frozen match 27
+frontier rows 882; selected tradeoff rows 99; sensitivity rows 105

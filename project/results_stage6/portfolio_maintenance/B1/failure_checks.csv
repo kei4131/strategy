@@ -1,0 +1,7 @@
+﻿id,expected,status,original_preserved,confirmed_cash_before,free_after,tickets,held,passed,solver,primary_status,primary_incumbent_cny,dual_bound_cny,relative_gap,nodes,tie_passes,time_limit_seconds,integer_tolerance,tie_cny,solver_note,injection,error_type,trace,requires_investigation
+X-error,solver_failure,solver_failure,True,90,90,0,True,True,SciPy milp / HiGHS,4,,,,,0,1.0,1e-06,1e-06,injected solver response,,,,
+X-timeout_empty,time_limit_no_incumbent,time_limit_no_incumbent,True,90,90,0,True,True,SciPy milp / HiGHS,1,,,,,0,1.0,1e-06,1e-06,injected solver response,,,,
+X-timeout_valid,time_limit_incumbent,time_limit_incumbent,True,90,7249/250,2,False,True,SciPy milp / HiGHS,1,57.991999999999884,57.991999999999884,0.0,1.0,0,1.0,1e-06,1e-06,injected limit imposed on actual valid incumbent,,,,
+X-overspend,invalid_candidate_retained,invalid_candidate_retained,True,90,90,0,True,True,,,,,,,,,,,,gross_only,InvalidPlan,make_plan:152 -> evaluate:224,
+X-precision,invalid_candidate_retained,invalid_candidate_retained,True,90,90,0,True,True,,,,,,,,,,,,,SolverError,make_plan:139 -> choose:135 -> quantity_vector:120,
+X-unexpected,internal_error,internal_error,True,90,90,0,True,True,,,,,,,,,,,,,KeyError,make_plan:139 -> choose:134 -> solve:42 -> solve:38,True
