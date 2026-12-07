@@ -1,0 +1,451 @@
+﻿case_id,method,scope,status,solver,solver_status,solver_message,exact_objective,independent_objective,difference,tolerance
+S01,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+S01,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,0,0.0,0.0,1e-08
+S01,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+S02,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/21,0.047619047619047616,0.0,1e-08
+S02,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,1/882,0.0011337868480725643,1.951563910473908e-18,1e-08
+S02,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/42,0.023809523809523808,0.0,1e-08
+S03,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/4,0.25,0.0,1e-08
+S03,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,1/32,0.031250000000000035,3.469446951953614e-17,1e-08
+S03,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/8,0.125,0.0,1e-08
+S04,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5/7,0.7142857142857143,0.0,1e-08
+S04,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,25/98,0.2551020408163267,1.6653345369377348e-16,1e-08
+S04,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5/14,0.35714285714285715,0.0,1e-08
+S05,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),16/55,0.2909090909090909,0.0,1e-08
+S05,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,96/3025,0.03173553719008265,6.938893903907228e-18,1e-08
+S05,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),8/55,0.14545454545454545,0.0,1e-08
+S06,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),546/505,1.0811881188118813,0.0,1e-08
+S06,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,131198/255025,0.5144515243603569,1.1102230246251565e-16,1e-08
+S06,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),273/505,0.5405940594059406,0.0,1e-08
+S07,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),174/625,0.2784,0.0,1e-08
+S07,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,7569/312500,0.024220799999999987,1.3877787807814457e-17,1e-08
+S07,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),87/625,0.13920000000000002,2.7755575615628914e-17,1e-08
+S08,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+S08,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,0,3.0393581934861066e-34,3.0393581934861066e-34,1e-08
+S08,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+E01,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/1399,0.0007147962830592942,3.393552799879629e-17,1e-08
+E01,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,1/3914402,2.554668631376913e-07,2.4246318115154347e-20,1e-08
+E01,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/2798,0.00035739814152966406,0.0,1e-08
+E02,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+E02,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,0,0.0,0.0,1e-08
+E02,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+E03,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+E03,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,0,4.81482486096809e-35,4.81482486096809e-35,1e-08
+E03,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+E04,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/11,0.0909090909090909,1.3877787807814457e-17,1e-08
+E04,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,3/968,0.003099173553719008,4.336808689942018e-19,1e-08
+E04,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/22,0.045454545454545456,0.0,1e-08
+E05,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/11,0.09090909090909091,0.0,1e-08
+E05,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,1/363,0.0027548209366391185,0.0,1e-08
+E05,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/22,0.045454545454545456,0.0,1e-08
+E06,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/5,0.2,0.0,1e-08
+E06,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,1/50,0.020000000000000007,6.938893903907228e-18,1e-08
+E06,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/10,0.1,0.0,1e-08
+E07,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4/5,0.8,0.0,1e-08
+E07,M4_L2,registered,passed,SLSQP,0,All independent variables were fixed by bounds at values that satisfy the constraints.,8/25,0.32000000000000006,5.551115123125783e-17,1e-08
+E07,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2/5,0.4,0.0,1e-08
+E08,M4_L1,registered,not_applicable,,,,,,,
+E08,M4_L2,registered,not_applicable,,,,,,,
+E08,M4_Linf,registered,not_applicable,,,,,,,
+E09,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+E09,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,0,0.0,0.0,1e-08
+E09,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+E10,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2/11,0.18181818181818182,0.0,1e-08
+E10,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,3/242,0.012396694214876018,1.5612511283791264e-17,1e-08
+E10,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/11,0.09090909090909091,0.0,1e-08
+E11,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2/25,0.07999999999999999,1.3877787807814457e-17,1e-08
+E11,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,2/625,0.0032000000000000006,4.336808689942018e-19,1e-08
+E11,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/25,0.04,0.0,1e-08
+E12,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2/21,0.09523809523809523,0.0,1e-08
+E12,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,1/294,0.0034013605442176904,3.469446951953614e-18,1e-08
+E12,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/21,0.047619047619047616,0.0,1e-08
+E13,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),37/110,0.3363636363636363,5.551115123125783e-17,1e-08
+E13,M4_L2,registered,passed,SLSQP,0,Optimization terminated successfully,1033/24200,0.04268595041322313,1.3877787807814457e-17,1e-08
+E13,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),37/220,0.16818181818181815,2.7755575615628914e-17,1e-08
+E14,M4_L1,registered,not_applicable,,,,,,,
+E14,M4_L2,registered,not_applicable,,,,,,,
+E14,M4_Linf,registered,not_applicable,,,,,,,
+E15,M4_L1,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5/11,0.45454545454545453,0.0,1e-08
+E15,M4_L2,registered,passed,SLSQP,0,All independent variables were fixed by bounds at values that satisfy the constraints.,21/242,0.08677685950413223,0.0,1e-08
+E15,M4_Linf,registered,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5/22,0.22727272727272727,0.0,1e-08
+F01,M4_L1,registered,not_applicable,,,,,,,
+F01,M4_L2,registered,not_applicable,,,,,,,
+F01,M4_Linf,registered,not_applicable,,,,,,,
+F02,M4_L1,registered,not_applicable,,,,,,,
+F02,M4_L2,registered,not_applicable,,,,,,,
+F02,M4_Linf,registered,not_applicable,,,,,,,
+F03,M4_L1,registered,not_applicable,,,,,,,
+F03,M4_L2,registered,not_applicable,,,,,,,
+F03,M4_Linf,registered,not_applicable,,,,,,,
+F04,M4_L1,registered,not_applicable,,,,,,,
+F04,M4_L2,registered,not_applicable,,,,,,,
+F04,M4_Linf,registered,not_applicable,,,,,,,
+F05,M4_L1,registered,not_applicable,,,,,,,
+F05,M4_L2,registered,not_applicable,,,,,,,
+F05,M4_Linf,registered,not_applicable,,,,,,,
+F06,M4_L1,registered,not_applicable,,,,,,,
+F06,M4_L2,registered,not_applicable,,,,,,,
+F06,M4_Linf,registered,not_applicable,,,,,,,
+F07,M4_L1,registered,not_applicable,,,,,,,
+F07,M4_L2,registered,not_applicable,,,,,,,
+F07,M4_Linf,registered,not_applicable,,,,,,,
+R001,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),172/753,0.2284196547144754,2.7755575615628914e-17,1e-08
+R001,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,200653/10206162,0.019659985800734893,3.469446951953614e-18,1e-08
+R001,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),86/753,0.1142098273572377,1.3877787807814457e-17,1e-08
+R002,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2047/4065,0.5035670356703568,1.1102230246251565e-16,1e-08
+R002,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,3569719/33048450,0.10801471778555423,1.3877787807814457e-17,1e-08
+R002,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2047/8130,0.2517835178351783,0.0,1e-08
+R003,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1644/4835,0.34002068252326784,0.0,1e-08
+R003,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,1265533/42079005,0.03007516456247007,2.0816681711721685e-17,1e-08
+R003,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1053/9670,0.10889348500517063,0.0,1e-08
+R004,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4942/13585,0.3637835848362164,0.0,1e-08
+R004,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,18317523/369104450,0.04962693622360823,1.3877787807814457e-17,1e-08
+R004,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2471/13585,0.1818917924181082,0.0,1e-08
+R005,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R005,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,7.946341811558664e-36,7.946341811558664e-36,1e-08
+R005,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R006,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),19667/32115,0.6123929627899736,0.0,1e-08
+R006,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,100108683/916776200,0.10919642438361715,1.3877787807814457e-16,1e-08
+R006,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5159/21410,0.24096216721158337,0.0,1e-08
+R007,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4831/10265,0.47062834875791526,0.0,1e-08
+R007,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,16149561/210740450,0.07663246899207062,4.163336342344337e-17,1e-08
+R007,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4831/20530,0.23531417437895763,0.0,1e-08
+R008,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1178/5045,0.23349851337958377,2.7755575615628914e-17,1e-08
+R008,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,19158/1018081,0.01881775615103317,0.0,1e-08
+R008,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),589/5045,0.11674925668979187,0.0,1e-08
+R009,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),887/2751,0.32242820792439114,0.0,1e-08
+R009,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,786769/15136002,0.05197997463266722,2.0816681711721685e-17,1e-08
+R009,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),887/5502,0.16121410396219557,0.0,1e-08
+R010,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2999/6985,0.4293486041517538,5.551115123125783e-17,1e-08
+R010,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,26982003/390321800,0.06912758395764725,1.3877787807814457e-17,1e-08
+R010,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2999/13970,0.21467430207587687,0.0,1e-08
+R011,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),19967/18105,1.102844518088926,2.220446049250313e-16,1e-08
+R011,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,35210243/131116410,0.2685418476604112,1.6653345369377348e-16,1e-08
+R011,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5377/18105,0.2969897818282243,0.0,1e-08
+R012,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),502/2185,0.22974828375286038,2.7755575615628914e-17,1e-08
+R012,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,565017/38193800,0.01479342196901067,6.938893903907228e-18,1e-08
+R012,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),749/8740,0.08569794050343249,0.0,1e-08
+R013,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R013,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,9.437056727497456e-33,9.437056727497456e-33,1e-08
+R013,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R014,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R014,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,4.81482486096809e-35,4.81482486096809e-35,1e-08
+R014,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R015,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),8321/25965,0.3204698632774889,5.551115123125783e-17,1e-08
+R015,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,54425777/1797816600,0.030273264247309774,1.0408340855860843e-17,1e-08
+R015,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2497/17310,0.14425187752744079,0.0,1e-08
+R016,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),204/625,0.3264,0.0,1e-08
+R016,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,605944/19140625,0.031657482448979604,1.3877787807814457e-17,1e-08
+R016,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),572/4375,0.13074285714285713,0.0,1e-08
+R017,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R017,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,1.2037062152420224e-35,1.2037062152420224e-35,1e-08
+R017,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R018,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1887/7240,0.2606353591160221,0.0,1e-08
+R018,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,10682307/419340800,0.025474046408076677,0.0,1e-08
+R018,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1887/14480,0.13031767955801105,0.0,1e-08
+R019,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5117/10695,0.4784478728377747,0.0,1e-08
+R019,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,3643669/45753210,0.07963745057450612,1.3877787807814457e-17,1e-08
+R019,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5117/21390,0.23922393641888734,0.0,1e-08
+R020,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),727/3935,0.1847522236340534,2.7755575615628914e-17,1e-08
+R020,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,1585587/123873800,0.01280001905164772,5.204170427930421e-18,1e-08
+R020,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),727/7870,0.09237611181702668,0.0,1e-08
+R021,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),29/1253,0.02314445331205106,1.734723475976807e-17,1e-08
+R021,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,2523/12560072,0.0002008746446676416,4.336808689942018e-19,1e-08
+R021,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),29/2506,0.01157222665602553,8.673617379884035e-18,1e-08
+R022,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1193/3327,0.3585813044785091,5.551115123125783e-17,1e-08
+R022,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,30242239/553446450,0.05464347815402916,1.3877787807814457e-17,1e-08
+R022,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),383/2218,0.172678088367899,0.0,1e-08
+R023,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),17017/28555,0.5959376641568902,0.0,1e-08
+R023,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,31222681/326155210,0.0957295178574643,5.551115123125783e-17,1e-08
+R023,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),11509/57110,0.20152337594116618,0.0,1e-08
+R024,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5758/15815,0.364084729687006,0.0,1e-08
+R024,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,24865923/500228450,0.04970913389672262,3.469446951953614e-17,1e-08
+R024,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2879/15815,0.182042364843503,0.0,1e-08
+R025,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),109/629,0.17329093799682038,2.7755575615628914e-17,1e-08
+R025,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,11881/791282,0.01501487459590893,1.3877787807814457e-17,1e-08
+R025,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),109/1258,0.08664546899841018,0.0,1e-08
+R026,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),429/755,0.5682119205298013,0.0,1e-08
+R026,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,1108247/10260450,0.1080115394548971,1.1102230246251565e-16,1e-08
+R026,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1171/4530,0.2584988962472406,0.0,1e-08
+R027,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3793/10830,0.3502308402585411,5.551115123125783e-17,1e-08
+R027,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,121209/2606420,0.04650401700416666,2.7755575615628914e-17,1e-08
+R027,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3793/21660,0.17511542012927053,0.0,1e-08
+R028,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),746/5205,0.14332372718539865,0.0,1e-08
+R028,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,73166/9030675,0.008101941438486056,6.938893903907228e-18,1e-08
+R028,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),373/5205,0.07166186359269934,1.3877787807814457e-17,1e-08
+R029,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),83/478,0.17364016736401675,0.0,1e-08
+R029,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,107949/7311488,0.014764299688380809,3.469446951953614e-18,1e-08
+R029,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),83/956,0.08682008368200839,1.3877787807814457e-17,1e-08
+R030,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2623/4610,0.5689804772234274,0.0,1e-08
+R030,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,20640387/170016800,0.12140204379802476,9.71445146547012e-17,1e-08
+R030,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2623/9220,0.2844902386117137,0.0,1e-08
+R031,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),22086/19285,1.1452424163857922,0.0,1e-08
+R031,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,913367851/2975289800,0.30698449979561654,0.0,1e-08
+R031,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6683/19285,0.3465387606948406,0.0,1e-08
+R032,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),536/19055,0.028129099973760143,2.42861286636753e-17,1e-08
+R032,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,107736/363093025,0.0002967173495001723,5.421010862427522e-19,1e-08
+R032,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),268/19055,0.014064549986880084,0.0,1e-08
+R033,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),317/1839,0.1723762914627515,0.0,1e-08
+R033,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,100489/6763842,0.014856792929225732,5.204170427930421e-18,1e-08
+R033,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),317/3678,0.08618814573137575,0.0,1e-08
+R034,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),8781/23995,0.36595123984163364,5.551115123125783e-17,1e-08
+R034,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,206644003/4606080200,0.04486330980515711,6.938893903907228e-18,1e-08
+R034,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),8011/47990,0.1669306105438633,0.0,1e-08
+R035,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4397/11205,0.3924141008478358,0.0,1e-08
+R035,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,25751317/451987290,0.05697354233124565,6.938893903907228e-18,1e-08
+R035,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5761/33615,0.17138182359065895,2.7755575615628914e-17,1e-08
+R036,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),12258/14965,0.8191112596057468,1.1102230246251565e-16,1e-08
+R036,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,37951726/223951225,0.16946424829781567,5.551115123125783e-17,1e-08
+R036,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3394/14965,0.2267958569996659,0.0,1e-08
+R037,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),775/3207,0.241658871219208,2.7755575615628914e-17,1e-08
+R037,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,600625/20569698,0.0291995050194709,2.7755575615628914e-17,1e-08
+R037,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),775/6414,0.12082943560960399,0.0,1e-08
+R038,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2911/7345,0.3963240299523485,5.551115123125783e-17,1e-08
+R038,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,25421763/431592200,0.058902276269126225,4.85722573273506e-17,1e-08
+R038,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2911/14690,0.19816201497617428,0.0,1e-08
+R039,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2792/11615,0.24037882049074474,2.7755575615628914e-17,1e-08
+R039,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,938453/53963290,0.017390581634292492,6.938893903907228e-18,1e-08
+R039,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1132/11615,0.09746018080068877,1.3877787807814457e-17,1e-08
+R040,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),67/595,0.11260504201680668,4.163336342344337e-17,1e-08
+R040,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,13467/2832200,0.004754960807852569,1.5612511283791264e-17,1e-08
+R040,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),67/1190,0.05630252100840336,0.0,1e-08
+R041,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),454/2473,0.1835826930853215,2.7755575615628914e-17,1e-08
+R041,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,154587/12231458,0.012638476950172286,3.2959746043559335e-17,1e-08
+R041,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),227/2473,0.09179134654266077,4.163336342344337e-17,1e-08
+R042,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),37/217,0.17050691244239627,5.551115123125783e-17,1e-08
+R042,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,27739/2354450,0.011781520100235742,1.734723475976807e-17,1e-08
+R042,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),37/434,0.08525345622119812,4.163336342344337e-17,1e-08
+R043,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5174/12055,0.42919950228121106,5.551115123125783e-17,1e-08
+R043,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,33752827/523162890,0.06451686013126814,4.163336342344337e-17,1e-08
+R043,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2587/12055,0.21459975114060553,2.7755575615628914e-17,1e-08
+R044,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R044,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,1.2082577250185566e-18,1.2082577250185566e-18,1e-08
+R044,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R045,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),221/694,0.31844380403458206,5.551115123125783e-17,1e-08
+R045,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,169627/3853088,0.04402365064073283,0.0,1e-08
+R045,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),221/1388,0.15922190201729106,0.0,1e-08
+R046,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),11309/12355,0.9153379198704976,1.1102230246251565e-16,1e-08
+R046,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,273840963/1221168200,0.22424508188143194,6.938893903907228e-16,1e-08
+R046,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7779/24710,0.314811817078106,0.0,1e-08
+R047,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6563/32095,0.2044866801682505,0.0,1e-08
+R047,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,945715/82407122,0.011476131880931368,8.673617379884035e-18,1e-08
+R047,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2218/32095,0.06910733759152517,1.3877787807814457e-17,1e-08
+R048,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4084/13695,0.2982110259218693,0.0,1e-08
+R048,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,2084882/62517675,0.033348680993015196,2.0816681711721685e-17,1e-08
+R048,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2042/13695,0.14910551296093466,0.0,1e-08
+R049,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),515/982,0.5244399185336048,1.1102230246251565e-16,1e-08
+R049,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,265225/1928648,0.1375186140757671,2.7755575615628914e-17,1e-08
+R049,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),515/1964,0.26221995926680247,0.0,1e-08
+R050,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1077/3049,0.35323056739914727,0.0,1e-08
+R050,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,22179001/464820050,0.04771524162952954,0.0,1e-08
+R050,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1077/6098,0.17661528369957363,0.0,1e-08
+R051,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),811/3695,0.21948579161028414,2.7755575615628914e-17,1e-08
+R051,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,394891/27306050,0.014461666919968266,1.9081958235744878e-17,1e-08
+R051,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),719/7390,0.09729364005412719,1.3877787807814457e-17,1e-08
+R052,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6322/18885,0.3347630394492983,5.551115123125783e-17,1e-08
+R052,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,9991921/237762150,0.04202485971799969,0.0,1e-08
+R052,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3161/18885,0.16738151972464918,0.0,1e-08
+R053,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R053,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,1.925929944387236e-34,1.925929944387236e-34,1e-08
+R053,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R054,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),17587/30015,0.5859403631517575,0.0,1e-08
+R054,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,232060159/1801800450,0.12879348487231224,2.220446049250313e-16,1e-08
+R054,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),17587/60030,0.29297018157587873,0.0,1e-08
+R055,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),686/15455,0.0443869297961825,3.469446951953614e-17,1e-08
+R055,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,136467/238857025,0.0005713334158792265,8.673617379884035e-19,1e-08
+R055,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),537/30910,0.0173730184406341,0.0,1e-08
+R056,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),516/1555,0.33183279742765276,0.0,1e-08
+R056,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,11210284/292581025,0.038315143642688385,6.938893903907228e-18,1e-08
+R056,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),535/3421,0.15638702133878984,2.7755575615628914e-17,1e-08
+R057,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),18/991,0.01816347124117057,3.469446951953614e-17,1e-08
+R057,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,243/1964162,0.0001237168828233114,4.87890977618477e-19,1e-08
+R057,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),9/991,0.009081735620585285,1.734723475976807e-17,1e-08
+R058,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7407/22315,0.3319291956083352,0.0,1e-08
+R058,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,164590947/3983673800,0.041316371586448714,4.163336342344337e-17,1e-08
+R058,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7407/44630,0.1659645978041676,0.0,1e-08
+R059,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),10237/29215,0.35040219065548517,0.0,1e-08
+R059,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,283195051/6828129800,0.04147476092209031,4.85722573273506e-17,1e-08
+R059,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),10237/58430,0.17520109532774258,0.0,1e-08
+R060,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3328/19065,0.17456071334906897,0.0,1e-08
+R060,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,1384448/121158075,0.011426790991850956,2.0816681711721685e-17,1e-08
+R060,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1664/19065,0.08728035667453449,0.0,1e-08
+R061,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),187/747,0.25033467202141896,5.551115123125783e-17,1e-08
+R061,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,34969/1488024,0.023500293006026848,6.245004513516506e-17,1e-08
+R061,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),187/1494,0.12516733601070948,2.7755575615628914e-17,1e-08
+R062,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4669/4280,1.0908878504672896,0.0,1e-08
+R062,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,65398683/146547200,0.44626361336142994,9.992007221626409e-16,1e-08
+R062,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4669/8560,0.5454439252336448,0.0,1e-08
+R063,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2094/4355,0.4808266360505167,5.551115123125783e-17,1e-08
+R063,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,906358/11379615,0.07964751004317812,2.7755575615628914e-17,1e-08
+R063,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1047/4355,0.24041331802525834,2.7755575615628914e-17,1e-08
+R064,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1474/7015,0.21012116892373486,0.0,1e-08
+R064,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,819666/49210225,0.016656416425651376,0.0,1e-08
+R064,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),32/305,0.10491803278688525,0.0,1e-08
+R065,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),145/1714,0.08459743290548426,1.3877787807814457e-17,1e-08
+R065,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,21025/5875592,0.003578362827098955,8.673617379884035e-19,1e-08
+R065,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),145/3428,0.04229871645274212,0.0,1e-08
+R066,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),16523/27185,0.607798418245356,1.1102230246251565e-16,1e-08
+R066,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,214445579/1478048450,0.14508697532885342,2.7755575615628914e-17,1e-08
+R066,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),16303/54370,0.2998528600331065,0.0,1e-08
+R067,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6771/13220,0.512178517397882,0.0,1e-08
+R067,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,13375337/174768400,0.07653178148910214,1.3877787807814457e-17,1e-08
+R067,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6151/26440,0.23263993948562783,0.0,1e-08
+R068,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4562/22185,0.20563443768311923,0.0,1e-08
+R068,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,5202961/328116150,0.01585707073546972,2.0816681711721685e-17,1e-08
+R068,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2281/22185,0.10281721884155962,0.0,1e-08
+R069,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R069,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,3.0814879110195774e-33,3.0814879110195774e-33,1e-08
+R069,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R070,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1517/5090,0.2980353634577603,0.0,1e-08
+R070,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,17520391/466345800,0.037569526733166686,6.938893903907228e-18,1e-08
+R070,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1517/10180,0.14901768172888016,0.0,1e-08
+R071,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2756/5665,0.48649602824360105,0.0,1e-08
+R071,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,15911387/256737800,0.0619752408877853,1.734723475976807e-16,1e-08
+R071,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),952/5665,0.1680494263018535,0.0,1e-08
+R072,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5048/16115,0.3132485262178095,0.0,1e-08
+R072,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,9555864/259693225,0.03679673969161122,9.020562075079397e-17,1e-08
+R072,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2524/16115,0.15662426310890476,0.0,1e-08
+R073,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),207/367,0.5640326975476839,0.0,1e-08
+R073,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,42849/269378,0.15906644195145872,1.6653345369377348e-16,1e-08
+R073,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),207/734,0.28201634877384196,0.0,1e-08
+R074,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3477/11165,0.3114196148678907,0.0,1e-08
+R074,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,9291349/249314450,0.037267591188557256,6.938893903907228e-18,1e-08
+R074,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3477/22330,0.15570980743394536,0.0,1e-08
+R075,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1043/1285,0.8116731517509728,0.0,1e-08
+R075,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,1104049/4953675,0.2228747344143489,2.7755575615628914e-17,1e-08
+R075,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1043/2570,0.4058365758754864,0.0,1e-08
+R076,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3802/11335,0.33542126157917956,5.551115123125783e-17,1e-08
+R076,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,5171466/128482225,0.04025043931174149,1.249000902703301e-16,1e-08
+R076,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1794/11335,0.15827084252315837,0.0,1e-08
+R077,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),57/3551,0.016051816389749327,3.8163916471489756e-17,1e-08
+R077,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,3249/25219202,0.00012883040470511341,2.168404344971009e-19,1e-08
+R077,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),57/7102,0.008025908194874682,0.0,1e-08
+R078,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2881/8145,0.3537139349294045,5.551115123125783e-17,1e-08
+R078,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,208183/4914150,0.04236398970320393,8.326672684688674e-17,1e-08
+R078,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2651/16290,0.1627378759975445,0.0,1e-08
+R079,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4024/7605,0.5291255752794214,0.0,1e-08
+R079,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,16192576/173508075,0.09332462480492619,4.163336342344337e-17,1e-08
+R079,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2012/7605,0.2645627876397107,0.0,1e-08
+R080,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1588/11545,0.1375487223906453,0.0,1e-08
+R080,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,963704/133287025,0.007230291170502157,2.6020852139652106e-18,1e-08
+R080,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),794/11545,0.06877436119532265,0.0,1e-08
+R081,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),68/2643,0.025728339008702236,3.469446951953614e-18,1e-08
+R081,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,578/2328483,0.0002482302855550151,7.589415207398531e-19,1e-08
+R081,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),34/2643,0.012864169504351125,8.673617379884035e-18,1e-08
+R082,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),291/1463,0.19890635680109367,2.7755575615628914e-17,1e-08
+R082,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,14456791/963166050,0.015009655915509077,1.214306433183765e-17,1e-08
+R082,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),291/2926,0.09945317840054685,2.7755575615628914e-17,1e-08
+R083,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),797/2765,0.28824593128390597,0.0,1e-08
+R083,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,635209/22935675,0.02769523896724207,6.938893903907228e-18,1e-08
+R083,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),797/5530,0.14412296564195298,0.0,1e-08
+R084,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),351/1705,0.20586510263929622,2.7755575615628914e-17,1e-08
+R084,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,369603/23256200,0.015892665181758015,3.122502256758253e-17,1e-08
+R084,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),351/3410,0.1029325513196481,0.0,1e-08
+R085,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1521/2473,0.6150424585523655,0.0,1e-08
+R085,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,2058273/12231458,0.16827699526908405,2.7755575615628914e-17,1e-08
+R085,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1521/4946,0.3075212292761828,5.551115123125783e-17,1e-08
+R086,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),10199/8555,1.1921683226183517,2.220446049250313e-16,1e-08
+R086,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,55802161/146376050,0.3812246675600275,2.7755575615628914e-16,1e-08
+R086,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6839/17110,0.39970777323202805,0.0,1e-08
+R087,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6311/13465,0.46869662086891944,0.0,1e-08
+R087,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,4911891/72522490,0.06772921062142241,1.3877787807814457e-17,1e-08
+R087,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2642/13465,0.196212402525065,2.7755575615628914e-17,1e-08
+R088,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3469/7370,0.4706919945725916,0.0,1e-08
+R088,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,10591723/108633800,0.09749933262023432,9.71445146547012e-17,1e-08
+R088,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),3469/14740,0.2353459972862958,0.0,1e-08
+R089,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),76/1799,0.04224569205113948,4.163336342344337e-17,1e-08
+R089,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,5421/6472802,0.0008375043760028487,1.3010426069826053e-18,1e-08
+R089,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),38/1799,0.02112284602556974,2.0816681711721685e-17,1e-08
+R090,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),45/139,0.3237410071942446,0.0,1e-08
+R090,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,11757079/279188450,0.04211162388701973,4.85722573273506e-17,1e-08
+R090,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),45/278,0.16187050359712227,2.7755575615628914e-17,1e-08
+R091,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),10037/28705,0.349660337920223,5.551115123125783e-17,1e-08
+R091,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,2109561/65918162,0.0320027278673213,0.0,1e-08
+R091,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4052/28705,0.14116007664170005,0.0,1e-08
+R092,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),33/353,0.09348441926345609,0.0,1e-08
+R092,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,363/124609,0.002913112215008546,8.673617379884035e-19,1e-08
+R092,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),33/706,0.04674220963172804,6.938893903907228e-18,1e-08
+R093,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R093,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,0.0,0.0,1e-08
+R093,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R094,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),149/1720,0.08662790697674419,0.0,1e-08
+R094,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,66603/23667200,0.002814147850189292,4.336808689942018e-19,1e-08
+R094,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),149/3440,0.043313953488372095,0.0,1e-08
+R095,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),19901/30665,0.6489809228762433,0.0,1e-08
+R095,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,8973169/75227378,0.11928062945381411,9.71445146547012e-17,1e-08
+R095,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),14987/61330,0.24436654165987282,0.0,1e-08
+R096,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4/123,0.032520325203252085,4.85722573273506e-17,1e-08
+R096,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,16/45387,0.00035252385044176013,3.686287386450715e-18,1e-08
+R096,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2/123,0.01626016260162605,3.122502256758253e-17,1e-08
+R097,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),317/1439,0.22029186935371786,0.0,1e-08
+R097,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,100489/4141442,0.024264253851677752,3.469446951953614e-18,1e-08
+R097,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),317/2878,0.11014593467685893,0.0,1e-08
+R098,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4379/6980,0.6273638968481375,0.0,1e-08
+R098,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,57526923/389763200,0.14759454715068024,2.7755575615628914e-17,1e-08
+R098,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4379/13960,0.31368194842406877,0.0,1e-08
+R099,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2622/7735,0.3389786683904331,0.0,1e-08
+R099,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,13674699/478641800,0.028569796871063206,1.2836953722228372e-16,1e-08
+R099,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2661/30940,0.08600517129928895,0.0,1e-08
+R100,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2/2545,0.0007858546168958563,1.7889335846010823e-17,1e-08
+R100,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,4/19431075,2.0585582634725695e-07,4.840316837525496e-17,1e-08
+R100,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1/2545,0.00039292730844792123,1.588356182691264e-17,1e-08
+R101,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),153/503,0.30417495029821073,0.0,1e-08
+R101,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,875533/24794882,0.035311037172913326,2.0816681711721685e-17,1e-08
+R101,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),153/1006,0.15208747514910537,0.0,1e-08
+R102,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2582/3465,0.7451659451659451,0.0,1e-08
+R102,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,6560833/30873150,0.21250934873830496,0.0,1e-08
+R102,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1291/3465,0.37258297258297257,0.0,1e-08
+R103,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4676/10795,0.43316350162112083,5.551115123125783e-17,1e-08
+R103,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,16124659/233064050,0.06918552646793873,2.7755575615628914e-17,1e-08
+R103,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2338/10795,0.21658175081056044,0.0,1e-08
+R104,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4392/7235,0.6070490670352453,0.0,1e-08
+R104,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,7335776/52345225,0.14014221927597026,0.0,1e-08
+R104,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2196/7235,0.30352453351762265,0.0,1e-08
+R105,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),281/959,0.2930135557872784,0.0,1e-08
+R105,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,78961/1839362,0.04292847193755229,2.7755575615628914e-17,1e-08
+R105,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),281/1918,0.1465067778936392,0.0,1e-08
+R106,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),761/4359,0.17458132599220003,2.7755575615628914e-17,1e-08
+R106,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,942319/105560450,0.008926818709090359,2.42861286636753e-17,1e-08
+R106,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),2729/43590,0.06260610231704519,0.0,1e-08
+R107,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1409/3990,0.3531328320802005,0.0,1e-08
+R107,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,274619/6368040,0.04312457208183365,6.938893903907228e-18,1e-08
+R107,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1409/7980,0.17656641604010026,0.0,1e-08
+R108,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),271/6980,0.03882521489971347,0.0,1e-08
+R108,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,220323/389763200,0.0005652739920033495,2.168404344971009e-19,1e-08
+R108,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),271/13960,0.019412607449856734,0.0,1e-08
+R109,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R109,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,1.0168910106364605e-31,1.0168910106364605e-31,1e-08
+R109,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R110,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),18353/25785,0.7117704091526081,0.0,1e-08
+R110,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,336832609/1772976600,0.1899814182544766,8.326672684688674e-17,1e-08
+R110,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),18353/51570,0.35588520457630407,0.0,1e-08
+R111,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),18513/25885,0.7152018543558045,0.0,1e-08
+R111,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,828393331/5360265800,0.15454333085497354,1.1102230246251565e-16,1e-08
+R111,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),15683/51770,0.30293606335715667,0.0,1e-08
+R112,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),401/6755,0.059363434492968194,2.0816681711721685e-17,1e-08
+R112,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,482403/365040200,0.0013215065080503432,3.0357660829594124e-18,1e-08
+R112,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),401/13510,0.029681717246484086,0.0,1e-08
+R113,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7/164,0.042682926829268275,2.0816681711721685e-17,1e-08
+R113,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,147/215168,0.0006831870910172552,3.577867169202165e-18,1e-08
+R113,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7/328,0.021341463414634138,1.0408340855860843e-17,1e-08
+R114,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),8568/15185,0.5642410273296016,0.0,1e-08
+R114,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,57281049/461168450,0.12420851643255329,2.7755575615628914e-16,1e-08
+R114,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),4284/15185,0.2821205136648008,0.0,1e-08
+R115,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7793/24335,0.320238339839737,0.0,1e-08
+R115,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,8099767/236876890,0.034193994188289105,6.938893903907228e-18,1e-08
+R115,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7793/48670,0.1601191699198685,0.0,1e-08
+R116,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),130/373,0.3485254691689008,0.0,1e-08
+R116,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,31269/695645,0.04494965104327642,3.469446951953614e-17,1e-08
+R116,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),613/3730,0.16434316353887402,2.7755575615628914e-17,1e-08
+R117,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R117,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,0,0.0,0.0,1e-08
+R117,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0,0.0,0.0,1e-08
+R118,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1219/13905,0.08766630708378281,0.0,1e-08
+R118,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,1485961/515597400,0.002882018024140538,2.6020852139652106e-18,1e-08
+R118,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1219/27810,0.043833153541891406,0.0,1e-08
+R119,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),317/665,0.4766917293233083,0.0,1e-08
+R119,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,6250717/71640450,0.08725122469219555,1.3877787807814457e-17,1e-08
+R119,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),157/665,0.2360902255639098,2.7755575615628914e-17,1e-08
+R120,M4_L1,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),1594/6745,0.23632320237212748,2.7755575615628914e-17,1e-08
+R120,M4_L2,randomized,passed,SLSQP,0,Optimization terminated successfully,1626827/90990050,0.017879174700970033,1.734723475976807e-17,1e-08
+R120,M4_Linf,randomized,passed,HiGHS,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),697/6745,0.1033358042994811,0.0,1e-08

@@ -1,0 +1,78 @@
+﻿case_id,method,status,reason,original_retained,economic_value_before,economic_value_after,old_available,received_available,budget,strategic_before,strategic_after,restricted,locked,receivable,pending_excluded,old_used,received_used,old_remaining,received_remaining,net_release_to_free,free_before,free_after,buy_total,sell_total,strategic_transfer,nonzero_asset_plans,residual,free_utilization,exact_buy_only_reachable,exact_achieved,min_additional_cash_if_all_free_authorized,zero_total_metrics_undefined,model_objective_exact,before_l1,before_l2_squared,before_linf,after_l1,after_l2_squared,after_linf
+E07,M1,no_budget,No authorized free cash,True,1000,1000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,800,False,,0.8,0.32,0.4,0.8,0.32,0.4
+E07,M2,no_budget,No authorized free cash,True,1000,1000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,800,False,,0.8,0.32,0.4,0.8,0.32,0.4
+E07,M3,no_budget,No authorized free cash,True,1000,1000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,800,False,,0.8,0.32,0.4,0.8,0.32,0.4
+E07,M4_L1,no_budget,No authorized free cash,True,1000,1000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,800,False,4/5,0.8,0.32,0.4,0.8,0.32,0.4
+E07,M4_L2,no_budget,No authorized free cash,True,1000,1000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,800,False,8/25,0.8,0.32,0.4,0.8,0.32,0.4
+E07,M4_Linf,no_budget,No authorized free cash,True,1000,1000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,800,False,2/5,0.8,0.32,0.4,0.8,0.32,0.4
+E08,M1,no_budget,No authorized free cash,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,0,True,,,,,,,
+E08,M2,no_budget,No authorized free cash,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,0,True,,,,,,,
+E08,M3,no_budget,No authorized free cash,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,0,True,,,,,,,
+E08,M4_L1,no_budget,No authorized free cash,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,0,True,,,,,,,
+E08,M4_L2,no_budget,No authorized free cash,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,0,True,,,,,,,
+E08,M4_Linf,no_budget,No authorized free cash,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,False,False,0,True,,,,,,,
+E14,M4_L1,failed_retained,controlled synthetic solver failure,True,190,190,20,70,90,0,0,0,0,0,0,0,0,20,70,0,90,90,0,0,0,0,0,0.0,True,False,0,False,18/19,0.9473684210526315,0.34210526315789475,0.47368421052631576,0.9473684210526315,0.34210526315789475,0.47368421052631576
+E14,M4_L2,failed_retained,controlled synthetic solver failure,True,190,190,20,70,90,0,0,0,0,0,0,0,0,20,70,0,90,90,0,0,0,0,0,0.0,True,False,0,False,13/38,0.9473684210526315,0.34210526315789475,0.47368421052631576,0.9473684210526315,0.34210526315789475,0.47368421052631576
+E14,M4_Linf,failed_retained,controlled synthetic solver failure,True,190,190,20,70,90,0,0,0,0,0,0,0,0,20,70,0,90,90,0,0,0,0,0,0.0,True,False,0,False,9/19,0.9473684210526315,0.34210526315789475,0.47368421052631576,0.9473684210526315,0.34210526315789475,0.47368421052631576
+E15,M1,no_budget,No authorized free cash,True,1100,1100,100,100,0,0,0,0,0,0,0,0,0,100,100,0,200,200,0,0,0,0,0,0.0,False,False,100,False,,0.45454545454545453,0.08677685950413223,0.22727272727272727,0.45454545454545453,0.08677685950413223,0.22727272727272727
+E15,M2,no_budget,No authorized free cash,True,1100,1100,100,100,0,0,0,0,0,0,0,0,0,100,100,0,200,200,0,0,0,0,0,0.0,False,False,100,False,,0.45454545454545453,0.08677685950413223,0.22727272727272727,0.45454545454545453,0.08677685950413223,0.22727272727272727
+E15,M3,no_budget,No authorized free cash,True,1100,1100,100,100,0,0,0,0,0,0,0,0,0,100,100,0,200,200,0,0,0,0,0,0.0,False,False,100,False,,0.45454545454545453,0.08677685950413223,0.22727272727272727,0.45454545454545453,0.08677685950413223,0.22727272727272727
+E15,M4_L1,no_budget,No authorized free cash,True,1100,1100,100,100,0,0,0,0,0,0,0,0,0,100,100,0,200,200,0,0,0,0,0,0.0,False,False,100,False,5/11,0.45454545454545453,0.08677685950413223,0.22727272727272727,0.45454545454545453,0.08677685950413223,0.22727272727272727
+E15,M4_L2,no_budget,No authorized free cash,True,1100,1100,100,100,0,0,0,0,0,0,0,0,0,100,100,0,200,200,0,0,0,0,0,0.0,False,False,100,False,21/242,0.45454545454545453,0.08677685950413223,0.22727272727272727,0.45454545454545453,0.08677685950413223,0.22727272727272727
+E15,M4_Linf,no_budget,No authorized free cash,True,1100,1100,100,100,0,0,0,0,0,0,0,0,0,100,100,0,200,200,0,0,0,0,0,0.0,False,False,100,False,5/22,0.45454545454545453,0.08677685950413223,0.22727272727272727,0.45454545454545453,0.08677685950413223,0.22727272727272727
+F01,M0,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F01,M1,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F01,M2,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F01,M3,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F01,M4_L1,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F01,M4_L2,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F01,M4_Linf,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F01,M5,invalid_input,Target weights must sum to exactly one,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M0,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M1,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M2,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M3,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M4_L1,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M4_L2,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M4_Linf,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F02,M5,invalid_input,weight red: negative amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M0,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M1,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M2,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M3,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M4_L1,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M4_L2,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M4_Linf,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F03,M5,invalid_input,"Marks must be positive, including zero-unit positions",True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M0,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M1,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M2,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M3,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M4_L1,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M4_L2,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M4_Linf,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F04,M5,invalid_input,Invalid or duplicated cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M0,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M1,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M2,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M3,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M4_L1,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M4_L2,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M4_Linf,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F05,M5,invalid_input,Unknown cash status or unverified cash event,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M0,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M1,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M2,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M3,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M4_L1,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M4_L2,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M4_Linf,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F06,M5,invalid_input,Budget exceeds confirmed free cash,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M0,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M1,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M2,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M3,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M4_L1,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M4_L2,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M4_Linf,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+F07,M5,invalid_input,mark red: missing or invalid amount,True,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

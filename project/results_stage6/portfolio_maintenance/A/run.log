@@ -1,0 +1,5 @@
+registered scenarios 30, method rows 240, asset dimension rows 816
+fixed seed 63501; synthetic cases 120; property rows 360; failed properties 0
+independent optimality checks passed 423; invalid/failed/undefined skipped 27; disagreements 0
+worst independent objective absolute gap 9.9920072216264e-16
+frozen SHA-256 match 27; legacy failure retained 20 vs expected 90; new retained 90

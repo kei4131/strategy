@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "S01",
+    "title": "500 持仓合规，新增10%",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "250/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "250/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 50,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "S02",
+    "title": "1000 轻度偏离，新增5%",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "550/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "450/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 50,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "S03",
+    "title": "1500 明显超配，固定新增100",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "1000/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "500/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 100,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "S04",
+    "title": "3000 零债券资产，固定新增500",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "3000/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "0/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 500,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "S05",
+    "title": "7500 两个袖套低配，新增10%",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".4"
+        ],
+        [
+          "growth",
+          ".1"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "4500/2",
+          "mark": 2
+        },
+        {
+          "asset": "growth",
+          "units": "0/1",
+          "mark": 1
+        },
+        {
+          "asset": "short",
+          "units": "3000/4",
+          "mark": 4
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 750,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "S06",
+    "title": "20000 极端集中，新增1%",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".4"
+        ],
+        [
+          "growth",
+          ".1"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "19000/2",
+          "mark": 2
+        },
+        {
+          "asset": "growth",
+          "units": "500/1",
+          "mark": 1
+        },
+        {
+          "asset": "short",
+          "units": "500/4",
+          "mark": 4
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 200,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "S07",
+    "title": "50000 新增25%且预算受限",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".4"
+        ],
+        [
+          "growth",
+          ".1"
+        ],
+        [
+          "short",
+          ".2"
+        ],
+        [
+          "mid",
+          ".3"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "22200/2",
+          "mark": 2
+        },
+        {
+          "asset": "growth",
+          "units": "3600/1",
+          "mark": 1
+        },
+        {
+          "asset": "short",
+          "units": "9600/4",
+          "mark": 4
+        },
+        {
+          "asset": "mid",
+          "units": "8400/5",
+          "mark": 5
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 6200,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 12500,
+          "verified": true
+        }
+      ]
+    },
+    "budget": 10000,
+    "fault": ""
+  },
+  {
+    "id": "S08",
+    "title": "100000 仅用历史闲置现金",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".4"
+        ],
+        [
+          "growth",
+          ".1"
+        ],
+        [
+          "short",
+          ".2"
+        ],
+        [
+          "mid",
+          ".3"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "40000/2",
+          "mark": 2
+        },
+        {
+          "asset": "growth",
+          "units": "10000/1",
+          "mark": 1
+        },
+        {
+          "asset": "short",
+          "units": "15000/4",
+          "mark": 4
+        },
+        {
+          "asset": "mid",
+          "units": "30000/5",
+          "mark": 5
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 5000,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E01",
+    "title": "差1元达到精确目标",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "700/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "300/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 399,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E02",
+    "title": "临界额刚好恢复",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "700/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "300/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 400,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E03",
+    "title": "超过临界额仍可恢复",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "700/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "300/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 500,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E04",
+    "title": "同一状态三种误差的解不同",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".4"
+        ],
+        [
+          "growth",
+          ".1"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "490/2",
+          "mark": 2
+        },
+        {
+          "asset": "growth",
+          "units": "80/1",
+          "mark": 1
+        },
+        {
+          "asset": "short",
+          "units": "430/4",
+          "mark": 4
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 100,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E05",
+    "title": "三个低配缺口相同",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".4"
+        ],
+        [
+          "growth",
+          ".1"
+        ],
+        [
+          "short",
+          ".2"
+        ],
+        [
+          "mid",
+          ".3"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "490/2",
+          "mark": 2
+        },
+        {
+          "asset": "growth",
+          "units": "60/1",
+          "mark": 1
+        },
+        {
+          "asset": "short",
+          "units": "170/4",
+          "mark": 4
+        },
+        {
+          "asset": "mid",
+          "units": "280/5",
+          "mark": 5
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 100,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E06",
+    "title": "仅旧现金可分配",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "600/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "250/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 150,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E07",
+    "title": "无可用现金而偏配",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "900/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "100/1",
+          "mark": 1
+        }
+      ],
+      "cash": []
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E08",
+    "title": "零经济价值初始化",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "0/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "0/1",
+          "mark": 1
+        }
+      ],
+      "cash": []
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E09",
+    "title": "到账现金初始化",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "0/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "0/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 300,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E10",
+    "title": "零权重但既有持仓",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ],
+        [
+          "legacy",
+          0
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "450/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "450/1",
+          "mark": 1
+        },
+        {
+          "asset": "legacy",
+          "units": "100/4",
+          "mark": 4
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 100,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E11",
+    "title": "战略现金是目标袖套",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".4"
+        ],
+        [
+          "short",
+          ".4"
+        ]
+      ],
+      "strategic": ".2"
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "440/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "400/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 80,
+          "verified": true
+        },
+        {
+          "event_id": "strategic",
+          "kind": "strategic",
+          "amount": 80,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E12",
+    "title": "区分到账、未到账、锁定和应收",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "500/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "400/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 30,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        },
+        {
+          "event_id": "locked",
+          "kind": "locked",
+          "amount": 30,
+          "verified": true
+        },
+        {
+          "event_id": "receivable",
+          "kind": "receivable",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "pending",
+          "kind": "pending",
+          "amount": 120,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "E13",
+    "title": "已到账但仅部分获维护授权",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "630/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "320/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 50,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 100,
+          "verified": true
+        }
+      ]
+    },
+    "budget": 45,
+    "fault": ""
+  },
+  {
+    "id": "E14",
+    "title": "注入M4求解失败，新旧现金都已确认",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": "solver"
+  },
+  {
+    "id": "E15",
+    "title": "预算为零仍保有确认的旧、新现金",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "600/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "300/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 100,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 100,
+          "verified": true
+        }
+      ]
+    },
+    "budget": 0,
+    "fault": ""
+  },
+  {
+    "id": "F01",
+    "title": "目标和非100%",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".4"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "F02",
+    "title": "负权重",
+    "target": {
+      "weights": [
+        [
+          "red",
+          "-.1"
+        ],
+        [
+          "short",
+          "1.1"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "F03",
+    "title": "零报价",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": 0
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "F04",
+    "title": "重复到账事件",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "F05",
+    "title": "到账金额未核实",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": false
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  },
+  {
+    "id": "F06",
+    "title": "预算大于确认可用现金",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": 2
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        }
+      ]
+    },
+    "budget": 91,
+    "fault": ""
+  },
+  {
+    "id": "F07",
+    "title": "缺少估值",
+    "target": {
+      "weights": [
+        [
+          "red",
+          ".5"
+        ],
+        [
+          "short",
+          ".5"
+        ]
+      ],
+      "strategic": 0
+    },
+    "state": {
+      "positions": [
+        {
+          "asset": "red",
+          "units": "60/2",
+          "mark": null
+        },
+        {
+          "asset": "short",
+          "units": "40/1",
+          "mark": 1
+        }
+      ],
+      "cash": [
+        {
+          "event_id": "old",
+          "kind": "old",
+          "amount": 20,
+          "verified": true
+        },
+        {
+          "event_id": "received",
+          "kind": "received",
+          "amount": 70,
+          "verified": true
+        }
+      ]
+    },
+    "budget": null,
+    "fault": ""
+  }
+]

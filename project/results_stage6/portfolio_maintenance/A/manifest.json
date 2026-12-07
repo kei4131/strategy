@@ -1,0 +1,48 @@
+{
+  "research": "6.3.5-A",
+  "historical_experiment": false,
+  "review_base": "d73e1b08d2c19864fb501a8b0bc4f7532434e53c",
+  "preregistration": "d3072cc7c0a4fc3d8bf461637876dcc715f666ba",
+  "seed": 63501,
+  "synthetic_cases": 120,
+  "arithmetic": "fractions.Fraction exact",
+  "objective_tolerance": 1e-08,
+  "monetary_tolerance": 0,
+  "versions": {
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "linear_solver": "HiGHS bundled in SciPy",
+    "quadratic_solver": "SLSQP"
+  },
+  "input_sha256": {
+    "project/stage6/portfolio_maintenance/audit.py": "21a6caf1ab2922a553f5d72c546d2c2da0c455a9e839c772f6ff586e68668567",
+    "project/stage6/portfolio_maintenance/engine.py": "58ab0064000ec62d77f661ac0f9226db2a11a4cd7e67bc11303b5fbaea279c02",
+    "project/stage6/portfolio_maintenance/run_a.py": "e86e26c287d7ed787d2439453dba021207cbded2e6c2a24f709cd6ffa8e260ed",
+    "project/stage6/portfolio_maintenance/scenarios.py": "9e5e37f918210de41d8d5b84456ff58b12bf8f4da6702fb311fe65de52e5c6fe",
+    "project/stage6/portfolio_maintenance/state.py": "44c5d8c32d20098174b5eaa1d6f7c7b3d2a1296d6702ac9564b523e5cb2787c1",
+    "project/stage6/portfolio_maintenance/test_maintenance.py": "62457097559fd865558f34a68cf5a509bdb1c44559c7025396078de8f3fd1323",
+    "project/results_stage4/frozen_baseline.json": "7fc83e28cb62a52b2a87539302c67a5966c5fea18c92a2ccde016e008f568564",
+    "project/stage5/portfolio_contract/ledger.py": "db26bbee74553af02ff384d83eee66911e59748ad249212bbee3d0f1e62d07dc",
+    "project/stage6/tool_selection/costs.py": "ad45c383b95e6cfcf747f787f30254eb40a49ccfcdbdd35d78bcd94ec36e22b6",
+    "project/stage6/portfolio_feasibility/maintenance.py": "9f1b033bbd456b52f11c93277f8783025cae3dfff9c31565af7cebf6c4bfbc8c",
+    "project/stage6/portfolio_feasibility/allocation.py": "8b9231dbe81157ef6873e14ab63433e137cae3b8771df3b1b8efcec52b5605f4",
+    "project/stage6/portfolio_feasibility/metrics.py": "2fabaa63640fb44a7d1f92f5c55e653b980832548191b707aa3e55bd5149eb87",
+    "project/stage6/portfolio_feasibility/inputs.py": "6d88835e4dd02c84b36cd86eff217c80c6c505e62b078265faa7272f951f5a29",
+    "project/stage6/capital_feasibility/run.py": "c8c4e740ca332d9e48d4324dfeff3025162ed5c56be9534978bb701643092aab",
+    "06-第六阶段/6.3.5-A/实验预登记.md": "4ca077adfe82a98bb4ed9dcea733bbe3d05f359205b996db1b1be13a50e5ef46",
+    "06-第六阶段/历史档案/6.3.5-A原始任务.md": "fe41221a96dde276842a6b371a171cabd46faa611b9e197ee611ac01f054c93a"
+  },
+  "result_sha256": {
+    "asset_allocations.csv": "c7d26766bdca722cdd88ccef8c7c0c4735fbecb14f71f3d3afbc82fdde532e51",
+    "failed_and_held.csv": "0b74d303e26724de6df64a22082fc6600a478c94415637e74ab65adcf36ec253",
+    "frozen_hashes.csv": "28b55f2e492e39e9cc522dcc72482dc568c70c755fc68a152ac713cbbe9ebce0",
+    "independent_optimization.csv": "ef2936903498c8d32092683cd4ff3ae63a6115cbba9bd8577c9011b7133dd2db",
+    "legacy_failure.json": "dc3166390e30366e55a943379ff08edb80318681be025346fc23c12d4254da54",
+    "method_comparison.csv": "237772e0ea78db54f739c0820edbffad9cfa54803ce0a58939feb770d92cb47a",
+    "run.log": "7d9fd6e2a3eced95fa1d4191fe8ef7f8f1734b19d6bcb87bbeffc131c74b37d3",
+    "scenario_inputs.json": "54c0a20b6e380132ffb331dd3640b7d1521d7f80540222d5e0bb2750a42d51d7",
+    "scenario_matrix.csv": "5d4fff1c311f62da607f0329e3ea51ea196be2fc14a24d48fdd4b68323c79f1d",
+    "synthetic_properties.csv": "f79753dc82c310fb82c6e250d0d6c86e9a74c2d32d6b59043b976e91ea9c7568"
+  }
+}
