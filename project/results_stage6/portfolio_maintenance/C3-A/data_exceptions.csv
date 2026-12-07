@@ -1,0 +1,3 @@
+date,asset,reason,stale_mark,execution
+2021-02-08,G,known_halt,771/250,False
+2021-10-22,D,known_halt,1639/1000,False

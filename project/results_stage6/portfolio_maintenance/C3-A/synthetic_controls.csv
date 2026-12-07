@@ -1,0 +1,7 @@
+case,step,decision,possible_at_price,continuous_min,projected_cash,actual_permitted_cash,initial_equity,strategic_cash,end_equity,end_economic,twr,equity_offset,internal
+future_sufficient,forecast,capacity_wait,True,1000/11,200,0,,,,,,,
+future_lot_too_big,forecast,insufficient_forecast_candidate,False,1000/11,200,0,,,,,,,
+forecast_missing,forecast,no_known_cash_candidate,False,1000/11,0,0,,,,,,,
+fixed_without_forecast,forecast,fixed_wait,False,1000/11,0,0,,,,,,,
+synthetic_strategic_cash,valuation,no_trade,,,,,500,500,550,1050,0.05,,
+equity_internal,risk,sleeve|internal,,,,,,,,,,0,1/5

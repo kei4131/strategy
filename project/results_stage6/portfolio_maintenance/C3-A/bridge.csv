@@ -1,0 +1,12 @@
+before,after,delta_terminal,delta_annual_twr,delta_l1,interpretation,causal
+C1_L2,C2_W0,0.0,0.0,0.0,ideal rule regression,paired but path dependent
+C1_L2,T1_raw_fraction,2.94742506811599,0.00017484188327054895,0.0031397535019457128,"raw prices, actual distribution cash, initial deployment and opening clock",paired but path dependent
+T1_raw_fraction,T2_raw_lots,-1299.7644272816651,-0.015520323485643805,0.9912945080103682,100-share lot and allocator,paired but path dependent
+T2_raw_lots,T3_fee_floor0,-2.2299999999995634,-4.806988446692806e-05,-8.678434227560317e-05,commission and modeled execution loss,paired but path dependent
+T3_fee_floor0,T3_fee_floor1,-23.67000000000189,-0.0003861206474389256,-0.0005970897450706669,minimum fee 1,paired but path dependent
+T3_fee_floor1,T3_fee_floor5,-108.09999999999854,-0.0017755387600173478,0.0014081920267785542,minimum fee 5,paired but path dependent
+lag0_explicit,lag2_licensed,79.88000000000466,6.15231456737586e-05,0.0007287519895044781,modeled proceeds availability after two sessions,paired but path dependent
+lag2_unlicensed,lag2_licensed,4625.440000000002,0.003603062143328284,-0.16880856244627152,same availability with different source permission,paired but path dependent
+lag2_licensed,lag2_partial,-167.6700000000128,-0.00012916648828187327,0.010961324788131804,integerized half correction,paired but path dependent
+lag2_licensed,lag2_boundary,508.85999999998603,0.00039135357406161475,0.013390537711256867,integerized conditional tolerance edge,paired but path dependent
+lag2_boundary,lag2_middle,-491.19999999998254,-0.00037775520675142893,-0.0026742931183007385,move toward half-band,paired but path dependent
