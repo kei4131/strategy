@@ -1,0 +1,27 @@
+test_independent_enumeration_s6_and_s7 (test_admission.BudgetTests.test_independent_enumeration_s6_and_s7) ... ok
+test_migration_requires_funding_scope_and_cannot_generate_sale (test_admission.BudgetTests.test_migration_requires_funding_scope_and_cannot_generate_sale) ... ok
+test_risk_proxy_independent_two_book_composition (test_admission.BudgetTests.test_risk_proxy_independent_two_book_composition) ... ok
+test_sell_then_buy_cannot_use_locked_proceeds (test_admission.BudgetTests.test_sell_then_buy_cannot_use_locked_proceeds) ... ok
+test_strategy_aggregate_and_upper_equity_are_separate (test_admission.BudgetTests.test_strategy_aggregate_and_upper_equity_are_separate) ... ok
+test_all_clauses_are_present_and_approve_nothing (test_admission.PolicyTests.test_all_clauses_are_present_and_approve_nothing) ... ok
+test_audit_detects_known_violations_and_preserves_unknown (test_admission.PolicyTests.test_audit_detects_known_violations_and_preserves_unknown) ... ok
+test_authorization_and_amount_do_not_bypass_pools (test_admission.PolicyTests.test_authorization_and_amount_do_not_bypass_pools) ... ok
+test_duplicate_funding_and_exit_retain_H (test_admission.PolicyTests.test_duplicate_funding_and_exit_retain_H) ... ok
+test_emergency_and_ordinary_wait_priority (test_admission.PolicyTests.test_emergency_and_ordinary_wait_priority) ... ok
+test_exact_thresholds_and_dual_milestone (test_admission.PolicyTests.test_exact_thresholds_and_dual_milestone) ... ok
+test_frozen_baseline_and_A_protected (test_admission.PolicyTests.test_frozen_baseline_and_A_protected) ... ok
+test_future_event_does_not_enter_review (test_admission.PolicyTests.test_future_event_does_not_enter_review) ... ok
+test_known_holiday_and_missing_are_different (test_admission.PolicyTests.test_known_holiday_and_missing_are_different) ... ok
+test_scoped_strategy_activation_and_recovery (test_admission.PolicyTests.test_scoped_strategy_activation_and_recovery) ... ok
+test_version_and_source_of_events_are_part_of_qualification (test_admission.PolicyTests.test_version_and_source_of_events_are_part_of_qualification) ... ok
+test_active_migration_cannot_use_non_equivalent_bond_automatically (test_admission.ProductTests.test_active_migration_cannot_use_non_equivalent_bond_automatically) ... ok
+test_archived_and_additional_dividends (test_admission.ProductTests.test_archived_and_additional_dividends) ... ok
+test_distinct_age_buy_and_sell (test_admission.ProductTests.test_distinct_age_buy_and_sell) ... ok
+test_pointwise_fee_boundaries_and_denominator (test_admission.ProductTests.test_pointwise_fee_boundaries_and_denominator) ... ok
+test_public_candidate_does_not_grant_account_permission (test_admission.ProductTests.test_public_candidate_does_not_grant_account_permission) ... ok
+test_seven_scoped_product_pairs_and_anchors (test_admission.ProductTests.test_seven_scoped_product_pairs_and_anchors) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.922s
+
+OK

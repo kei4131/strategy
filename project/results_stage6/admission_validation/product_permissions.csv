@@ -1,0 +1,9 @@
+﻿id,code,traits,lifecycle,fixture_decision,expected,observed,real_permission_granted
+B-01,512890,"{'exposure': True, 'lawful': True, 'data': True, 'cost': True, 'execution': True, 'safety': True}",active,False,eligible_for_independent_product_review,eligible_for_independent_product_review,False
+B-02,007364,"{'exposure': True, 'lawful': True, 'data': True, 'cost': True, 'execution': None, 'safety': True}",active,True,conditional,conditional,False
+B-03,007165,"{'exposure': True, 'lawful': True, 'data': True, 'cost': True, 'execution': True, 'safety': None}",active,False,conditional,conditional,False
+B-04,001512,"{'exposure': False, 'lawful': True, 'data': True, 'cost': True, 'execution': True, 'safety': True}",active,False,conditional,conditional,False
+B-05,513500,"{'exposure': True, 'lawful': True, 'data': True, 'cost': True, 'execution': True, 'safety': True}",active,True,research_observation,research_observation,False
+B-06,159915,"{'exposure': True, 'lawful': True, 'data': True, 'cost': True, 'execution': True, 'safety': True}",paused,True,no_new_buy_holdings_review_separate,no_new_buy_holdings_review_separate,False
+B-07,007467,"{'exposure': True, 'lawful': True, 'data': True, 'cost': True, 'execution': True, 'safety': True}",exited,True,no_new_buy_holdings_review_separate,no_new_buy_holdings_review_separate,False
+B-08,007365,"{'exposure': True, 'lawful': True, 'data': True, 'cost': True, 'execution': True, 'safety': True}",active,True,synthetic_product_approval_only,synthetic_product_approval_only,False

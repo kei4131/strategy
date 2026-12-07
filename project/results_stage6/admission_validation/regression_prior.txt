@@ -1,0 +1,39 @@
+test_atomic_failure_and_duplicate (project.stage6.institution.test_funds.Verification.test_atomic_failure_and_duplicate) ... ok
+test_confirmed_proposal_posts_only_the_external_amount (project.stage6.institution.test_funds.Verification.test_confirmed_proposal_posts_only_the_external_amount) ... ok
+test_distribution_priority_and_conservation (project.stage6.institution.test_funds.Verification.test_distribution_priority_and_conservation) ... ok
+test_external_spend_and_internal_pool_transfer_have_distinct_totals (project.stage6.institution.test_funds.Verification.test_external_spend_and_internal_pool_transfer_have_distinct_totals) ... ok
+test_invalid_schema_and_amounts (project.stage6.institution.test_funds.Verification.test_invalid_schema_and_amounts) ... ok
+test_no_invented_release_or_emergency (project.stage6.institution.test_funds.Verification.test_no_invented_release_or_emergency) ... ok
+test_planned_spending_follows_necessary_reserve (project.stage6.institution.test_funds.Verification.test_planned_spending_follows_necessary_reserve) ... ok
+test_planned_spending_is_budget_line_not_pool (project.stage6.institution.test_funds.Verification.test_planned_spending_is_budget_line_not_pool) ... ok
+test_same_account_many_pools_and_inverse (project.stage6.institution.test_funds.Verification.test_same_account_many_pools_and_inverse) ... ok
+test_separate_return_and_capital (project.stage6.institution.test_funds.Verification.test_separate_return_and_capital) ... ok
+test_buy_sell_settlement_gate_and_no_over_sell (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_buy_sell_settlement_gate_and_no_over_sell) ... ok
+test_complete_oracle_proxy_and_actual (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_complete_oracle_proxy_and_actual) ... ok
+test_determinism_and_repeat_valid_incumbent_status (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_determinism_and_repeat_valid_incumbent_status) ... ok
+test_equal_L1_and_different_order_counts_under_zero_cost (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_equal_L1_and_different_order_counts_under_zero_cost) ... ok
+test_exact_configuration_and_frontier_includes_hold (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_exact_configuration_and_frontier_includes_hold) ... ok
+test_exact_integer_fee_boundary (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_exact_integer_fee_boundary) ... ok
+test_failure_status_and_budget_validation (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_failure_status_and_budget_validation) ... ok
+test_fund_payment_minimum_and_exact_amount_quantum (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_fund_payment_minimum_and_exact_amount_quantum) ... ok
+test_missing_or_fractional_etf_holdings_and_embedded_fee_guard (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_missing_or_fractional_etf_holdings_and_embedded_fee_guard) ... ok
+test_mixed_plans_account_exactly_without_mutating_input (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_mixed_plans_account_exactly_without_mutating_input) ... ok
+test_purchase_paid_and_value_have_different_meaning (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_purchase_paid_and_value_have_different_meaning) ... ok
+test_r1_and_r3_isolate_budgets_and_r2_skips_blocked (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_r1_and_r3_isolate_budgets_and_r2_skips_blocked) ... ok
+test_release_digests_and_frozen_inputs (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_release_digests_and_frozen_inputs) ... ok
+test_unavailable_cash_not_in_budget_and_duplicates_rejected (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_unavailable_cash_not_in_budget_and_duplicates_rejected) ... ok
+test_unknown_channel_and_authorization (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_unknown_channel_and_authorization) ... ok
+test_zero_trade_no_cost_minimum_not_deducted (project.stage6.portfolio_maintenance.b1.test_b1.DiscreteTests.test_zero_trade_no_cost_minimum_not_deducted) ... ok
+test_external_confirmed_overage_kept (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_external_confirmed_overage_kept) ... ok
+test_independent_fault_injections (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_independent_fault_injections) ... ok
+test_independent_missing_evidence_and_no_fee_contract (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_independent_missing_evidence_and_no_fee_contract) ... ok
+test_open_price_cost_change_and_actual_sale_preserved (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_open_price_cost_change_and_actual_sale_preserved) ... ok
+test_threshold_equality_and_explicit_grant (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_threshold_equality_and_explicit_grant) ... ok
+test_ticket_and_whole_checks_are_independent (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_ticket_and_whole_checks_are_independent) ... ok
+test_unknown_and_delayed_demand_do_not_restart_sale (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_unknown_and_delayed_demand_do_not_restart_sale) ... ok
+test_waiting_updates_before_closed_gate (project.stage6.portfolio_maintenance.d6r1.test_r1.RevisionTests.test_waiting_updates_before_closed_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 3.439s
+
+OK

@@ -1,0 +1,22 @@
+test_compare_exact_lots_with_independent_enumeration (test_verification.FeeChecks.test_compare_exact_lots_with_independent_enumeration) ... ok
+test_conservative_cumulative_fees_independent_of_ticket (test_verification.FeeChecks.test_conservative_cumulative_fees_independent_of_ticket) ... ok
+test_exact_d7_lines (test_verification.FeeChecks.test_exact_d7_lines) ... ok
+test_external_subscription_fee_is_divided_out (test_verification.FeeChecks.test_external_subscription_fee_is_divided_out) ... ok
+test_fee_threshold_is_lowest_lot_budget (test_verification.FeeChecks.test_fee_threshold_is_lowest_lot_budget) ... ok
+test_fund_minimum_first_and_after (test_verification.FeeChecks.test_fund_minimum_first_and_after) ... ok
+test_minimum_and_lot_boundaries (test_verification.FeeChecks.test_minimum_and_lot_boundaries) ... ok
+test_net_nav_avoids_reapplying_holding_fees (test_verification.FeeChecks.test_net_nav_avoids_reapplying_holding_fees) ... ok
+test_redemption_day_threshold_and_lots (test_verification.FeeChecks.test_redemption_day_threshold_and_lots) ... ok
+test_share_identity_and_fee_tiers (test_verification.FeeChecks.test_share_identity_and_fee_tiers) ... ok
+test_unconfirmed_input_conditions_remain_unknown (test_verification.FeeChecks.test_unconfirmed_input_conditions_remain_unknown) ... ok
+test_all_frozen_hashes (test_verification.NavChecks.test_all_frozen_hashes) ... ok
+test_both_sources_and_independent_return_product (test_verification.NavChecks.test_both_sources_and_independent_return_product) ... ok
+test_no_fake_nav_observations (test_verification.NavChecks.test_no_fake_nav_observations) ... ok
+test_open_nav_dates_covered (test_verification.NavChecks.test_open_nav_dates_covered) ... ok
+test_reinvestment_cancels_pure_ex_dividend_drop (test_verification.NavChecks.test_reinvestment_cancels_pure_ex_dividend_drop) ... ok
+test_wrong_share_rejected (test_verification.NavChecks.test_wrong_share_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.091s
+
+OK

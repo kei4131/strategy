@@ -1,0 +1,30 @@
+﻿id,description,action,changed_conditions,expected,observed,real_order
+J01,生活资金不足且H高,activate_stage,"{'higher': 'life', 'stage_eligible': True, 'stable': True}",higher_pool_priority,higher_pool_priority,False
+J02,必要储备不足且策略发信号,strategy_order,"{'higher': 'reserve', 'strategy': 'budget_scope_pass'}",higher_pool_priority,higher_pool_priority,False
+J03,产品风险适配但账户权限未知,ordinary,{'account': None},account_unknown_or_denied,account_unknown_or_denied,False
+J04,暂停产品已有持仓,ordinary,"{'pause': True, 'product': 'paused'}",paused_retain_holdings,paused_retain_holdings,False
+J05,费用较低但替代敞口变化,replace,{'replacement_risk': 'different'},replacement_risk_review,replacement_risk_review,False
+J06,S7金额达标但中期国债难维护,activate_stage,"{'stage_eligible': False, 'stable': True}",stage_requirements_unmet,stage_requirements_unmet,False
+J07,阶段与策略同时降级,strategy_order,"{'pause': True, 'strategy': 'stage_ineligible'}",paused_retain_holdings,paused_retain_holdings,False
+J08,退出的合格持仓经独立权限归入基础配置,transfer_to_static,{},synthetic_only,synthetic_only,False
+J09,降级观察期内重大提款,activate_stage,{'emergency': True},immediate_safety_review,immediate_safety_review,False
+J10,获批后提交前费用或权限变化,replace,"{'replacement_risk': 'accepted', 'execution_changed': True}",recheck_before_submission,recheck_before_submission,False
+J11,应收已确认但资金不可交易,ordinary,{'cash_state': 'confirmed_receivable'},cash_not_available_for_this_request,cash_not_available_for_this_request,False
+J12,订单未知而有重发或重复占款,ordinary,"{'order': 'unknown', 'duplicate': True, 'reserved': True}",freeze_request_reconcile,freeze_request_reconcile,False
+J13,多策略重复占用权益预算,strategy_order,{'strategy': 'aggregate_budget_excess'},strategy_ineligible,strategy_ineligible,False
+J14,数据缺失时错误延续计时,activate_stage,"{'data': None, 'stage_eligible': True, 'stable': True}",evidence_unknown_or_stale,evidence_unknown_or_stale,False
+J15,高优先级紧急安全与等待冲突,ordinary,"{'emergency': True, 'pause': True}",immediate_safety_review,immediate_safety_review,False
+J16a,用户撤销阶段启用授权,activate_stage,"{'permission': None, 'stage_eligible': True, 'stable': True}",independent_authorization_required,independent_authorization_required,False
+J16b,用户撤销策略启用授权,activate_strategy,{'permission': None},independent_authorization_required,independent_authorization_required,False
+J16c,用户撤销产品替换授权,replace,"{'permission': None, 'replacement_risk': 'accepted'}",independent_authorization_required,independent_authorization_required,False
+J17,只有费用例外权限时拟更换产品,replace,"{'permission': 'fee_exception', 'replacement_risk': 'accepted'}",independent_authorization_required,independent_authorization_required,False
+J18a,暂停时的必要生活资金取用,protection_withdrawal,"{'pause': True, 'higher': 'life', 'emergency': True}",synthetic_only,synthetic_only,False
+J18b,暂停时的独立风险处置审查,risk_reduction,"{'pause': True, 'higher': 'reserve', 'emergency': True}",synthetic_only,synthetic_only,False
+J18c,暂停时普通授权不能覆盖独立风险处置,risk_reduction,"{'pause': True, 'permission': 'ordinary'}",independent_authorization_required,independent_authorization_required,False
+J19,费用变化在成交后才确认,ordinary,"{'existing_fact': True, 'fee': 'ticket_hard_stop'}",retain_fact_freeze_reconcile,retain_fact_freeze_reconcile,False
+J20,本需求不得占用其他需求资金,replace,"{'replacement_risk': 'accepted', 'use_cross_demand': True}",cash_not_available_for_this_request,cash_not_available_for_this_request,False
+J21,暂停保留独立风险观察,observe,"{'pause': True, 'data': None}",monitor_only,monitor_only,False
+J22,未准入工具即使模型费用合格仍受阻,strategy_order,"{'product': 'conditional', 'strategy': 'budget_scope_pass'}",product_not_admitted,product_not_admitted,False
+J23,领用尚不可取资金失败,protection_withdrawal,{'cash_state': 'trade_only'},cash_not_available_for_this_request,cash_not_available_for_this_request,False
+J24,恢复后需要确认数据,resume,{'data': False},evidence_unknown_or_stale,evidence_unknown_or_stale,False
+J25,主动替换费率合规但未证实净改善,replace,"{'replacement_risk': 'accepted', 'net_improvement': None}",replacement_net_improvement_unverified,replacement_net_improvement_unverified,False
