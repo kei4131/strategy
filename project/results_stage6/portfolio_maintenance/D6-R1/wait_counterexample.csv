@@ -1,0 +1,9 @@
+engine,event,session,gate_open,wait_after,events,reason,orders
+D6,upgrade,5,False,4,,,0
+R1,upgrade,5,False,,wait_review|wait_exit_no_execution,severe_upgrade,0
+D6,cancellation,5,False,4,,,0
+R1,cancellation,5,False,,wait_review|wait_exit_no_execution,known_cancellation,0
+D6,expiry,5,False,3,,,0
+R1,expiry,5,False,,wait_review|wait_exit_no_execution,expired,0
+D6,recovery,5,False,,wait_recovered,,0
+R1,recovery,5,False,,wait_recovered,market_recovery,0

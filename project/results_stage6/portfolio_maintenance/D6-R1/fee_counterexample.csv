@@ -1,0 +1,5 @@
+engine,date,state,requested_sell,projected,asset,gross,direct,single
+D6,2020-12-31,candidate,"[('G', Fraction(400, 1), Fraction(1433, 500))]",True,,,,
+R1,2020-12-31,single_ticket_cost,"[('G', Fraction(400, 1), Fraction(1433, 500))]",False,,,,
+D6 archived fill,2021-01-04,sell,,,G,5728/5,523/100,523/114560
+D6 archived fill,2021-01-07,buy,,,D,3999/10,127/25,254/19995

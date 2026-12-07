@@ -1,0 +1,10 @@
+Deterministic repeats: 19 SHA-256 equal including manifest
+Python/NumPy/SciPy/Pandas: 3.12.0 2.5.5 1.18.1 3.1.2
+201 passed, 0 failed, 0 skipped; all 193 prior tests and 8 added run.
+27 frozen checks matched.
+Historical D6 published hard-line breaches by case: {'V6-equity3-full': 1}
+Published audit replay agrees for 1118 case/check/status combinations.
+Independent cash-and-share reconstruction maximum residual: 0
+Reviewed files with SHA-256: 41
+B2 confirmed external exception retains 101 shares and 13.00 fee; new reserve rejected.
+Release formatting removed extra trailing blank lines. Python AST equality checked; source hashes refreshed and all 19 archived outputs reverified across both repetitions.
