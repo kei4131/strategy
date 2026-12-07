@@ -1,0 +1,51 @@
+{
+  "pre": "bd00a9ad4c7651dcea03990f95749f766d194392",
+  "baseline": "eb590c2d791411672b6656bf542c14df5e58979f",
+  "python": "3.12.0",
+  "scipy": "1.18.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scope": "proxy and ideal same-point research",
+  "code": {
+    "project/stage6/portfolio_maintenance/c1/__init__.py": "428484db5c59dcb30e2ab23cf93c0f74139271960141bbbe063c7aaae5515528",
+    "project/stage6/portfolio_maintenance/c1/equivalence.py": "e3e4e56a47d755e61829b9163bc9052ad77f76f489fc35b62b0635d3dc80cf0a",
+    "project/stage6/portfolio_maintenance/c1/ledger.py": "fb7a7e7bde862012041c5a6abf7fe7e4c8836147d28b8dde87c8d42a02e73817",
+    "project/stage6/portfolio_maintenance/c1/market.py": "4fd3d727f5a81f7ad8ee70eb630e1b477f12ebde464a7fcd1d0f308681b74ae5",
+    "project/stage6/portfolio_maintenance/c1/metrics.py": "069ce49e1bc912fe0708df4959485854bfe7426a5e0fd2632a20972b8e4e2904",
+    "project/stage6/portfolio_maintenance/c1/protocol.py": "a672b575ad4e72884177b1cd3ee66c627d731ccd63773fe25e96f2713b24b21a",
+    "project/stage6/portfolio_maintenance/c1/run.py": "14f24fd9cf6a74278a062a8b9d241f15095cd95e23b632cdb446634318bce545",
+    "project/stage6/portfolio_maintenance/c1/test_c1.py": "91f42061e9fb6135f775106a509914ea480cc6b78471631e7832be6400373d8e",
+    "project/stage6/portfolio_maintenance/c2/__init__.py": "52a882548d9539da1b2548ca0ce0c9b45d846c8e018f9f39ceadc815e3f90181",
+    "project/stage6/portfolio_maintenance/c2/engine.py": "07caacbd9b654703979f26330535f1fed6a57952833e001f12692051daa80fa4",
+    "project/stage6/portfolio_maintenance/c2/protocol.py": "24a0628ab893184622b8abfeac03cfadbe2edf733a29157ea1e310621065eba1",
+    "project/stage6/portfolio_maintenance/c2/run.py": "485bc598cab2ee9158e2a5ca0f6562ae32b8db3c24d8721fdc294f4081da0380",
+    "project/stage6/portfolio_maintenance/c2/test_c2.py": "4d35896193a4d8460f51cf99f4fe94eb99ccab527c3b5d06434874df89bb5a71",
+    "project/stage6/portfolio_maintenance/engine.py": "58ab0064000ec62d77f661ac0f9226db2a11a4cd7e67bc11303b5fbaea279c02",
+    "project/stage6/portfolio_maintenance/run_a.py": "e86e26c287d7ed787d2439453dba021207cbded2e6c2a24f709cd6ffa8e260ed",
+    "project/stage6/portfolio_maintenance/state.py": "44c5d8c32d20098174b5eaa1d6f7c7b3d2a1296d6702ac9564b523e5cb2787c1"
+  },
+  "inputs": {
+    "project/results_stage5/portfolio_risk/asset_returns.csv.gz": "4ffa64210554dce9a691e50d2afd253f0cdd308a9fa6d9d0519dcfd82155eb21",
+    "project/results_stage5/portfolio_risk/release_manifest.json": "e95e8d09ee21acded40da46fb0b24b8b92b61cf8204c6d3bdc74e3c66c84bf95",
+    "project/results_stage6/tool_selection/core_verified_bridges.csv": "98254ee3aa4b4ad9c7cb35069b688bbe9bac5b6a6193674117819a970bbd3ec1",
+    "project/results_stage6/portfolio_maintenance/C1/performance.csv": "ad6b44df8835dbaf56d1b92bf99240398fd48306025aad7f558ca7f678348f09",
+    "06-第六阶段/6.3.5-C2/实验预登记.md": "60e424e95328829357263fd6f1384cb5d5e690db4aa96c3c58f1fa46070ceb32",
+    "project/results_stage4/frozen_baseline.json": "7fc83e28cb62a52b2a87539302c67a5966c5fea18c92a2ccde016e008f568564"
+  },
+  "outputs": {
+    "c1_bridge.csv": "dc652122cf832e224022b52bb7f03b866aa3ec0f1eed73c57c94900cb4577dcc",
+    "data_bridges.csv": "df86a493b82779559739c3deb7bf211f43e4739dbca1ce6f5f1b76ef1f4f451d",
+    "data_timeline.csv": "3e2a233d8e774688dbb42768808364e15e147e005f291e6e4401fdc16b750e8e",
+    "deviation_paths.csv.gz": "a37ee9a5745809673922816fe55b7053cdd56951fd720e774f4d1d633d79ed7c",
+    "frozen_check.csv": "bc6617e0ece75bcd5f480b97c96363fabcac587085277d16e51866e8da054ef6",
+    "intent_events.csv": "3b1191e8b36f7ab080f0be65ebf02e6c4f0a756eb64cf58835fd9f1541a8e1a0",
+    "market_regimes.csv": "1e4f0420a15ab64c6c7294c09a1e1dda3df4a449353be7ad3f0e57a5c54e27d2",
+    "pareto.csv": "3b3f9d689886edc4491abbf22a9948d2c8aee8858a4e5c35315d9e67c383924b",
+    "performance.csv": "59587a046e826ddf7b0e31de889121ce6f53c90c3376ea901fa56da8028adcdd",
+    "regime_observations.csv": "19bca52cc3d947e867a9c3a642ef629c4f22a1264c5de98fd7bf1abc1f0d1828",
+    "run.log": "8fdc16c63ea795e01969add02bf18e025f29895eac0f8f1b9cbb5eaa8e93e05d",
+    "scenario_matrix.csv": "e402541ff5c9140d4d270ef436467d725c7d5dfe099ab2bfb86c61a0741b5c24",
+    "threshold_episodes.csv": "91ded6d4481d1b20c688bffc0f55ee3078485c4e68a22b6191edc0f4f570508c",
+    "wait_events.csv": "2f2254ac0a995aa3ebfc0da1f411dbd0872a72cf608670879da20302d99ff517"
+  }
+}

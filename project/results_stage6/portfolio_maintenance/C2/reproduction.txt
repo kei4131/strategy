@@ -1,0 +1,4 @@
+Two empty output directories reproduced 15 identical SHA-256 files, including the 14 outputs indexed by the manifest and manifest.json itself.
+31 scenarios, 222 paths, 275103 marked points, 123 waiting events.
+Six C1 series-summary bridges matched all seven reported metrics; 27 frozen files matched.
+Manual positive control: initial CNY 1000, equity jump 30%, planned CNY 300 arrives at session 3; buy CNY 300 at session 4, no sales, wait duration 3 sessions, outcome buy_after_inflow, L1 residual 0.0.

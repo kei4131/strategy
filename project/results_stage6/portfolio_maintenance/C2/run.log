@@ -1,0 +1,5 @@
+cases=31 paths=222 evaluated_points=275103 waits=123
+C1_bridges=6 frozen=27 Pareto_labels=43 Pareto_distinct=10
+max_cash_residual=2.91038304567e-11
+xirr={'unique': 222}
+events={'blocked': 21, 'cash_confirmed': 12304, 'empty': 9, 'end_unknown': 5, 'executed': 13453, 'generated': 13472, 'invalid_plan': 24, 'replaced': 2, 'right_censored': 3, 'unknown': 30}
