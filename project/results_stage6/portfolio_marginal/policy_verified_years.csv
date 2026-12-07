@@ -1,0 +1,7 @@
+﻿code,year,manager_reported,reconstructed,difference,tolerance,passed,source,verification
+007364,2020,0.0301,0.03007454508506391,-2.545491493608984e-05,0.00015,True,https://www.efunds.com.cn/Mobile/fund/007364.shtml,"independent annual total, not daily or each dividend"
+007364,2021,0.0365,0.036510075381820606,1.0075381820608131e-05,0.00015,True,https://www.efunds.com.cn/Mobile/fund/007364.shtml,"independent annual total, not daily or each dividend"
+007364,2022,0.0264,0.026441158536861575,4.11585368615755e-05,0.00015,True,https://www.efunds.com.cn/Mobile/fund/007364.shtml,"independent annual total, not daily or each dividend"
+007364,2023,0.0276,0.027624490753213937,2.4490753213937677e-05,0.00015,True,https://www.efunds.com.cn/Mobile/fund/007364.shtml,"independent annual total, not daily or each dividend"
+007364,2024,0.0383,0.038274271405365656,-2.5728594634344404e-05,0.00015,True,https://www.efunds.com.cn/Mobile/fund/007364.shtml,"independent annual total, not daily or each dividend"
+007364,2025,0.0113,0.011318192992892717,1.8192992892717905e-05,0.00015,True,https://www.efunds.com.cn/Mobile/fund/007364.shtml,"independent annual total, not daily or each dividend"
