@@ -1,0 +1,7 @@
+gross,mode,aggregate,by_trade,externally_confirmed,booked_in_projection
+[],half_up,0,0,0,external evidence only
+[],down,0,0,0,external evidence only
+"[80, 120]",half_up,5,10,5,external evidence only
+"[80, 120]",down,5,10,5,external evidence only
+"[10000, 12000]",half_up,6.6,10,6.65,external evidence only
+"[10000, 12000]",down,6.6,10,6.65,external evidence only
