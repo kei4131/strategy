@@ -1,0 +1,11 @@
+﻿code,metric,value
+007364,legacy_unit_matched_dates,1692
+007364,legacy_unit_comparable_dates,1692
+007364,legacy_cumulative_matched_dates,1692
+007364,legacy_cumulative_comparable_dates,1692
+007364,legacy_cash_events_matched_dates,24
+007364,legacy_cash_events_comparable_dates,24
+A-C,2019-12-03 to 2026-12-04; 1692 paired NAV dates,A=0.20923053; C=0.20234283; A_minus_C=0.00688770
+A-C,2019-12-31 to 2022-12-30; 729 paired NAV dates,A=0.09580445; C=0.09300856; A_minus_C=0.00279589
+A-C,2022-12-30 to 2025-12-31; 731 paired NAV dates,A=0.07913938; C=0.07678206; A_minus_C=0.00235731
+A-C,2025-12-31 to 2026-12-04; 224 paired NAV dates,A=0.01871174; C=0.01782478; A_minus_C=0.00088697

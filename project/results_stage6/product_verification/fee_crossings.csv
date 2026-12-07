@@ -1,0 +1,13 @@
+﻿a,c,channel,service_day_cap,horizon_days,transitions,crosses
+007364,007365,standard,,1825,D1:C; D1443:A,yes
+007364,007365,standard,365,1825,D1:C,none_within_horizon
+007364,007365,hypothetical_90pct_discount,,1825,D1:C; D146:A,yes
+007364,007365,hypothetical_90pct_discount,365,1825,D1:C; D146:A,yes
+007466,007467,standard,,1825,D1:C; D1684:A,yes
+007466,007467,standard,365,1825,D1:C,none_within_horizon
+007466,007467,hypothetical_90pct_discount,,1825,D1:C; D535:A,yes
+007466,007467,hypothetical_90pct_discount,365,1825,D1:C; D730:A,yes
+110026,004744,standard,,1825,D1:C; D1715:A,yes
+110026,004744,standard,365,1825,D1:C,none_within_horizon
+110026,004744,hypothetical_90pct_discount,,1825,D1:C; D180:A,yes
+110026,004744,hypothetical_90pct_discount,365,1825,D1:C; D180:A,yes
