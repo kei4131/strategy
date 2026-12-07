@@ -1,0 +1,12 @@
+6.3.5-C3-B，2026-12-07（项目归档日期）
+运行环境版本及输入参数见 manifest.json。
+分别运行两个空临时目录：两个运行均为 53 个方案，93,590 估值记录，1,290 模拟成交。
+环境与代码哈希一致。两个目录的全部 17 个文件（16 个自动产出和 manifest）逐文件 SHA-256 完全相同。
+独立核对文件：verify_outputs.py
+outputs SHA-256 verified: 16
+inputs SHA-256 verified: 21
+code SHA-256 verified: 51
+CSV ledger: paths=53, marks=93590, fills=1290, sale demands=30
+Maximum absolute residuals in CNY (marks, PnL and flows, net flows): 0 0 0
+验证项目另含成交晚于决策、实付与费用校验、同一需求无重复日期卖出、现金非负及可用预算不超自由现金。
+174 项实际运行测试全通过，含新增 18 项及前序回归 156 项。

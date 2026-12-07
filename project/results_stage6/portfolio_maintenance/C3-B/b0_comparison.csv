@@ -1,0 +1,5 @@
+case,engine,warnings,demand_candidate,quote_attempts,unavailable,unavailable_definition,sell_count,sales,fees,threshold_diagnostic,l1,unclosed,inflow
+paused_F,C3-A read-only,1631,1145,1145,1031,all no legal orders,140,20259.7,1375.0,0.8905759162303665,0.3571919709883222,,8300.0
+paused_F,C3-B,1665,1,95,94,active preflight only,1.0,914.2,25.0,0.8717277486910995,0.36473796191175634,0,8300.0
+paused_G,C3-A read-only,1631,1181,1181,1065,all no legal orders,148,20984.0,1430.0,0.8905759162303665,0.3562657293078233,,8300.0
+paused_G,C3-B,1665,1,102,101,active preflight only,1.0,914.2,25.0,0.8717277486910995,0.36473796191175634,0,8300.0

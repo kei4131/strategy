@@ -1,0 +1,4 @@
+B0 tests=10; historical_anchor_matched=2; mode=full
+paths=53 marks=93590 demands=30 frozen=27
+fills=1290 maximum_cash_residual=0.0
+events={'cash_not_authorized': 242, 'cash_trade_allowed': 37, 'completed': 14, 'demand_created': 30, 'dividend_receivable': 245, 'filled': 1290, 'filled_still_outside': 12, 'fixed_wait': 277, 'followup_unavailable': 1, 'followup_unfilled': 1, 'no_followup_legal_order': 1, 'no_passive_order': 5635, 'permission_expired': 2, 'price_budget_rejected': 6, 'review': 430, 'split': 49, 'submitted': 1296, 'temporarily_no_candidate': 891, 'wait_ended_for_review': 430, 'wait_ended_in_range': 8, 'wait_started': 438}
