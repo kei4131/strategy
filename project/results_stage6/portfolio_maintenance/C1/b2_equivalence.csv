@@ -1,0 +1,3 @@
+case,quantity,scoped_available_cash,cash_total,fees,economic,net_contributed,execution_clock,b2_phase,max_abs_residual,same_shares,same_order_cash,same_total_cash,same_economic,same_net_contribution,same_fees
+EV0,100.0,0.0,100.0,0,300.0,300.0,next_observable_endpoint,confirmed_settled,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+EV5,100.0,0.0,100.0,5,300.0,305.0,next_observable_endpoint,confirmed_settled,0.0,0.0,0.0,0.0,0.0,0.0,0.0

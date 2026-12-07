@@ -1,0 +1,6 @@
+cases=28 runs=190 observed_rows=272038 confirmed_or_requested_flows=12565
+seed=63501 b2_equivalence=2 scaling=14 frozen=27
+gross_accounting_residual_max=1.16415321827e-10
+xirr_status={'unique': 190}
+execution_diagnostics={'exit_unfunded': 13, 'intent_rejected': 3, 'intent_waits_unexecutable': 6, 'withdrawal_funded_by_free_cash': 7}
+Python=3.12.0 pandas=3.1.2 NumPy=2.5.5 SciPy=1.18.1
