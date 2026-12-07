@@ -16,16 +16,34 @@ from stage6.cash_bond.run import DIV_006646
 
 from .catalog import ROOT, B2, BOND, FROZEN, registry
 from .scope import asset_rows, support_rows, tool_rows
-from .standards import (CUTOFF, common_intervals, evidence_flags, fx_levels, observed_open, parse_levels,
+from .standards import (CUTOFF, common_intervals, evidence_flags, fx_levels, invalid_price_mask, observed_open, parse_levels,
                         point_asof, segments, to_intervals, validate_fee_basis, SessionStatus)
 RISK = "project/results_stage5/portfolio_risk/asset_returns.csv.gz"
+CODE_DEPENDENCIES = (
+    "project/stage5/portfolio_contract/__init__.py",
+    "project/stage5/portfolio_contract/calendar.py",
+    "project/stage5/portfolio_contract/ledger.py",
+    "project/stage6/asset_research_b2/quality_b21.py",
+    "project/stage6/cash_bond/run.py",
+)
 
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def fetch_source(s, cache):
+def record_input(path, input_paths):
+    if path.is_file():
+        input_paths.add(path)
+    return path
+
+
+def input_hashes(input_paths):
+    return {(path.relative_to(ROOT).as_posix() if ROOT in path.parents else "@"+path.name):
+            digest(path) for path in sorted(input_paths)}
+
+
+def fetch_source(s, cache, input_paths):
     if s.path.startswith("@"):
         name = s.path[1:]
         if name.endswith("*.json"):
@@ -34,13 +52,13 @@ def fetch_source(s, cache):
                 raise FileNotFoundError(name)
             blocks = []
             for p in paths:
-                q = json.loads(p.read_bytes())["data"]["sh"+s.instrument]["day"]
+                q = json.loads(record_input(p, input_paths).read_bytes())["data"]["sh"+s.instrument]["day"]
                 rows = [row[:6] for row in q if len(row) >= 6]
                 if len(rows) != len(q):
                     raise ValueError("short OHLC record")
                 blocks.append(pd.DataFrame(rows, columns=["date","open","close","high","low","volume"]))
-            return pd.concat(blocks, ignore_index=True), paths
-        path = cache/name
+            return pd.concat(blocks, ignore_index=True)
+        path = record_input(cache/name, input_paths)
         if name.endswith(".js"):
             text=path.read_text(encoding="utf-8-sig")
             identity=re.search(r'fS_code\s*=\s*"?(\d{6})',text)
@@ -49,35 +67,36 @@ def fetch_source(s, cache):
                 raise ValueError("NAV product identity or data missing")
             nav=pd.DataFrame(json.loads(contents[1]))
             return pd.DataFrame({"date":pd.to_datetime(nav.x,unit="ms",utc=True).dt.tz_convert(
-                "Asia/Shanghai").dt.tz_localize(None).dt.normalize(),"value":nav.y}),[path]
+                "Asia/Shanghai").dt.tz_localize(None).dt.normalize(),"value":nav.y})
         if name.endswith(".xlsx"):
             data = pd.read_excel(path, sheet_name="Monthly Prices", header=4)
             date = data.iloc[:,0].astype(str)
             mask = date.str.fullmatch(r"[0-9]{4}M[0-9]{2}")
             month = pd.to_datetime(date[mask], format="%YM%m") + pd.offsets.MonthEnd(0)
-            return pd.DataFrame({"date": month, "close": pd.to_numeric(data.loc[mask,"Gold"],errors="coerce")}), [path]
+            return pd.DataFrame({"date": month, "close": pd.to_numeric(data.loc[mask,"Gold"],errors="coerce")})
         df = pd.DataFrame(json.loads(path.read_bytes())["data"])
         if not df.indexCode.eq("H00300").all() or not df.indexNameEnAll.str.contains("Total Return").all():
             raise ValueError("CSI series identity unmatched")
         df["date"] = pd.to_datetime(df.tradeDate, format="%Y%m%d")
-        return df, [path]
-    path = ROOT/s.path
+        return df
+    path = record_input(ROOT/s.path, input_paths)
     frame = pd.read_csv(path)
     if s.instrument == "159915" and s.layer == "L3":
         extra = ROOT/(FROZEN+"etf_159915_tencent_supplement.csv")
-        supplement = pd.read_csv(extra)
+        supplement = pd.read_csv(record_input(extra, input_paths))
         frame = pd.concat([frame, supplement.loc[~supplement.date.isin(frame.date)]]).sort_values("date")
-        return frame, [path, extra]
+        return frame
     if s.instrument == "006646":
         frame = frame.rename(columns={"unit_nav":"close"})
-    return frame, [path]
+    return frame
 
 
-def action_frame(code, levels, inherited, credit):
+def action_frame(code, levels, inherited, credit, input_paths):
     if code in {"159915","512890","511010","511520"}:
         path = ROOT/(FROZEN+f"etf_{code}_actions.csv" if code in {"159915","512890"}
                      else BOND+f"{code}_cash_actions.csv")
-        act = pd.read_csv(path).rename(columns={"dividend_per_old_share":"cash", "shares_per_old_share":"split"})
+        act = pd.read_csv(record_input(path, input_paths)).rename(
+            columns={"dividend_per_old_share":"cash", "shares_per_old_share":"split"})
         act["verification"] = "frozen/5.4.1-B action coverage"
         if "source" not in act:
             act["source"] = path.relative_to(ROOT).as_posix()
@@ -91,6 +110,13 @@ def action_frame(code, levels, inherited, credit):
             ["cash_ex_date","split_or_conversion"])].rename(columns={"cash_per_old_share":"cash","split_factor":"split"})
     act = act.assign(date=pd.to_datetime(act.date)).sort_values("date")
     return act.loc[act.date.between(levels.index.min(), levels.index.max())].set_index("date")
+
+
+def count_invalid_prices(frame, value_column, layer):
+    invalid = invalid_price_mask(frame[value_column])
+    if layer == "L3" and "open" in frame:
+        invalid |= invalid_price_mask(frame.open)
+    return int(invalid.sum())
 
 
 def time_grids(cn_dates, us):
@@ -267,15 +293,16 @@ def build(cache,private,public):
         raise ValueError("private output must be outside the repository")
     private.mkdir(parents=True,exist_ok=True)
     public.mkdir(parents=True,exist_ok=True)
-    cn_dates=pd.DatetimeIndex(pd.to_datetime(pd.read_csv(ROOT/(FROZEN+"trading_calendar_sina.csv")).date))
+    input_paths=set()
+    calendar_path=record_input(ROOT/(FROZEN+"trading_calendar_sina.csv"),input_paths)
+    cn_dates=pd.DatetimeIndex(pd.to_datetime(pd.read_csv(calendar_path).date))
     cn_dates=cn_dates[cn_dates<=CUTOFF]
     us_calendar=xc.get_calendar("XNYS",start="2009-01-01",end=CUTOFF)
     cn,us=time_grids(cn_dates,us_calendar)
-    actions_path=ROOT/(B2+"b2_1_corporate_actions.csv")
-    credit_path=ROOT/"project/stage6/cash_bond/run.py"
+    actions_path=record_input(ROOT/(B2+"b2_1_corporate_actions.csv"),input_paths)
+    record_input(ROOT/"project/stage6/cash_bond/run.py",input_paths)
     credit=pd.DataFrame(DIV_006646.items(),columns=["ex_date","cash_per_old_share"])
     inherited=pd.read_csv(actions_path,dtype={"code":str})
-    input_paths={actions_path,ROOT/(FROZEN+"trading_calendar_sina.csv")}
     results,levels,quality,metadata,action_log={}, {}, [], [], []
     details=[]
     outliers=[]
@@ -292,18 +319,19 @@ def build(cache,private,public):
         meta.update(theory_allowed=s.layer=="L1", fund_hold_scope=s.use if s.layer=="L2" else "not_applicable",
                     historical_etf_replay_allowed=s.use=="historical_execution_proxy",
                     point_in_time_execution_publicly_verified=False)
+        action_expected=s.basis in {"unit_nav_economic","raw_etf_economic"}
+        counts=dict(invalid_price_records=None, unmatched_action_records=None if action_expected else 0,
+                    bridged_action_records=0, unresolved_action_records=None if action_expected else 0)
         try:
             validate_fee_basis(s.embedded_fees, 0)
             if s.series=="CASH_ZERO":
                 frame=pd.DataFrame({"date":cn_dates[cn_dates>="2019-01-01"],"close":1.})
-                paths=[]
             elif s.series=="SP500_CNY":
                 values=fx_levels(levels["SP500"],levels["DEXCHUS"],direction="CNY_per_USD")
                 frame=values.rename("close").rename_axis("date").reset_index()
-                paths=[]
             else:
-                frame,paths=fetch_source(s,cache)
-            input_paths.update(paths)
+                frame=fetch_source(s,cache,input_paths)
+            counts["invalid_price_records"]=count_invalid_prices(frame,s.value,s.layer)
             values=parse_levels(frame,s.date,s.value)
             missing_in_source=int(values.isna().sum())
             # Preserve excluded source rows in original input. CSI carries levels on closed dates.
@@ -327,15 +355,15 @@ def build(cache,private,public):
                                          else ("chosen","2024-12-31",None)])["chosen"]
                 expected=values.index
             effective=None
-            if s.basis in {"unit_nav_economic","raw_etf_economic"}:
-                effective=action_frame(s.instrument[:6],values,inherited,credit)
-                if s.instrument=="006646":
-                    input_paths.add(credit_path)
+            if action_expected:
+                effective=action_frame(s.instrument[:6],values,inherited,credit,input_paths)
+                unmatched=int((~effective.index.isin(values.dropna().index)).sum())
+                counts.update(unmatched_action_records=unmatched,unresolved_action_records=unmatched)
                 action_log.append(dict(series=s.series,action_coverage=s.actions,count=len(effective),
                                        independently_checked=int(effective.verification.isin(
                                            ["official","official_spot_check","frozen/5.4.1-B action coverage",
                                             "6.3.2-B1 official event checks"]).sum()),
-                                       unmatched=int((~effective.index.isin(values.dropna().index)).sum()),
+                                       unmatched=unmatched,
                                        note="empty action list is not independent proof of zero events"))
                 details.append(effective.reset_index().assign(series=s.series, value_basis="cash/split per old share",
                     observed_on_action_date=effective.index.isin(values.dropna().index)))
@@ -343,7 +371,7 @@ def build(cache,private,public):
                 ex=pd.Timestamp("2022-03-29")
                 start,end=pd.Timestamp("2022-03-28"),pd.Timestamp("2022-03-30")
                 row=effective.loc[ex]
-                if row["cash"]!=0 or row["split"]!=2 or start not in values or end not in values:
+                if row["cash"]!=0 or row["split"]!=2 or not values.reindex([start,end]).notna().all():
                     raise ValueError("unexpected split bridge evidence")
                 bridges.append(dict(series=s.series,action_date=ex,start=start,end=end,
                                     return_economic=2*values.loc[end]/values.loc[start]-1,
@@ -351,9 +379,13 @@ def build(cache,private,public):
                                     note="historical two-session bridge; excluded from daily samples"))
                 # No March 29 trading price. Resume daily comparisons after the gap.
                 effective=effective.drop(ex)
+                counts["bridged_action_records"]=1
+                counts["unresolved_action_records"]-=1
             z=to_intervals(values,basis=s.basis,actions=effective,expected=expected)
             if s.basis=="cumulative_nav_reference":
                 z=z.iloc[:0]
+            if s.layer=="L3":
+                quotes.append(market_quotes(frame,cn,s))
             results[s.series]=z
             levels[s.series]=values
             zz=clock_columns(z,s,cn,us)
@@ -365,21 +397,19 @@ def build(cache,private,public):
             write_csv(zz,private/(s.series+"_returns.csv.gz"))
             write_csv(values.rename("level").rename_axis("date").reset_index(),
                       private/(s.series+"_levels.csv.gz"))
-            if s.layer=="L3":
-                quotes.append(market_quotes(frame,cn,s))
             quality.append(dict(series=s.series,observations=values.count(),first=values.first_valid_index(),
                                 last=values.last_valid_index(),returns=len(z),
                                 missing_in_source=missing_in_source,
                                 explicit_missing=int(values.isna().sum()),expected_missing=int(
                                     values.reindex(expected).isna().sum()),outside_calendar=outside,duplicates=0,
                                 absolute_return_gt_15pct=int(z.v.abs().gt(.15).sum()),
-                                invalid_or_unmatched=0,status="processed"))
+                                **counts,status="processed"))
             meta["status"]="processed"
         except (FileNotFoundError,ValueError,KeyError) as err:
             results.pop(s.series,None)
             levels.pop(s.series,None)
             meta["status"]="blocked"
-            quality.append(dict(series=s.series,status="blocked",detail=str(err)))
+            quality.append(dict(series=s.series,**counts,status="blocked",detail=str(err)))
         metadata.append(meta)
     if quotes:
         write_csv(pd.concat(quotes,ignore_index=True),private/"L4_historical_marks.csv.gz")
@@ -399,8 +429,7 @@ def build(cache,private,public):
     cross_market(private,public,levels,cn,us)
     diagnostics(levels,public)
     # Independent comparison with 5.4.3 strict economic returns for the identical instruments.
-    risk_path=ROOT/RISK
-    input_paths.add(risk_path)
+    risk_path=record_input(ROOT/RISK,input_paths)
     prior=pd.read_csv(risk_path,parse_dates=["date"]).query("scope == 'etf_main' and kind == 'strict'")
     rows=[]
     for series,key in [("ETF_159915","growth"),("ETF_512890","dividend"),("ETF_511010","bond")]:
@@ -409,11 +438,12 @@ def build(cache,private,public):
     write_csv(pd.DataFrame(rows),public/"frozen_return_recheck.csv")
 
     manifest={"cutoff":str(CUTOFF.date()),"baseline":"3c6b819d13adbc8854bbda023fd8514f5ec1f604",
+              "audit_revision":"6.3.4-B1-R1","review_base":"54678f95aa9ff45613de69c2490c6038fc8e41d5",
               "versions":{p:md.version(p) for p in ("pandas","numpy","openpyxl","exchange-calendars","requests","tzdata")},
               "python":sys.version.split()[0],
-              "inputs":{(path.relative_to(ROOT).as_posix() if ROOT in path.parents else "@"+path.name):
-                        digest(path) for path in sorted(input_paths)},
+              "inputs":input_hashes(input_paths),
               "code":{p.name:digest(p) for p in sorted(Path(__file__).parent.glob("*.py"))},
+              "code_dependencies":{name:digest(ROOT/name) for name in CODE_DEPENDENCIES},
               "private_outputs":{p.name:digest(p) for p in sorted(private.glob("*.csv*"))},
               "public_outputs":{p.name:digest(p) for p in sorted(public.glob("*.csv"))}}
     (public/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf8")

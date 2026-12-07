@@ -6,7 +6,21 @@
 - [源码](../../project/stage6/multi_asset_data)和[公开审计输出](../../project/results_stage6/multi_asset_data)
 - [运行日志](../../project/results_stage6/multi_asset_data/run.log)和[测试记录](../../project/results_stage6/multi_asset_data/test_results.txt)
 
-## 复现
+**B1-R1 已交付，等待 GPT 复审。** [修正记录](6.3.4-B1-R1修正记录.md) · [R1 测试记录](../../project/results_stage6/multi_asset_data/test_results_r1.txt)
+
+## 复现 B1-R1
+
+从 `project/` 使用现有原始缓存。以下命令对照原 B1 的本地审计（`$cache/audits`），修正产物写入独立目录。
+
+```powershell
+$cache = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Codex/multi-asset-b1-local'
+$env:B1_R1_ORIGINAL_AUDIT = "$cache/audits"
+$env:B1_R1_AUDIT = "$cache/r1-audits"
+python -m stage6.multi_asset_data.build --cache "$cache" --private "$cache/r1-standardized" --public "$env:B1_R1_AUDIT"
+python -m unittest stage6.multi_asset_data.test_audit_r1 stage6.multi_asset_data.test_standards -v
+```
+
+## B1 原始复现方式
 
 从 `project/` 运行。使用项目的 Python 环境，安装 `pandas numpy requests openpyxl exchange-calendars==4.13.4 tzdata`。Python 和库版本与原始及输出 SHA-256 查阅 [manifest.json](../../project/results_stage6/multi_asset_data/manifest.json)。以下命令可以使用已经留存的原始缓存重复运行。缓存及逐日结果应选仓库外路径。
 
@@ -27,4 +41,4 @@ python -m unittest stage6.multi_asset_data.test_standards -v
 
 `L4_historical_marks.csv.gz` 保留交易状态、陈旧估价和模拟可用开盘。非冻结新工具的执行字段留空。现金及费用的占位字段由后续账本决定。`CN_frozen_calendar.csv` 和 `XNYS_modeled_calendar.csv` 为实证国内日历与排程美国日历。跨市场配对文件保留两端标签和 UTC 时钟，避免把中美同标签视为真实同步。
 
-`quality.csv` 记录覆盖与异常，`action_details.csv` 必须与 `action_audit.csv` 的验证状态配合读取。剩余缺口、F1–F7 的准入建议和研究限制以上述报告为准。
+`quality.csv` 记录覆盖、非法价格行、原始未匹配行动、已桥接与未解决行动数，`action_details.csv` 必须与 `action_audit.csv` 的验证状态配合读取。剩余缺口、F1–F7 的准入建议和研究限制以上述报告为准。

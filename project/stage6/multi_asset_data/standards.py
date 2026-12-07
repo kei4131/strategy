@@ -9,14 +9,20 @@ from stage6.asset_research_b2.quality_b21 import nav_returns
 CUTOFF = pd.Timestamp("2026-12-04")
 
 
+def invalid_price_mask(raw):
+    """Count malformed and nonpositive observations separately from missing values."""
+    values = pd.to_numeric(raw, errors="coerce")
+    return (values.isna() & raw.notna()) | values.le(0).fillna(False) | np.isinf(values)
+
+
 def parse_levels(frame, date="date", value="close"):
     dates = pd.DatetimeIndex(pd.to_datetime(frame[date], errors="raise"))
     if dates.has_duplicates or dates.hasnans or not dates.is_monotonic_increasing:
         raise ValueError("duplicate, empty, or unordered date labels")
     raw = frame[value]
-    values = pd.to_numeric(raw, errors="coerce")
-    if (values.isna() & raw.notna()).any() or (values.dropna() <= 0).any() or np.isinf(values).any():
+    if invalid_price_mask(raw).any():
         raise ValueError("invalid level")
+    values = pd.to_numeric(raw, errors="coerce")
     series = pd.Series(values.to_numpy(), index=dates, name="level")
     return series.loc[:CUTOFF]
 

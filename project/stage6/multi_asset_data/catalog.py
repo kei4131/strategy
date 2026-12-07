@@ -87,7 +87,9 @@ def registry():
         add(id_,asset,provider,"L1","wealth_index" if asset=="GOV_MID" else "total_return_index",
             "CNY","CN",file,source=provider,dividend="in_index",adjusted="economic_index",
             crosscheck="provider_definition_plus_prior_review" if not file.startswith("@") else "provider_definition_only",
-            clock="cn_close_model",use="theory",gap="not investable; check release, historical coverage and time")
+            clock="cn_close_model",use="conditional_index_research" if id_=="CN300_TR" else "theory",
+            gap=("official CSI total return; independently unverified; conditional index research only"
+                 if id_=="CN300_TR" else "not investable; check release, historical coverage and time"))
     for code,asset,source in [
         ("159915","CN_GROWTH",FROZEN+"etf_159915_raw.csv"),("512890","CN_DIV",FROZEN+"etf_512890_raw.csv"),
         ("511010","GOV_MID",BOND+"511010_unadjusted.csv"),("511520","POLICY_LONG",BOND+"511520_unadjusted.csv"),

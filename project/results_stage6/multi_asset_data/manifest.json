@@ -1,6 +1,8 @@
 {
   "cutoff": "2026-12-04",
   "baseline": "3c6b819d13adbc8854bbda023fd8514f5ec1f604",
+  "audit_revision": "6.3.4-B1-R1",
+  "review_base": "54678f95aa9ff45613de69c2490c6038fc8e41d5",
   "versions": {
     "pandas": "3.1.2",
     "numpy": "2.5.5",
@@ -13,7 +15,9 @@
   "inputs": {
     "project/results_stage4/source_data/cni_399606.csv": "40799daff722729ca695e445e04d62af4d1044acb40f08409a1232f6d3fbdc2a",
     "project/results_stage4/source_data/csi_H20269.csv": "f710a138c5e267ab56d8abddd84c8eebdbb6267a1c6091fd6bf290af63cebd75",
+    "project/results_stage5/portfolio_data/market/511010_cash_actions.csv": "6ef9e84baac2b5b07eb0394dbaefa572ef3dc84c20aaeb5d9d933088436abeed",
     "project/results_stage5/portfolio_data/market/511010_unadjusted.csv": "0c6895b5074e67b51fd16d672064c365991c2c34e4206313f36a1f84a616ba41",
+    "project/results_stage5/portfolio_data/market/511520_cash_actions.csv": "5de31c944108735ca3c078c9625702d19a03edfa68d5d1d861186c9b4262c319",
     "project/results_stage5/portfolio_data/market/511520_unadjusted.csv": "4e4a2c94a4b710af740599e916ddf4c745c30fede2184fd97a9a59969021473c",
     "project/results_stage5/portfolio_data/market/cb_gov_3_5.csv": "6813962f526f89d1c1d3a121ecbbc5d455ab48488653b05af177563f1b99631d",
     "project/results_stage5/portfolio_risk/asset_returns.csv.gz": "4ffa64210554dce9a691e50d2afd253f0cdd308a9fa6d9d0519dcfd82155eb21",
@@ -38,8 +42,10 @@
     "project/results_stage6/asset_research_b2/raw/sina_sh000905.csv": "f2df7ae72309a3ea32c95a71c219a3ffdc5b5a633e0f87d0dc6e65b18cd81197",
     "project/results_stage6/cash_bond/raw/006646_unit_nav_eastmoney.csv": "bf5d21b4bb8e8b23670e789078e792f750447a2f8694332f3746cb851d9e2e22",
     "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/399006.csv": "12c16ca9fbe6ef2c6d93594cc970afba9cae24e3875173c67793c34632a34c4c",
+    "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/etf_159915_actions.csv": "cb86f56270a83dc72648999e78014710b8f81f80bdb9b253a7ed0a0ea9cb4ee5",
     "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/etf_159915_raw.csv": "faf6284603e25f83fbc28dc444437b4a58701d68ed64922b7af693f28c1d3e66",
     "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/etf_159915_tencent_supplement.csv": "77f2407686f65b4f54cbcbf04b87e6f907b86ef626cec288083fbd9cb3f35683",
+    "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/etf_512890_actions.csv": "acb8ea0bf40ef63055aaf01a7966603059e6351405ca413b76122e4d850abc6a",
     "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/etf_512890_raw.csv": "495ea49679f3159d0a580bd5c2b97b432a6a2deac138dda17233f629c07d21c0",
     "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/H30269.csv": "ee4c2f1d4f94bd97925ececaa709a6411cca401dc775e7749c89073db8989d0d",
     "project/runtime/snapshots/3695bc32381b4c9bbf4c0824208b2878/data/trading_calendar_sina.csv": "0dc4b45f8a29b05b58d397a9f9885bb6c9682dd3f0162950ba3a8d9aa6634e90",
@@ -68,11 +74,19 @@
   },
   "code": {
     "acquire.py": "95579230733b34f9f6384e176427539588c37ec3f557575d3d426b12ee05defd",
-    "build.py": "6db01994bcf9f0f1e7e17a7b09be66f6b3de868428d8a54337593b442bea4438",
-    "catalog.py": "3ae362ca8146b0b89cb54cebf37e6bd87766275e0a6e99b45c8d6827e8d85f3c",
+    "build.py": "c35be667167512edecff56ceafdd10b910b887295ad12b1c86485818acb02c9e",
+    "catalog.py": "0097e81bf9297815b8ff3219e989df3611e9b20c340c605bc96adf479647339b",
     "scope.py": "c61ddbe5015767dad7a7711bbccade4dbd3e834d8a17baf7d13958b46429370c",
-    "standards.py": "6ff5cc605bcd74f5bd6eef61dec6acde3cf69ea58c8a3cdfc9f21c6f0e69cf1a",
+    "standards.py": "35b2942f28ae3e1550c9b4622cbceb99621df7494a331e5bbf4990f2b3f494bc",
+    "test_audit_r1.py": "a6db7dc9f87a35a22772ff7f3ad9dbe37a5c88c9ff1dbf13505e9f6f04adb8fc",
     "test_standards.py": "34b363c9f40baa3b05af0e615b04e8e500397e4dd03556c6b7461320d73807fe"
+  },
+  "code_dependencies": {
+    "project/stage5/portfolio_contract/__init__.py": "406a0a5e0126a5369c24d781a806f8f973b6b6dbc0647f61748a8ce8143f6ab3",
+    "project/stage5/portfolio_contract/calendar.py": "3d275addb191085bbe5e5ea2c67e485dd5e61512992a4bd3b5f57cecdb512677",
+    "project/stage5/portfolio_contract/ledger.py": "db26bbee74553af02ff384d83eee66911e59748ad249212bbee3d0f1e62d07dc",
+    "project/stage6/asset_research_b2/quality_b21.py": "4c833aa54c6e309cc58df33c5b307be74a3b7230352041e9b61ed44f22b27955",
+    "project/stage6/cash_bond/run.py": "19324f79b3c2a218d71756024f004c0729efac20aed405dabc0f7849d4e76944"
   },
   "private_outputs": {
     "A500_PRICE_levels.csv.gz": "ccfb63c6452f246098b330e9232281ca2cb07985d5a14095f6aa65436a7eaa13",
@@ -177,8 +191,8 @@
     "frozen_return_recheck.csv": "15ac240f10430819d5533fafd5bb2bc2c11f1664db733ecd25329849c52bbc79",
     "independent_checks.csv": "53c4d1dfb2d30f2cfc893a9333080eca4cff27aca936617aac6f07d973bd11b1",
     "outliers.csv": "d66c01feb78eb0a3eb25042f7fcf3d5f6545ef9f42c3162bbc4431d2554e3535",
-    "quality.csv": "ae90fbe6943656891b27d70176d84abd4e43101603d9ee0765b2b1b558cb3729",
-    "sequence_metadata.csv": "03532fc8c8c794ff0873b084ba8bfad492daf455815338a78460666dc614ec7c",
+    "quality.csv": "bc2986d2af90f747c047b2465c3af8acbbf0e0971198aa2ce251e0760b92a666",
+    "sequence_metadata.csv": "e436a196442fca4b120fe376535fcbe07e01a81d57e260e0a4a28a64ff5bdcba",
     "support_matrix.csv": "0152b9b83554b20b62f14825b65b37082664513f0746b174a38164cf1c256a8f",
     "tool_mapping.csv": "ef3d9202b28ed5149d6aace4224a9d008b54c92a8dc426a61174240473b160a5",
     "verified_action_bridges.csv": "536f1d975d8077af9e421e295cfb0ee775333b0de38c77c8988f5adb8b9d8f12"
