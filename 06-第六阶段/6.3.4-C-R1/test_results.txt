@@ -1,0 +1,12 @@
+test_buying_results_and_missing_routes (test_feasibility.AllocationChecks.test_buying_results_and_missing_routes) ... ok
+test_conservation_across_all_64_cases (test_feasibility.AllocationChecks.test_conservation_across_all_64_cases) ... ok
+test_correctly_maps_original_tree_dependencies (test_feasibility.AllocationChecks.test_correctly_maps_original_tree_dependencies) ... ok
+test_eight_confirmed_capital_milestones_and_weights (test_feasibility.AllocationChecks.test_eight_confirmed_capital_milestones_and_weights) ... ok
+test_frozen_file_sha256 (test_feasibility.AllocationChecks.test_frozen_file_sha256) ... ok
+test_generated_table_and_user_summary_agree (test_feasibility.AllocationChecks.test_generated_table_and_user_summary_agree) ... ok
+test_lot_and_commission_edges (test_feasibility.AllocationChecks.test_lot_and_commission_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.034s
+
+OK
