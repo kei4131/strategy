@@ -1,0 +1,5 @@
+﻿code,start,end,observations,anchor,median_printed_measure,measure,basis
+512890,2026-09-04,2026-12-04,60,1.245,598951356.5,volume,historic quote/volume or turnover; no executable spread or capacity inferred
+159915,2026-09-04,2026-12-04,60,2.37,3956587669.5,volume,historic quote/volume or turnover; no executable spread or capacity inferred
+511010,2026-09-04,2026-12-04,60,141.595,4082316630.0,turnover_cny,historic quote/volume or turnover; no executable spread or capacity inferred
+511520,2026-09-04,2026-12-04,60,119.18,1827785670.5,turnover_cny,historic quote/volume or turnover; no executable spread or capacity inferred

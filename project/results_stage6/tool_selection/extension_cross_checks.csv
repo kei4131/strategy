@@ -1,0 +1,6 @@
+﻿code,label,year,start,end,reported,reconstructed,raw_difference,tolerance,passed,source_id,scope,observations,median,p05,p95
+518880,NAV_518880,2024.0,2023-12-29,2024-12-31,0.2745,0.2745360091397049,3.60091397048623e-05,0.00015,True,GOLD_AR,annual NAV audit only; no exchange execution admission,,,,
+518880,NAV_518880,2025.0,2024-12-31,2025-12-31,0.5755,0.5754731341011725,-2.6865898827499457e-05,0.00015,True,GOLD_AR,annual NAV audit only; no exchange execution admission,,,,
+510300,NAV_510300,2025.0,2024-12-31,2025-12-31,0.2082,0.20814818342632213,-5.1816573677865296e-05,0.00015,True,CN3,annual NAV audit only; no exchange execution admission,,,,
+518880,market-close_vs_NAV_same_date_label,,2019-01-02,2026-12-04,,,,,,,descriptive hindsight premium; no historical public availability or synchronous quote assumed,1922.0,-0.00041660293700152007,-0.003097322345190162,0.002568741557841657
+513500,market-close_vs_NAV_same_date_label,,2019-01-02,2026-12-03,,,,,,,descriptive hindsight premium; no historical public availability or synchronous quote assumed,1894.0,0.006253404208175328,-0.01327729507138391,0.08255194432605693

@@ -1,0 +1,8 @@
+﻿branch,state,reason
+007364/007365 daily,annual_only,007364 six official years; partial cash-action audit and missing publication timestamps
+H00300,conditional_index_only,CSI provider definition; no independently verified matched daily history
+510300,conditional_tool_only,2012 share conversion and 2026 cash event checked; incomplete actions/execution
+518880 and links,conditional_tool_only,official launch conversion and annual NAV cross-check; incomplete corporate/event and historical quoting coverage
+513500 and links,paused_execution,"2022 split bridged, but missing full total return, point-in-time FX/disclosure and limits history"
+rotation OTC,paused_execution,"application confirmation, cash availability and fees differ from frozen ETF execution"
+511580 as same short leg,different_exposure,new 0–3y Treasury and policy exposure; 2024 benchmark change not spliced
