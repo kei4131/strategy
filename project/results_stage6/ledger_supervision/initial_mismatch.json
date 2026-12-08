@@ -1,0 +1,50 @@
+{
+  "actual_sha256": "47fc0556820395d3ae8ae526662b9566a5411fcdf4af21dac16ec0c9ad008f13",
+  "failed": [
+    {
+      "id": "R02-06",
+      "mismatch": "R02-06.ledger.free actual None, expected '120'",
+      "actual": {
+        "precheck": {
+          "state": "blocked",
+          "reason": "unknown_order",
+          "executed": false,
+          "operation_authorized": false
+        },
+        "ledger": {
+          "recorded": [],
+          "pending": [
+            "T"
+          ],
+          "raw_records": [],
+          "effective_records": [],
+          "conflicts": [],
+          "duplicates": 0,
+          "free": null,
+          "restricted": null,
+          "units": null,
+          "isolation": [
+            "T"
+          ],
+          "unsettled": [],
+          "settled": [],
+          "withdrawable": null,
+          "balance_status": "isolated"
+        },
+        "audit": {
+          "by_id": {},
+          "compliance": "evidence_insufficient",
+          "funds": {
+            "free": "120",
+            "restricted": "0"
+          },
+          "units": "0",
+          "disagrees": false
+        },
+        "facts_state": "unconfirmed",
+        "scope": "need1",
+        "rule": "V1"
+      }
+    }
+  ]
+}

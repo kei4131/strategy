@@ -1,0 +1,154 @@
+{
+  "implementation": "074b27cd28d8caba6f8e79afc2b80c5319f5da97",
+  "preregistered_sha256": "279970f48a4a5e2490f8ba345679a0718f077333f9b8e85ce7f1d03f8dac0042",
+  "cases": [
+    {
+      "id": "R01-01",
+      "old_entry": "coverage",
+      "returned": {
+        "items": {
+          "life": {
+            "status": "satisfied",
+            "ratio": "15/14"
+          }
+        },
+        "joint": "safeguards_met"
+      }
+    },
+    {
+      "id": "R01-02",
+      "old_entry": "coverage",
+      "returned": {
+        "items": {
+          "emergency": {
+            "status": "satisfied",
+            "ratio": "7/6"
+          },
+          "special": {
+            "status": "no_need",
+            "ratio": null
+          }
+        },
+        "joint": "safeguards_met",
+        "necessary_reserve": {
+          "target": "30",
+          "matched_funds": "30",
+          "ratio": "1",
+          "status": "satisfied"
+        }
+      }
+    },
+    {
+      "id": "R01-03",
+      "old_entry": "coverage",
+      "returned": {
+        "items": {
+          "life": {
+            "status": "satisfied",
+            "ratio": "15/14"
+          },
+          "emergency": {
+            "status": "satisfied",
+            "ratio": "7/6"
+          },
+          "special": {
+            "status": "no_need",
+            "ratio": null
+          }
+        },
+        "joint": "safeguards_met",
+        "necessary_reserve": {
+          "target": "30",
+          "matched_funds": "30",
+          "ratio": "1",
+          "status": "satisfied"
+        }
+      }
+    },
+    {
+      "id": "R02-01",
+      "old_entry": "investment",
+      "returned": {
+        "I": "120",
+        "O": "0",
+        "N": "120",
+        "H": "120",
+        "observed_I": "120",
+        "observed_O": "0",
+        "NAV": "120",
+        "C": "20",
+        "Q": "120",
+        "U": "1",
+        "high": "1",
+        "DD": "0",
+        "pnl": "0",
+        "units": {
+          "X": "2"
+        },
+        "unit_status": "active",
+        "Q_path": [
+          "120",
+          "120"
+        ],
+        "U_path": [
+          "1",
+          "1"
+        ],
+        "DD_path": [
+          "0",
+          "0"
+        ],
+        "timeline": [
+          {
+            "I": "120",
+            "O": "0",
+            "N": "120",
+            "H": "120",
+            "observed_I": "120",
+            "observed_O": "0",
+            "NAV": "120",
+            "C": "120",
+            "Q": "120",
+            "U": "1",
+            "high": "1",
+            "DD": "0",
+            "pnl": "0",
+            "units": {},
+            "unit_status": "active"
+          },
+          {
+            "I": "120",
+            "O": "0",
+            "N": "120",
+            "H": "120",
+            "observed_I": "120",
+            "observed_O": "0",
+            "NAV": "120",
+            "C": "20",
+            "Q": "120",
+            "U": "1",
+            "high": "1",
+            "DD": "0",
+            "pnl": "0",
+            "units": {
+              "X": "2"
+            },
+            "unit_status": "active"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R02-02",
+      "old_entry": "investment",
+      "raised": "ValueError",
+      "reason": "trade outside funded long-only reference path"
+    },
+    {
+      "id": "R02-04",
+      "old_entry": "investment",
+      "raised": "ValueError",
+      "reason": "trade outside funded long-only reference path"
+    }
+  ]
+}
