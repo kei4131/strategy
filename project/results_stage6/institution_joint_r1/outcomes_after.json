@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "R1-01-01",
+    "status": "pass",
+    "actual": {
+      "initial_start": "2026-01-01",
+      "as_of": "2026-01-01",
+      "origin": "2026-01-01",
+      "elapsed": 0,
+      "qualified": false,
+      "state": "insufficient",
+      "calendar_verified": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-02",
+    "status": "pass",
+    "actual": {
+      "initial_start": "2026-01-01",
+      "as_of": "2026-01-30",
+      "origin": "2026-01-01",
+      "elapsed": 29,
+      "qualified": false,
+      "state": "insufficient",
+      "calendar_verified": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-03",
+    "status": "pass",
+    "actual": {
+      "initial_start": "2026-01-01",
+      "as_of": "2026-01-31",
+      "origin": "2026-01-01",
+      "elapsed": 30,
+      "qualified": true,
+      "state": "eligible",
+      "calendar_verified": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-04",
+    "status": "pass",
+    "actual": {
+      "initial_start": "2026-01-01",
+      "as_of": "2026-02-01",
+      "origin": "2026-01-01",
+      "elapsed": 31,
+      "qualified": true,
+      "state": "eligible",
+      "calendar_verified": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-05",
+    "status": "pass",
+    "actual": {
+      "initial_start": "2026-01-01",
+      "as_of": "2026-02-01",
+      "origin": null,
+      "elapsed": null,
+      "qualified": false,
+      "state": "indeterminate",
+      "calendar_verified": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-06",
+    "status": "pass",
+    "actual": {
+      "initial_start": "2026-01-01",
+      "as_of": "2026-02-07",
+      "origin": "2026-01-08",
+      "elapsed": 30,
+      "qualified": true,
+      "state": "eligible",
+      "calendar_verified": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-07",
+    "status": "pass",
+    "actual": {
+      "enabled": false,
+      "real_trade": false,
+      "strategy": "L1",
+      "h": 500,
+      "coverage_bp": [
+        10000,
+        10000
+      ],
+      "downgrade_review": false,
+      "qualification": "observation_indeterminate",
+      "observation_qualified": false,
+      "observation": {
+        "initial_start": "2026-01-01",
+        "as_of": "2026-01-31",
+        "origin": null,
+        "elapsed": null,
+        "qualified": false,
+        "state": "indeterminate",
+        "calendar_verified": false
+      },
+      "claimed_days": 30,
+      "approval": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-08",
+    "status": "pass",
+    "actual": {
+      "enabled": false,
+      "real_trade": false,
+      "strategy": "L1",
+      "h": 500,
+      "coverage_bp": [
+        10000,
+        9500
+      ],
+      "downgrade_review": false,
+      "qualification": "blocked_coverage",
+      "observation_qualified": true,
+      "observation": {
+        "initial_start": "2026-01-01",
+        "as_of": "2026-01-31",
+        "origin": "2026-01-01",
+        "elapsed": 30,
+        "qualified": true,
+        "state": "eligible",
+        "calendar_verified": true
+      },
+      "claimed_days": null,
+      "approval": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-09",
+    "status": "pass",
+    "actual": {
+      "enabled": false,
+      "real_trade": false,
+      "strategy": "L1",
+      "h": 500,
+      "coverage_bp": [
+        10000,
+        10000
+      ],
+      "downgrade_review": false,
+      "qualification": "eligible",
+      "observation_qualified": true,
+      "observation": {
+        "initial_start": "2026-01-01",
+        "as_of": "2026-01-31",
+        "origin": "2026-01-01",
+        "elapsed": 30,
+        "qualified": true,
+        "state": "eligible",
+        "calendar_verified": true
+      },
+      "claimed_days": null,
+      "approval": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-10",
+    "status": "pass",
+    "actual": {
+      "enabled": false,
+      "real_trade": false,
+      "strategy": "L1",
+      "h": 500,
+      "coverage_bp": [
+        10000,
+        10000
+      ],
+      "downgrade_review": false,
+      "qualification": "observation_indeterminate",
+      "observation_qualified": false,
+      "observation": {
+        "initial_start": "2026-01-01",
+        "as_of": "2026-01-31",
+        "origin": null,
+        "elapsed": null,
+        "qualified": false,
+        "state": "indeterminate",
+        "calendar_verified": true
+      },
+      "claimed_days": null,
+      "approval": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-11",
+    "status": "pass",
+    "actual": {
+      "enabled": false,
+      "real_trade": false,
+      "strategy": "L1",
+      "h": 500,
+      "coverage_bp": [
+        10000,
+        10000
+      ],
+      "downgrade_review": false,
+      "qualification": "observation_indeterminate",
+      "observation_qualified": false,
+      "observation": null,
+      "claimed_days": 100,
+      "approval": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-01-12",
+    "status": "pass",
+    "actual": {
+      "enabled": true,
+      "real_trade": false,
+      "strategy": "L1",
+      "h": 500,
+      "coverage_bp": [
+        10000,
+        10000
+      ],
+      "downgrade_review": false,
+      "qualification": "eligible",
+      "observation_qualified": true,
+      "observation": {
+        "initial_start": "2026-01-01",
+        "as_of": "2026-01-31",
+        "origin": "2026-01-01",
+        "elapsed": 30,
+        "qualified": true,
+        "state": "eligible",
+        "calendar_verified": true
+      },
+      "claimed_days": null,
+      "approval": true
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-01",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        750
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": 50,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "blocked_increased_risk"
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-02",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        600
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": -100,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "precheck_pass",
+      "remaining_checks": [
+        "fees_and_execution_evidence"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-03",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        750
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": 50,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "blocked_increased_risk"
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-04",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        700
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": 0,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "blocked_no_risk_reduction"
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-05",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": null,
+      "equity_change_bp": -150,
+      "dynamic_change_bp": null,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "indeterminate_risk_evidence"
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-06",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        730
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": 30,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "blocked_increased_risk"
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-10",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        700
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": 0,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "pending_separate_contract",
+      "remaining_checks": [
+        "fees_and_execution_evidence",
+        "operation_specific_contract"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-11",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        700
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": 0,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "pending_separate_contract",
+      "remaining_checks": [
+        "fees_and_execution_evidence",
+        "operation_specific_contract"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-07",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": null,
+      "dynamic_actual_bp": null,
+      "equity_change_bp": -150,
+      "dynamic_change_bp": null,
+      "dynamic_over": false,
+      "review": false,
+      "executed": false,
+      "decision": "precheck_pass",
+      "remaining_checks": [
+        "fees_and_execution_evidence"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-08",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        600
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": -100,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "blocked_execution",
+      "blockers": [
+        "authorization"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-02-09",
+    "status": "pass",
+    "actual": {
+      "equity_target_bp": 5000,
+      "equity_actual_bp": [
+        5550,
+        5400
+      ],
+      "dynamic_target_bp": 500,
+      "dynamic_actual_bp": [
+        700,
+        600
+      ],
+      "equity_change_bp": -150,
+      "dynamic_change_bp": -100,
+      "dynamic_over": true,
+      "review": true,
+      "executed": false,
+      "decision": "indeterminate_prerequisites"
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-03-01",
+    "status": "pass",
+    "actual": {
+      "fill_id": "fill-1",
+      "amount": 9,
+      "source": "independent_risk_reduction",
+      "purpose": "investment",
+      "state": "unsettled_restricted",
+      "restricted": true,
+      "routine_available": 0,
+      "scoped_available": 0,
+      "checks": [],
+      "rejected": [],
+      "history": [],
+      "clearing_ref": null,
+      "release_authority": null,
+      "executed": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-03-02",
+    "status": "pass",
+    "actual": {
+      "fill_id": "fill-1",
+      "amount": 9,
+      "source": "independent_risk_reduction",
+      "purpose": "investment",
+      "state": "settled_restricted",
+      "restricted": true,
+      "routine_available": 0,
+      "scoped_available": 0,
+      "checks": [],
+      "rejected": [],
+      "history": [
+        {
+          "kind": "settle",
+          "detail": [
+            "clearing-1"
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        }
+      ],
+      "clearing_ref": "clearing-1",
+      "release_authority": null,
+      "executed": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-03-03",
+    "status": "pass",
+    "actual": {
+      "fill_id": "fill-1",
+      "amount": 9,
+      "source": "independent_risk_reduction",
+      "purpose": "investment",
+      "state": "settled_restricted",
+      "restricted": true,
+      "routine_available": 0,
+      "scoped_available": 0,
+      "checks": [
+        "blocked_restricted",
+        "blocked_restricted"
+      ],
+      "rejected": [],
+      "history": [
+        {
+          "kind": "settle",
+          "detail": [
+            "clearing-1"
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        },
+        {
+          "kind": "check",
+          "detail": [
+            "routine",
+            null
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        },
+        {
+          "kind": "check",
+          "detail": [
+            "routine",
+            {
+              "id": "ordinary",
+              "source": "fill-1",
+              "scope": "routine",
+              "approved": true
+            }
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        }
+      ],
+      "clearing_ref": "clearing-1",
+      "release_authority": null,
+      "executed": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-03-04",
+    "status": "pass",
+    "actual": {
+      "fill_id": "fill-1",
+      "amount": 9,
+      "source": "independent_risk_reduction",
+      "purpose": "investment",
+      "state": "settled_restricted",
+      "restricted": true,
+      "routine_available": 0,
+      "scoped_available": 9,
+      "checks": [
+        "eligible_for_scope_checks",
+        "blocked_restricted"
+      ],
+      "rejected": [],
+      "history": [
+        {
+          "kind": "settle",
+          "detail": [
+            "clearing-1"
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        },
+        {
+          "kind": "check",
+          "detail": [
+            "migration",
+            {
+              "id": "independent-1",
+              "source": "fill-1",
+              "scope": "migration",
+              "approved": true,
+              "independent": true
+            }
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        },
+        {
+          "kind": "check",
+          "detail": [
+            "routine",
+            {
+              "id": "independent-1",
+              "source": "fill-1",
+              "scope": "migration",
+              "approved": true,
+              "independent": true
+            }
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        }
+      ],
+      "clearing_ref": "clearing-1",
+      "release_authority": null,
+      "executed": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-03-05",
+    "status": "pass",
+    "actual": {
+      "fill_id": "fill-1",
+      "amount": 9,
+      "source": "independent_risk_reduction",
+      "purpose": "investment",
+      "state": "settled_released",
+      "restricted": false,
+      "routine_available": 9,
+      "scoped_available": 0,
+      "checks": [
+        "eligible_for_scope_checks"
+      ],
+      "rejected": [],
+      "history": [
+        {
+          "kind": "settle",
+          "detail": [
+            "clearing-1"
+          ],
+          "clearing": "clearing-1",
+          "release": null
+        },
+        {
+          "kind": "release",
+          "detail": [
+            {
+              "id": "release-1",
+              "source": "fill-1",
+              "scope": "release",
+              "approved": true,
+              "independent": true
+            }
+          ],
+          "clearing": "clearing-1",
+          "release": "release-1"
+        },
+        {
+          "kind": "check",
+          "detail": [
+            "routine",
+            null
+          ],
+          "clearing": "clearing-1",
+          "release": "release-1"
+        }
+      ],
+      "clearing_ref": "clearing-1",
+      "release_authority": "release-1",
+      "executed": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-03-06",
+    "status": "pass",
+    "actual": {
+      "fill_id": "fill-1",
+      "amount": 9,
+      "source": "independent_risk_reduction",
+      "purpose": "investment",
+      "state": "unsettled_restricted",
+      "restricted": true,
+      "routine_available": 0,
+      "scoped_available": 0,
+      "checks": [
+        "blocked_unsettled"
+      ],
+      "rejected": [
+        "release"
+      ],
+      "history": [
+        {
+          "kind": "release",
+          "detail": [
+            {
+              "id": "release-1",
+              "source": "wrong",
+              "scope": "release",
+              "approved": true,
+              "independent": true
+            }
+          ],
+          "clearing": null,
+          "release": null
+        },
+        {
+          "kind": "check",
+          "detail": [
+            "migration",
+            {
+              "id": "independent-1",
+              "source": "fill-1",
+              "scope": "migration",
+              "approved": true,
+              "independent": true
+            }
+          ],
+          "clearing": null,
+          "release": null
+        }
+      ],
+      "clearing_ref": null,
+      "release_authority": null,
+      "executed": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-04-01",
+    "status": "pass",
+    "actual": {
+      "event": "early",
+      "actual_income": 15,
+      "suggested_allocation": [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distribution_state": "proposal_only",
+      "distribution_ref": null,
+      "unapplied": 15,
+      "living_after": 40,
+      "reserve_after": [
+        0,
+        5,
+        0
+      ],
+      "investment_hold": true,
+      "candidate": 0,
+      "authorized": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-04-02",
+    "status": "pass",
+    "actual": {
+      "event": "early",
+      "actual_income": 35,
+      "suggested_allocation": [
+        30,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "distribution_state": "confirmed",
+      "distribution_ref": "confirmed-1",
+      "unapplied": 0,
+      "living_after": 70,
+      "reserve_after": [
+        0,
+        10,
+        0
+      ],
+      "investment_hold": false,
+      "candidate": 0,
+      "authorized": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-04-03",
+    "status": "pass",
+    "actual": {
+      "event": "early",
+      "actual_income": 42,
+      "suggested_allocation": [
+        30,
+        0,
+        5,
+        0,
+        0,
+        7
+      ],
+      "distribution_state": "confirmed",
+      "distribution_ref": "confirmed-2",
+      "unapplied": 0,
+      "living_after": 70,
+      "reserve_after": [
+        0,
+        10,
+        0
+      ],
+      "investment_hold": false,
+      "candidate": 7,
+      "authorized": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-04-04",
+    "status": "pass",
+    "actual": {
+      "event": "early",
+      "actual_income": null,
+      "suggested_allocation": null,
+      "distribution_state": "indeterminate_receipt",
+      "distribution_ref": null,
+      "unapplied": null,
+      "living_after": 40,
+      "reserve_after": [
+        0,
+        5,
+        0
+      ],
+      "investment_hold": true,
+      "candidate": 0,
+      "authorized": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-04-05",
+    "status": "pass",
+    "actual": {
+      "event": "early",
+      "actual_income": 30,
+      "suggested_allocation": [
+        30,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distribution_state": "confirmed",
+      "distribution_ref": "confirmed-3",
+      "unapplied": 0,
+      "living_after": 70,
+      "reserve_after": [
+        0,
+        5,
+        0
+      ],
+      "investment_hold": true,
+      "candidate": 0,
+      "authorized": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-04-06",
+    "status": "pass",
+    "actual": {
+      "event": "early",
+      "actual_income": 42,
+      "suggested_allocation": [
+        30,
+        0,
+        5,
+        0,
+        0,
+        7
+      ],
+      "distribution_state": "proposal_only",
+      "distribution_ref": null,
+      "unapplied": 42,
+      "living_after": 40,
+      "reserve_after": [
+        0,
+        5,
+        0
+      ],
+      "investment_hold": true,
+      "candidate": 0,
+      "authorized": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-04-07",
+    "status": "pass",
+    "actual": {
+      "event": "early",
+      "actual_income": 0,
+      "suggested_allocation": null,
+      "distribution_state": "inconsistent_allocation",
+      "distribution_ref": null,
+      "unapplied": 0,
+      "living_after": 40,
+      "reserve_after": [
+        0,
+        5,
+        0
+      ],
+      "investment_hold": true,
+      "candidate": 0,
+      "authorized": false
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-05-01",
+    "status": "pass",
+    "actual": {
+      "balance": 61,
+      "target": 64,
+      "actual_expense": 9,
+      "forecast_change": -6,
+      "coverage_bp": 9531
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-05-02",
+    "status": "pass",
+    "actual": {
+      "fact_ids": [
+        "fill"
+      ],
+      "facts": [
+        {
+          "id": "fill",
+          "kind": "fill",
+          "amount": 12,
+          "demand": "m1"
+        }
+      ],
+      "fee": 0,
+      "findings": [
+        "indeterminate_authority"
+      ],
+      "paused": [
+        "m1"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-05-03",
+    "status": "pass",
+    "actual": {
+      "fact_ids": [
+        "fee"
+      ],
+      "facts": [
+        {
+          "id": "fee",
+          "kind": "late_fee",
+          "amount": 6,
+          "demand": "m2"
+        }
+      ],
+      "fee": 6,
+      "findings": [
+        "indeterminate_fee_limit"
+      ],
+      "paused": [
+        "m2"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-05-04",
+    "status": "pass",
+    "actual": {
+      "fact_ids": [
+        "fee"
+      ],
+      "facts": [
+        {
+          "id": "fee",
+          "kind": "late_fee",
+          "amount": 6,
+          "demand": "m2",
+          "cap": 0
+        }
+      ],
+      "fee": 6,
+      "findings": [
+        "excess_confirmed_fee"
+      ],
+      "paused": [
+        "m2"
+      ]
+    },
+    "differences": {}
+  },
+  {
+    "id": "R1-05-05",
+    "status": "pass",
+    "actual": {
+      "balance": 20,
+      "tagged": 15,
+      "available": 5,
+      "budgets": {
+        "b": 15
+      },
+      "released": 7,
+      "rejected": [
+        3
+      ],
+      "journal": [
+        {
+          "seq": 1,
+          "action": "fund",
+          "id": "a",
+          "tagged": 7
+        },
+        {
+          "seq": 2,
+          "action": "fund",
+          "id": "b",
+          "tagged": 15
+        },
+        {
+          "seq": 3,
+          "action": "fund",
+          "id": "b",
+          "tagged": 15
+        },
+        {
+          "seq": 4,
+          "action": "cancel",
+          "id": "a",
+          "tagged": 8
+        },
+        {
+          "seq": 5,
+          "action": "fund",
+          "id": "b",
+          "tagged": 15
+        }
+      ]
+    },
+    "differences": {}
+  }
+]
