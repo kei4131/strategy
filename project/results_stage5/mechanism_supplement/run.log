@@ -1,6 +1,0 @@
-2026-12-05 14:26:35,587 Valid state days: {'normal': 1316, 'dividend': 304, 'growth': 272}
-2026-12-05 14:26:35,588 B1–B2: matching price and total-return calendars and frozen trade anchors
-2026-12-05 14:26:36,825 B3–B4: fixed bins, expanding forecasts, state interactions
-2026-12-05 14:26:49,520 B5, B7: unit-root tests and strictly trailing diagnostics
-2026-12-05 14:26:54,262 Original 5.2 independently rerun and saved result tables checked
-2026-12-05 14:26:56,530 Saved 14 result tables and 34 original 5.2 checks

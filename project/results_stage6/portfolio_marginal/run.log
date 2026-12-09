@@ -1,8 +1,0 @@
-2026-12-07 Asia/Shanghai. B2 fixed protocol checkpoint da92ca7.
-First execution stopped in ETF attribution. Five archived dividend rows had been read as numeric security identifiers. Tracking now preserves instrument IDs as strings; the original ledger has zero change.
-Second attempt reached the descriptive Spearman calculation and stopped because the existing Python environment lacks SciPy. Uses Pearson correlation of average ranks for Spearman, without a new external dependency.
-The full calculation and repeat ran in separate empty output folders using the same B1-R1 cache and pre-registered settings.
-Commands from project/: python -m stage6.portfolio_marginal.run --cache CACHE --raw CACHE/r1-standardized --private EMPTY_PRIVATE --public EMPTY_SUMMARY. No acquisition or historical strategy tuning.
-254 canonical paths, 249 new and 5 reusing complete archived portfolios. 443 paired rows. 17 independent run-time checks passed, 85 tests passed, 27 frozen hashes matched.
-Repeat manifest SHA-256 d6b4f6bba2f1f9fc55ede9dbc9c24763dae0327b374583d3615a9985e0d70789.
-The original individual run logs and private daily results stay local. Published summaries contain no bulk restricted price series.

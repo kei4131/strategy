@@ -1,5 +1,0 @@
-B2 run repeated from scratch in two empty independent output directories.
-Results: 26 registered cases; 214 notice arrivals; 192 audited transitions.
-Stress: seed 63502; 120 sequences; 1248 notice arrivals; 1138 audited transitions; 110 duplicate notices.
-Exact SHA-256 equality for all 11 deterministic files including manifest.json.
-The 27 frozen files matched in both invocations.

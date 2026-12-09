@@ -1,5 +1,0 @@
-historic_paths=21 valuations=40110 calendar=1910 jointly_observed=1908
-historical_actions=6 b2_controls=10 B2_only_paths=15 T0_anchors=2 frozen=27
-max_unexplained_cash=0
-events={'cash_trade_allowed': 442, 'cash_unlicensed': 129, 'configuration_recovered': 139, 'configuration_still_outside': 1177, 'dividend_accrued': 105, 'filled': 1365, 'no_legal_order': 2836, 'price_budget_rejected': 1, 'split': 21, 'submitted_next_open': 1366}
-wait={'expired_candidate': 39, 'fixed_wait': 203, 'insufficient_forecast_candidate': 17, 'market': 27, 'mixed_or_execution': 61, 'no_known_cash_candidate': 67, 'regular_candidate': 299, 'right_censored': 1, 'severe_candidate': 2203}

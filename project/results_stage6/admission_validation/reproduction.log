@@ -1,9 +1,0 @@
-{"prior_hash_verification": 66, "early_dividends": 6, "fee_contract_versions": 12, "product_alternatives": 7, "product_NAV_controls": 29, "NAV_point_serialization": 5, "product_migrations": 324, "dynamic_budget": 5184, "risk_proxy": 3, "risk_proxy_daily": 5730, "permissions": 21, "contribution_ledger": 9, "stage_boundaries": 15, "stage_sensitivity": 54, "stage_timeline": 265, "stage_migration": 72, "joint_priority": 29, "audit_injections": 15, "product_permissions": 8, "clause_evidence": 107}
-protected: 27 frozen + 19 A outputs + 20 A inputs; no real orders
-{"prior_hash_verification": 66, "early_dividends": 6, "fee_contract_versions": 12, "product_alternatives": 7, "product_NAV_controls": 29, "NAV_point_serialization": 5, "product_migrations": 324, "dynamic_budget": 5184, "risk_proxy": 3, "risk_proxy_daily": 5730, "permissions": 21, "contribution_ledger": 9, "stage_boundaries": 15, "stage_sensitivity": 54, "stage_timeline": 265, "stage_migration": 72, "joint_priority": 29, "audit_injections": 15, "product_permissions": 8, "clause_evidence": 107}
-protected: 27 frozen + 19 A outputs + 20 A inputs; no real orders
-Independent output folders: 2 replays, 21 files byte-identical with delivered artifacts.
-20 public HTTP response SHA-256 matched local original snapshots.
-82 local document references verified and task archive byte-identical.
-Report anchors match: S6 soft minimum, 11 safety injections, 107 distinct clauses.
-Executed results: 22 new plus 51 pre-existing tests passed.

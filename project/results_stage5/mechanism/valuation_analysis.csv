@@ -1,7 +1,0 @@
-﻿question,variable,status,paired_n,treatment
-relative_PE_vs_ratio_and_future_return,log(PE_G/PE_D),unavailable,0.0,same earnings period and aggregation; require both PE positive; no fill
-relative_PB_vs_ratio_and_future_return,log(PB_G/PB_D),unavailable,0.0,same vintage and aggregation; require both PB positive; no fill
-dividend_yield_spread_vs_ratio_and_future_return,yield_G-yield_D,unavailable,0.0,same trailing window and share-base; use percentages in common units; preserve zeros
-sector_weights_vs_breaks,industry weight differences,unavailable,0.0,"rebalance-date historical weights, no backcast from latest holdings"
-methodology_versions,effective date and index design,documented_no_attribution,0.0,https://www.cnindex.com.cn/zh_information/notices_news/2025/202504/P020250430699202475116.pdf | https://www.cnindex.com.cn/zh_information/notices_news/2026/202611/P020261106683336733126.pdf | https://www.cnindex.com.cn/zh_information/notices_news/2025/202506/P020250603604075035294.pdf
-relative_reinvestment,Δlog(TR_G/TR_D)−Δlog(P_G/P_D),measured,,see index_return_decomposition.csv; not a yield series

@@ -1,4 +1,0 @@
-registered=26 events=214 checked=192 statuses={"applied": 190, "applied_with_alert": 2, "conflict": 2, "deferred": 1, "duplicate": 7, "fault": 1, "rejected": 11}
-pressure=120 seed=63502 events=1248 checked=1138 duplicates=110
-frozen=27 matched=27
-Python=3.12.0 NumPy=2.5.5 SciPy=1.18.1

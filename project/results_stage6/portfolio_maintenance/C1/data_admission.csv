@@ -1,7 +1,0 @@
-config,proxy,layer,status
-H_PROXY,512890 + 511010,etf_main,historical economic ETF proxy
-H_CASH,512890 + zero strategic cash,etf_main,economic ETF plus synthetic cash control
-H_GROWTH,512890 + 159915 + 511010,etf_main,conditional expansion on same ETF panel
-T_PROXY,H20269 + ChinaBond 3–5y government wealth,theory_main,index proxy only
-UNADMITTED,512890 + 007364/007365,,annual-only validation; daily base unavailable
-NOT_RUN,"gold, overseas and frozen rotation",,outside C1

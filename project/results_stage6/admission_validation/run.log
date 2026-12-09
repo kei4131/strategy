@@ -1,2 +1,0 @@
-{"prior_hash_verification": 66, "early_dividends": 6, "fee_contract_versions": 12, "product_alternatives": 7, "product_NAV_controls": 29, "NAV_point_serialization": 5, "product_migrations": 324, "dynamic_budget": 5184, "risk_proxy": 3, "risk_proxy_daily": 5730, "permissions": 21, "contribution_ledger": 9, "stage_boundaries": 15, "stage_sensitivity": 54, "stage_timeline": 265, "stage_migration": 72, "joint_priority": 29, "audit_injections": 15, "product_permissions": 8, "clause_evidence": 107}
-protected: 27 frozen + 19 A outputs + 20 A inputs; no real orders

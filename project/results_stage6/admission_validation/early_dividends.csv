@@ -1,7 +1,0 @@
-﻿code,ex,published_date,actual_time_of_day,payment,archive_amount,document_per_share,match,additional_to_prior_issuer_table,source
-007364,2021-07-12,2021-07-10,unknown,2021-07-13,0.0100,0.010,True,True,https://notice.10jqka.com.cn/api/pdf/abcc6c0466a2ba12.pdf
-007365,2021-07-12,2021-07-10,unknown,2021-07-13,0.0110,0.011,True,True,https://notice.10jqka.com.cn/api/pdf/abcc6c0466a2ba12.pdf
-007364,2022-10-13,2022-10-12,unknown,2022-10-14,0.0080,0.008,True,True,https://pdf.dfcfw.com/pdf/H2_AN202210121579084749_1.pdf
-007365,2022-10-13,2022-10-12,unknown,2022-10-14,0.0080,0.008,True,True,https://pdf.dfcfw.com/pdf/H2_AN202210121579084749_1.pdf
-007364,2025-07-10,2025-07-09,unknown,2025-07-11,0.0083,0.0083,True,False,https://static.cninfo.com.cn/finalpage/2025-07-09/1224105384.PDF
-007365,2025-07-10,2025-07-09,unknown,2025-07-11,0.0078,0.0078,True,False,https://static.cninfo.com.cn/finalpage/2025-07-09/1224105384.PDF

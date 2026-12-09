@@ -1,7 +1,0 @@
-﻿branch,reason
-F2_ETF_510300,行动及历史执行条件未完成核验
-F4_GOLD_ETF_EXEC,黄金工具行动及执行条件不完整
-F5_F6_OVERSEAS_EXEC_AND_RANK,无海外日频全收益及点时披露，暂停正式组合和工具执行
-F5_STRICT_SYNC,双边估值、发布和历史可得时点未充分核验
-ETF_M2,ETF 层保留 5.4.2 无外层调拨逐笔口径，年度场内调拨不补做
-L2_POLICY_TOOL,场外披露和执行证据不足，保留条件净值及核验年度

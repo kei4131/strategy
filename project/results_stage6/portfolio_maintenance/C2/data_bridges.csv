@@ -1,3 +1,0 @@
-layer,start,end,sessions,dividend,growth,bond,missing_labels,drift_and_valuation_only,interior_execution,explicit_split_check
-etf_main,2021-02-05,2021-02-09,2,0.0038372985418266836,0.04474708171206232,-0.0012598088054870393,2021-02-08,True,False,False
-etf_main,2021-10-21,2021-10-25,2,-0.02257474069554599,0.01953371140516702,-0.0009470456989678633,2021-10-22,True,False,True

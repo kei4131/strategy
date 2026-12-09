@@ -1,6 +1,0 @@
-Two fresh C1 output directories reproduced byte-identical SHA-256 across 16 deterministic files including the compressed daily ledger and manifest.
-Both invocations ran 28 cases and 190 paths, with 272038 recorded points and dataset cutoff 2026-12-04.
-Maximum single-step currency residual: 1.16415321827e-10 CNY.
-Maximum scale-invariant NAV / L1 / equity differences: 5.55e-15 / 1.83e-15 / 9.99e-16.
-Frozen protection matched 27 out of 27 in both runs.
-Precommit: 0d9d8f6f7892a9a180fdee3c8ed6e96061d5fd91.

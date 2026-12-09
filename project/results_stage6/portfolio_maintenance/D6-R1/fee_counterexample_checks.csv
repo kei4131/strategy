@@ -1,3 +1,0 @@
-case,session,date,phase,purpose,asset,units,gross,cost,need,result,soft,hard,delta,risk_before,risk_after,improves,grant
-V6-equity3-full,0,2020-12-31,sale_preflight,sale,G,400,5732/5,523/100,,ordinary,1/200,1/100,37302744320/1850780602307,4907/47115,147057/2720354,True,R1-research-fee-sale
-V6-equity3-full,0,2020-12-31,sale_preflight,followup,D,200,1328/5,101/20,,hard_limit,1/200,1/100,37302744320/1850780602307,4907/47115,147057/2720354,True,R1-research-fee-followup

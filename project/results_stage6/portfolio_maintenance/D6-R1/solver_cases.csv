@@ -1,9 +1,0 @@
-case,state,policy_compliant,structural,sample,local_oracle_1500
-1500_legacy,alternative_found,3,3,"[('D', 300, Fraction(3009, 10), Fraction(5, 1), Fraction(3, 50)), ('B', 10, Fraction(116603, 100), Fraction(5, 1), Fraction(23, 100))]",3
-1500_policy,policy_excludes_all,0,3,,3
-default_good,default_sufficient,1,0,"[('B', Fraction(10, 1), Fraction(116603, 100), Fraction(5, 1), Fraction(23, 100)), ('D', Fraction(1400, 1), Fraction(7021, 5), Fraction(5, 1), Fraction(7, 25))]",3
-all_risk_rejected,policy_excludes_all,0,3,,3
-infeasible,proven_infeasible,0,0,,3
-bounded,search_limit,0,0,,3
-unauthorized,insufficient_authority,0,0,,3
-missing_data,missing_data,0,0,,3

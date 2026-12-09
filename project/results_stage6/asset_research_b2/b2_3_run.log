@@ -1,6 +1,0 @@
-COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/asset_research_b2/catalogue_b23.py
-assets 17 tools 23
-EXIT: 0
-COMMAND: D:\pythonstudy\rate\.venv\Scripts\python.exe project/stage6/asset_research_b2/costs_b23.py
-scenarios 12960
-EXIT: 0

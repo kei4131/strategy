@@ -1,7 +1,0 @@
-Two empty output directories reproduced 16 deterministic files byte for byte, including manifest.json.
-Verified 27 frozen files, both anchors and independently reconciled all 40,110 marked portfolios.
-All 1,365 simulated fills were strictly later than their decision date.
-Transitive T0 data verified against both published C1 and C2 manifests:
-project/results_stage6/tool_selection/core_verified_bridges.csv 98254ee3aa4b4ad9c7cb35069b688bbe9bac5b6a6193674117819a970bbd3ec1
-project/results_stage5/portfolio_risk/release_manifest.json e95e8d09ee21acded40da46fb0b24b8b92b61cf8204c6d3bdc74e3c66c84bf95
-project/results_stage5/portfolio_risk/asset_returns.csv.gz 4ffa64210554dce9a691e50d2afd253f0cdd308a9fa6d9d0519dcfd82155eb21

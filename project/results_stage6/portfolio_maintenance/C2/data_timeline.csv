@@ -1,3 +1,0 @@
-layer,start,end,scheduled_sessions,endpoints,bridge_count,matched_return_intervals,archive_missing_interior_labels,reconstructed_max_abs,source,sha256
-etf_main,2019-01-18,2026-12-04,1910,1908,2,1907,2,0.0,project/results_stage5/portfolio_risk/asset_returns.csv.gz,4ffa64210554dce9a691e50d2afd253f0cdd308a9fa6d9d0519dcfd82155eb21
-theory_main,2015-07-29,2026-12-03,2757,2757,0,2756,0,0.0,project/results_stage5/portfolio_risk/asset_returns.csv.gz,4ffa64210554dce9a691e50d2afd253f0cdd308a9fa6d9d0519dcfd82155eb21

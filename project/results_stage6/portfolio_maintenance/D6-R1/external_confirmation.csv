@@ -1,2 +1,0 @@
-case,state,fee,shares,economic,alerts,evidence
-B2-P03,isolated_external_anomaly,13,101,97589/100,1,"confirmed overfill kept, ledger alert raised; scenario does not auto-authorize retry"
