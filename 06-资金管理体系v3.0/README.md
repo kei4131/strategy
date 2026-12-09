@@ -15,7 +15,7 @@
 - [尚未解决的问题清单.md](%E5%B0%9A%E6%9C%AA%E8%A7%A3%E5%86%B3%E7%9A%84%E9%97%AE%E9%A2%98%E6%B8%85%E5%8D%95.md)
 - [旧版桌面软件调查与复用分析报告.md](%E6%97%A7%E7%89%88%E6%A1%8C%E9%9D%A2%E8%BD%AF%E4%BB%B6%E8%B0%83%E6%9F%A5%E4%B8%8E%E5%A4%8D%E7%94%A8%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.md)
 
-[返回上级](../../../README.md) · [受控成果及历史定位](../%E4%BB%93%E5%BA%93%E6%B2%BB%E7%90%86%E6%A1%A3%E6%A1%88/G3-B1c-%E4%B8%89%E5%BA%93%E7%BB%9F%E4%B8%80%E5%AF%BC%E8%88%AA/README.md)
+[返回上级](../README.md) · [受控成果及历史定位](../%E4%BB%93%E5%BA%93%E6%B2%BB%E7%90%86%E6%A1%A3%E6%A1%88/G3-B1c-%E4%B8%89%E5%BA%93%E7%BB%9F%E4%B8%80%E5%AF%BC%E8%88%AA/README.md)
 
 [第六阶段固定公开原目录](https://github.com/kei4131/strategy/tree/3c607d5fb18d039d2a6297c9f7ef5e85b134212e/06-%E7%AC%AC%E5%85%AD%E9%98%B6%E6%AE%B5)
 
