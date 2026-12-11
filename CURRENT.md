@@ -9,3 +9,5 @@
 5. 按 [CODEX V2.1](%E7%A0%94%E7%A9%B6%E6%A1%A3%E6%A1%88/CODEX-V2.1.md) 和 [三库正式治理规范](%E4%BB%93%E5%BA%93%E6%B2%BB%E7%90%86%E6%A1%A3%E6%A1%88/G3-D-%E6%80%BB%E4%BD%93%E6%B2%BB%E7%90%86%E7%BB%93%E9%A1%B9/%E4%B8%89%E5%BA%93%E6%AD%A3%E5%BC%8F%E6%B2%BB%E7%90%86%E8%A7%84%E8%8C%83.md) 接续。用户批准方向和结项，主 GPT 负责独立审查与后续任务设计，Codex 在已授权范围执行。研究原件从 [review/main 研究状态（受控）](https://github.com/kei4131/review/blob/main/CURRENT.md) 获取。
 
 E2 已核验三个日常工作区。money 与 strategy 日常检出仍在开工前 main，review 与远端 main 一致。E2 使用独立任务检出。
+
+6.6-B1–B4 云端候选已交付，等待主 GPT 独立审查及用户决定。B5、C1 和 M1 继续按各自批准条件办理。 [B审查入口](06-资金管理体系v3.0/6.6-真实环境及生产认证/6.6-B-基础工程/基础工程设计与审查入口.md)
