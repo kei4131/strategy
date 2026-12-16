@@ -2,7 +2,7 @@
 
 新对话从 [CURRENT](CURRENT.md) 读起，再看 [AGENTS](AGENTS.md)。前者给出项目状态、依据和待决问题，后者是三仓共用的协作规范。
 
-IR1 与 PV-0、PV-1 已归档。审查 [PV-2](研究档案/PV-2.md) 时使用 strategy、review 的 `research/pv-2` 配套候选。正式制度仍按 main。
+IR1 与 PV-0 至 PV-2 已归档。审查 [AD-01](研究档案/AD-01.md) 时使用 strategy、review 的 `research/ad-01` 配套候选。正式制度仍按 main。
 
 |要查什么|从哪里进入|
 |---|---|
