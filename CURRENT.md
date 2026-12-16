@@ -1,6 +1,6 @@
 # 项目当前状态
 
-**AD-02-Z 已按用户授权完成研究归档。现行基础权益目标 50%，正式权限不变。** 早期六阶段、CLEAN-01、IR1-A 至 G、PV-0 至 PV-2、AD-01 与 AD-02 已归档。各项原批准范围及保留条件继续适用。主 GPT 已远端核验并静态独立审查 AD-02，建议研究结项。静态审查不证明完整复跑、产品可买、实际费用、到账或生产可用。固定提交见 [strategy](https://github.com/kei4131/strategy/commit/f508252d6e73c3d96253fa3edb731b1788952dde) 与 [review（受控）](https://github.com/kei4131/review/commit/bd624963251b7a02614ddb551e79c731dab5c309)。
+**AD-03-P 与 SR-01 已按用户授权有条件归档。现行基础权益目标 50%，正式权限不变。** 早期六阶段、CLEAN-01、IR1-A 至 G、PV-0 至 PV-2、AD-01 与 AD-02 已归档。各项原批准范围及保留条件继续适用。主 GPT 已远端核验并静态独立审查 AD-02，建议研究结项。静态审查不证明完整复跑、产品可买、实际费用、到账或生产可用。固定提交见 [strategy](https://github.com/kei4131/strategy/commit/f508252d6e73c3d96253fa3edb731b1788952dde) 与 [review（受控）](https://github.com/kei4131/review/commit/bd624963251b7a02614ddb551e79c731dab5c309)。
 
 ## 新对话从这里接续
 
@@ -16,9 +16,7 @@
 
 ### 主线 B｜持续扩展投资策略库
 
-**SR-01 是下一项集中策略研究候选，尚未启动。** 新主 GPT 从 [review 待研究清单（受控）](https://github.com/kei4131/review/blob/main/CURRENT.md) 接续红利逆向、V01–V05 及低优先级储备。保留原轮动、P2D 和其他既有候选及其证据与限制。研究、前瞻和实投资格分别审批。
-
-本次仅归档路线，未授权 SR-01、AD-03、PV-3 或其他新增任务。前瞻准备成果继续冻结，未启动模拟、调度或交易。
+[受控研究入口](https://github.com/kei4131/review/blob/main/CURRENT.md) · [固定交付](https://github.com/kei4131/review/commit/e6ef91571c18f5ba93c12274a7670984a2805b75)。主 GPT 完成独立静态审查和成本复算，未独立完整复跑。历史行情、交易时钟与费用边界保留。下一轮资料整理与 SR-02 仅限候选研究。产品、策略、制度和投资权限均不变，未启动前瞻、调度或交易。
 
 ## 前序归档
 
