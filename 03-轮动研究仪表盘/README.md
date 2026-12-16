@@ -1,16 +1,3 @@
-# 03-轮动研究仪表盘
+# 第三阶段历史说明
 
-[原阶段与固定历史](https://github.com/kei4131/strategy/tree/3c607d5fb18d039d2a6297c9f7ef5e85b134212e/03-%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5)
-原记录以阶段、任务和历史审查为入口。
-
-## 下级阶段与档案
-
-- [历史档案](%E5%8E%86%E5%8F%B2%E6%A1%A3%E6%A1%88/README.md)
-
-## 结论、正式依据与历史记录
-
-- [结项与后续规划.md](%E7%BB%93%E9%A1%B9%E4%B8%8E%E5%90%8E%E7%BB%AD%E8%A7%84%E5%88%92.md)
-
-[返回上级](../README.md) · [受控成果及历史定位](../%E4%BB%93%E5%BA%93%E6%B2%BB%E7%90%86%E6%A1%A3%E6%A1%88/G3-B1c-%E4%B8%89%E5%BA%93%E7%BB%9F%E4%B8%80%E5%AF%BC%E8%88%AA/README.md)
-
-[历史原文引用索引](历史原文引用索引.md)
+旧轮动界面曾用于展示信号和历史模拟，现已退役，停止维护。[治理前阶段目录与结项证据](https://github.com/kei4131/strategy/tree/59e448c721e30873245a25ac4b90c3bba770deb3/03-轮动研究仪表盘)只供追溯。研究计算仍保留，当前软件查 [money](https://github.com/kei4131/money/blob/main/CURRENT.md)。
