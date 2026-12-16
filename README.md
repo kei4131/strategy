@@ -2,7 +2,7 @@
 
 新对话从 [CURRENT](CURRENT.md) 读起，再看 [AGENTS](AGENTS.md)。前者给出项目状态、依据和待决问题，后者是三仓共用的协作规范。
 
-审查 CLEAN-01 时，三仓都选 `governance/clean-01`，按交付 SHA 固定阅读。跨仓 `main` 链接只指正式版。
+CLEAN-01 已归档。审查 [IR1-G](研究档案/IR1-G.md) 时使用 strategy、review 的 `research/ir1-g` 配套候选。正式制度仍按 main。
 
 |要查什么|从哪里进入|
 |---|---|
