@@ -1,6 +1,6 @@
 # 项目状态与接续
 
-G4-R02 候选待审。SR-06 暂停且未启动，两篇原法未全验。AD-02 未表决，基础权益目标 50%。M1 仅 A 档日终通过，M2 未启动。无新增前瞻、交易或工程授权。
+G4-Z 已按限定证据范围正式归档结项。SR-06 暂停且未启动，两篇原法未全验。AD-02 未表决，基础权益目标 50%。M1 仅 A 档日终通过，M2 未启动。无新增前瞻、交易或工程授权。
 
 先查[长期要求](研究档案/长期要求.csv)与[条款来源](研究档案/条款继承.csv)。
 
@@ -17,10 +17,12 @@ G4-R02 候选待审。SR-06 暂停且未启动，两篇原法未全验。AD-02 �
 ## 两条主线分别授权
 
 - **基础体系。** [AD-02 v1](研究档案/AD-02.md)仅研究归档，AD-1 至 5、R、R40、R80、K1、K2 均未表决。100% 只作研究。AD-03-P 未新增资格。依次核分项决定及生效范围、逐份额六条件及准入、配置和迁移、[软件适配](https://github.com/kei4131/money/blob/main/CURRENT.md)，最后才审个人适用与实际操作。M1 只通过 A 档日终范围。
-- **策略研究。** [当前研究](https://github.com/kei4131/review/blob/main/CURRENT.md)已按用户授权有条件归档 SR-05。SR-01 至 SR-05 集中实验已结束，但两篇文章的原始核心策略尚未全部验证，见[SR-05-Z 断点（受控）](https://github.com/kei4131/review/blob/90751e4ef1333e7ccfcf7d9b0f12dcf743fd9635/SR-05-Z.md)。未独立完整复跑。SR-06 未启动，用户已暂停该任务，优先开展 G4 三仓知识治理。恢复研究须另行明确授权。
+- **策略研究。** [当前研究](https://github.com/kei4131/review/blob/main/CURRENT.md)已按用户授权有条件归档 SR-05。SR-01 至 SR-05 集中实验已结束，但两篇文章的原始核心策略尚未全部验证，见[SR-05-Z 断点（受控）](https://github.com/kei4131/review/blob/90751e4ef1333e7ccfcf7d9b0f12dcf743fd9635/SR-05-Z.md)。未独立完整复跑。SR-06 未启动，用户已暂停该任务。恢复研究须另行明确授权。
 
 [项目总览](README.md) · [治理前状态与历次结项](https://github.com/kei4131/strategy/blob/59e448c721e30873245a25ac4b90c3bba770deb3/CURRENT.md) · [保留事项](研究档案/CLEAN-01.md)。既有休眠和未启动范围不变，无新增前瞻、自动调度、产品、策略或交易授权。
 
-## 候选联读
+## 正式接续
 
-三仓在 governance/g4 同名分支查 [研究接续](https://github.com/kei4131/review/blob/governance/g4/CURRENT.md) 和 [软件接续](https://github.com/kei4131/money/blob/governance/g4/CURRENT.md)。上文跨仓 main 链接只供核正式版。查[制度与工程时点](研究档案/README.md#制度与工程时点)及当前授权后再执行。旧路线图、早期开放清单和交接中的待办不自动复活。
+三仓在 main 同名分支查 [研究接续](https://github.com/kei4131/review/blob/main/CURRENT.md) 和 [软件接续](https://github.com/kei4131/money/blob/main/CURRENT.md)。查[制度与工程时点](研究档案/README.md#制度与工程时点)及当前授权后再执行。旧路线图、早期开放清单和交接中的待办不自动复活。
+
+后续知识维护随正常任务增量进行，不启动 G4-R03 或 G5。三项政策、S8、Q15 及真实账户和生产认证限制不变。详见[正式归档与恢复条件](https://github.com/kei4131/review/blob/main/仓库治理档案/G4/README.md)。
