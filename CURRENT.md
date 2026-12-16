@@ -16,7 +16,7 @@
 
 ### 主线 B｜持续扩展投资策略库
 
-[受控研究入口](https://github.com/kei4131/review/blob/main/CURRENT.md) · [固定交付](https://github.com/kei4131/review/commit/e6ef91571c18f5ba93c12274a7670984a2805b75)。主 GPT 完成独立静态审查和成本复算，未独立完整复跑。历史行情、交易时钟与费用边界保留。下一轮资料整理与 SR-02 仅限候选研究。产品、策略、制度和投资权限均不变，未启动前瞻、调度或交易。
+[受控研究入口](https://github.com/kei4131/review/blob/main/CURRENT.md) · [固定交付](https://github.com/kei4131/review/commit/e6ef91571c18f5ba93c12274a7670984a2805b75)。主 GPT 完成独立静态审查和成本复算，未独立完整复跑。历史行情、交易时钟与费用边界保留。SR-02 已按用户授权有条件归档，主 GPT 未完整复跑。[SR-02-Z 独立策略恢复断点（受控）](https://github.com/kei4131/review/blob/4001d94972f5b544279540c16fbaac5f0af3de14/SR-02-Z.md)。暂切治理，SR-03 未启动。产品、策略、制度和投资权限均不变，未启动前瞻、调度或交易。
 
 ## 前序归档
 
