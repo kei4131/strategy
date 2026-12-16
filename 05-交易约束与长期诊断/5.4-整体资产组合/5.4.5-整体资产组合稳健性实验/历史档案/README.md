@@ -1,8 +1,6 @@
-> 历史冻结 · 第 05 阶段。原任务仅供追溯，重复副本已转固定提交。现行授权查 [CURRENT](../../../../CURRENT.md)。
+# 5.4.5-整体资产组合稳健性实验 · 历史冻结
 
-# 历史档案
-
-## 结论、正式依据与历史记录
+按预登记、前期审查与正式执行顺序区分稳健性任务。 任务原文见固定提交，当前授权查 [项目状态](../../../../CURRENT.md)。
 
 - [5.4.5前期审查原始Codex任务.md](https://github.com/kei4131/strategy/blob/a69439f0a6d62d85f8643ece2bcbca3003110083/05-%E4%BA%A4%E6%98%93%E7%BA%A6%E6%9D%9F%E4%B8%8E%E9%95%BF%E6%9C%9F%E8%AF%8A%E6%96%AD/5.4-%E6%95%B4%E4%BD%93%E8%B5%84%E4%BA%A7%E7%BB%84%E5%90%88/5.4.5-%E6%95%B4%E4%BD%93%E8%B5%84%E4%BA%A7%E7%BB%84%E5%90%88%E7%A8%B3%E5%81%A5%E6%80%A7%E5%AE%9E%E9%AA%8C/%E5%8E%86%E5%8F%B2%E6%A1%A3%E6%A1%88/5.4.5%E5%89%8D%E6%9C%9F%E5%AE%A1%E6%9F%A5%E5%8E%9F%E5%A7%8BCodex%E4%BB%BB%E5%8A%A1.md)
 - [5.4.5正式执行原始Codex任务.md](https://github.com/kei4131/strategy/blob/a69439f0a6d62d85f8643ece2bcbca3003110083/05-%E4%BA%A4%E6%98%93%E7%BA%A6%E6%9D%9F%E4%B8%8E%E9%95%BF%E6%9C%9F%E8%AF%8A%E6%96%AD/5.4-%E6%95%B4%E4%BD%93%E8%B5%84%E4%BA%A7%E7%BB%84%E5%90%88/5.4.5-%E6%95%B4%E4%BD%93%E8%B5%84%E4%BA%A7%E7%BB%84%E5%90%88%E7%A8%B3%E5%81%A5%E6%80%A7%E5%AE%9E%E9%AA%8C/%E5%8E%86%E5%8F%B2%E6%A1%A3%E6%A1%88/5.4.5%E6%AD%A3%E5%BC%8F%E6%89%A7%E8%A1%8C%E5%8E%9F%E5%A7%8BCodex%E4%BB%BB%E5%8A%A1.md)
