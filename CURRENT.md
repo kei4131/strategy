@@ -1,8 +1,8 @@
 # 项目状态与接续
 
-OP-01-2 有条件正式归档。OP-01-3 为下一优先，未启动，须另批。CAP-01 按新增证据恢复。AD-07-Z 继续有效，轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
+OP-01-3-1 有条件正式归档。验收后先做 OP-01-3-2 企业价值候选，ML-IND-01 高优先级未启动。AD-07-Z 有效，轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
 
-[OP-01-3-1 首轮研究候选](研究档案/OP-01-3-1.md) · 本分支已获本轮启动授权，待独立审查。上段为正式基准状态。
+[首轮正式裁决与接续](研究档案/OP-01-3-1-Z.md)
 
 [主研究接续](https://github.com/kei4131/review/blob/main/OP-01-2-Z/接续.md) · [公开摘要](研究档案/OP-01-2-Z.md) · [CAP-01-Z 正式裁决](https://github.com/kei4131/review/blob/main/CAP-01-Z.md) · [公开摘要](研究档案/CAP-01-Z.md) · [公开摘要](研究档案/RV-01-Z.md) · [RV-01-Z 正式裁决](https://github.com/kei4131/review/blob/main/RV-01-Z.md) · [CAP-01 历史研究包](https://github.com/kei4131/review/blob/main/RV-01-Z/CAP-01接续.md) · [唯一任务表](https://github.com/kei4131/review/blob/main/研究任务池/任务.csv)。下列旧计划按形成时点查阅。
 
