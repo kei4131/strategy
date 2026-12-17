@@ -2,6 +2,8 @@
 
 OP-01-3-1 有条件正式归档。验收后先做 OP-01-3-2 企业价值候选，ML-IND-01 高优先级未启动。AD-07-Z 有效，轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
 
+[企业投资价值研究候选，待独审](研究档案/OP-01-3-2.md)
+
 [首轮正式裁决与接续](研究档案/OP-01-3-1-Z.md)
 
 [主研究接续](https://github.com/kei4131/review/blob/main/OP-01-2-Z/接续.md) · [公开摘要](研究档案/OP-01-2-Z.md) · [CAP-01-Z 正式裁决](https://github.com/kei4131/review/blob/main/CAP-01-Z.md) · [公开摘要](研究档案/CAP-01-Z.md) · [公开摘要](研究档案/RV-01-Z.md) · [RV-01-Z 正式裁决](https://github.com/kei4131/review/blob/main/RV-01-Z.md) · [CAP-01 历史研究包](https://github.com/kei4131/review/blob/main/RV-01-Z/CAP-01接续.md) · [唯一任务表](https://github.com/kei4131/review/blob/main/研究任务池/任务.csv)。下列旧计划按形成时点查阅。
