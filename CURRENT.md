@@ -1,8 +1,8 @@
 # 项目状态与接续
 
-OP-01-1 主体研究已正式有条件归档，OP-01 整体未结项。OP-01-1-R1 已批准，待启动。GP-01-Z、AD-07-Z 及 U080–U087 继续有效。GP-02 未启动。轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
+OP-01-1 主体及 R1、R2 正式有条件归档，OP-01-1 仍开放。R3 优先待启动，RV-01 已登记在紧邻深化后、OP-01-2 前。长期准则增补 U094–U100，四层审查继续有效。GP-01-Z、AD-07-Z 继续有效。GP-02 未启动。轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
 
-[OP-01-1-Z 主体裁决](研究档案/OP-01-1-Z.md) · [R1 正式接续](https://github.com/kei4131/review/blob/main/OP-01-1-R1.md)
+[OP-01-1-Z 主体裁决](研究档案/OP-01-1-Z.md) · [R1 历史接续](https://github.com/kei4131/review/blob/main/OP-01-1-R1.md) · [两轮裁决](研究档案/OP-01-1-R2-Z.md) · [R3](https://github.com/kei4131/review/blob/main/OP-01-1-R3.md) · [唯一动态任务池](https://github.com/kei4131/review/blob/main/研究任务池/README.md)
 
 [渐进体系统一查询](https://github.com/kei4131/review/blob/main/GP-01/R1/README.md) · [GP-01-Z 正式结项](研究档案/GP-01-Z.md)
 
