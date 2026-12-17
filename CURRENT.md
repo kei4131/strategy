@@ -2,6 +2,8 @@
 
 OP-01-2 有条件正式归档。OP-01-3 为下一优先，未启动，须另批。CAP-01 按新增证据恢复。AD-07-Z 继续有效，轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
 
+[OP-01-3-1 首轮研究候选](研究档案/OP-01-3-1.md) · 本分支已获本轮启动授权，待独立审查。上段为正式基准状态。
+
 [主研究接续](https://github.com/kei4131/review/blob/main/OP-01-2-Z/接续.md) · [公开摘要](研究档案/OP-01-2-Z.md) · [CAP-01-Z 正式裁决](https://github.com/kei4131/review/blob/main/CAP-01-Z.md) · [公开摘要](研究档案/CAP-01-Z.md) · [公开摘要](研究档案/RV-01-Z.md) · [RV-01-Z 正式裁决](https://github.com/kei4131/review/blob/main/RV-01-Z.md) · [CAP-01 历史研究包](https://github.com/kei4131/review/blob/main/RV-01-Z/CAP-01接续.md) · [唯一任务表](https://github.com/kei4131/review/blob/main/研究任务池/任务.csv)。下列旧计划按形成时点查阅。
 
 [OP-01-1-Z 主体裁决](研究档案/OP-01-1-Z.md) · [R1 历史接续](https://github.com/kei4131/review/blob/main/OP-01-1-R1.md) · [两轮裁决](研究档案/OP-01-1-R2-Z.md) · [R3 历史入口](https://github.com/kei4131/review/blob/main/OP-01-1-R3.md) · [唯一动态任务池](https://github.com/kei4131/review/blob/main/研究任务池/README.md) · [R3正式裁决](研究档案/OP-01-1-R3-Z.md) · [R4](https://github.com/kei4131/review/blob/main/OP-01-1-R4.md) · [R4正式裁决](https://github.com/kei4131/review/blob/main/OP-01-1-R4-Z.md) · [R5历史计划](https://github.com/kei4131/review/blob/main/OP-01-1-R5.md) · [跨对话接续](https://github.com/kei4131/strategy/blob/main/研究档案/研究基本准则-现行.md) · [OP-01-1-R5-Z](https://github.com/kei4131/review/blob/main/OP-01-1-R5-Z.md) · [新增资金方法](https://github.com/kei4131/review/blob/main/新增资金方法.md) · [RV-01](https://github.com/kei4131/review/blob/main/RV-01.md) · [CAP-01](https://github.com/kei4131/review/blob/main/CAP-01.md) · [OP-01-1-OCC](https://github.com/kei4131/review/blob/main/OP-01-1-OCC.md) · [DIV-01](https://github.com/kei4131/review/blob/main/DIV-01.md) · [公开裁决](研究档案/OP-01-1-R5-Z.md)
