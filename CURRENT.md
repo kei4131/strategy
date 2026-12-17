@@ -1,8 +1,8 @@
 # 项目状态与接续
 
-OP-01-1 主体及 R1、R2、R3、R4 正式有条件归档，OP-01-1 仍开放。R5 优先待启动，须另批，RV-01 已登记在紧邻深化后、OP-01-2 前。长期准则增补 U101–U106、P49–P54，四层审查继续有效。GP-01-Z、AD-07-Z 继续有效。GP-02 未启动。轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
+OP-01-1 主体至 R5 已有条件正式归档，集中深化告一段落，主线开放。RV-01 下一优先待启动，须另批。CAP-01 在回溯后优先，OCC 与 DIV-01 条件恢复。长期准则增补 U101–U106、P49–P54，四层审查继续有效。GP-01-Z、AD-07-Z 继续有效。GP-02 未启动。轮动 L1 零预算，M1 仅 A 档日终，M2 未启动。无新增准入、交易、前瞻或工程授权。
 
-[OP-01-1-Z 主体裁决](研究档案/OP-01-1-Z.md) · [R1 历史接续](https://github.com/kei4131/review/blob/main/OP-01-1-R1.md) · [两轮裁决](研究档案/OP-01-1-R2-Z.md) · [R3 历史入口](https://github.com/kei4131/review/blob/main/OP-01-1-R3.md) · [唯一动态任务池](https://github.com/kei4131/review/blob/main/研究任务池/README.md) · [R3正式裁决](研究档案/OP-01-1-R3-Z.md) · [R4](https://github.com/kei4131/review/blob/main/OP-01-1-R4.md) · [R4正式裁决](https://github.com/kei4131/review/blob/main/OP-01-1-R4-Z.md) · [R5待批](https://github.com/kei4131/review/blob/main/OP-01-1-R5.md) · [跨对话接续](https://github.com/kei4131/strategy/blob/main/研究档案/研究基本准则-现行.md)
+[OP-01-1-Z 主体裁决](研究档案/OP-01-1-Z.md) · [R1 历史接续](https://github.com/kei4131/review/blob/main/OP-01-1-R1.md) · [两轮裁决](研究档案/OP-01-1-R2-Z.md) · [R3 历史入口](https://github.com/kei4131/review/blob/main/OP-01-1-R3.md) · [唯一动态任务池](https://github.com/kei4131/review/blob/main/研究任务池/README.md) · [R3正式裁决](研究档案/OP-01-1-R3-Z.md) · [R4](https://github.com/kei4131/review/blob/main/OP-01-1-R4.md) · [R4正式裁决](https://github.com/kei4131/review/blob/main/OP-01-1-R4-Z.md) · [R5历史计划](https://github.com/kei4131/review/blob/main/OP-01-1-R5.md) · [跨对话接续](https://github.com/kei4131/strategy/blob/main/研究档案/研究基本准则-现行.md) · [OP-01-1-R5-Z](https://github.com/kei4131/review/blob/main/OP-01-1-R5-Z.md) · [新增资金方法](https://github.com/kei4131/review/blob/main/新增资金方法.md) · [RV-01](https://github.com/kei4131/review/blob/main/RV-01.md) · [CAP-01](https://github.com/kei4131/review/blob/main/CAP-01.md) · [OP-01-1-OCC](https://github.com/kei4131/review/blob/main/OP-01-1-OCC.md) · [DIV-01](https://github.com/kei4131/review/blob/main/DIV-01.md) · [公开裁决](研究档案/OP-01-1-R5-Z.md)
 
 [渐进体系统一查询](https://github.com/kei4131/review/blob/main/GP-01/R1/README.md) · [GP-01-Z 正式结项](研究档案/GP-01-Z.md)
 
