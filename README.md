@@ -1,15 +1,12 @@
-# Money Project｜长期投资研究与资金管理
+# Money Project｜制度与长期研究
 
-[当前状态与接续](CURRENT.md) · [长期投资研究总纲](长期投资研究总纲.md) · [研究基本准则](研究档案/研究基本准则-现行.md) · [三仓协作](AGENTS.md)
+[当前状态](CURRENT.md) · [三仓协作](AGENTS.md) · [正式投资制度](制度/AD-07-Z.md) · [长期总纲](研究规范/长期投资研究总纲.md)
 
-从发现策略开始，先独立理解收益和风险，再评价组合互补性，最后按本金、承受力及维护能力研究配置。实施中的问题继续带回研究。**知识架构已正式归档。正式效力只查已批准的制度与决定。**
-
-|想了解什么|权威入口或研究对象|
+|查找|权威位置|
 |---|---|
-|哪些已经生效|[制度、勘误与批准记录](研究档案/README.md) · [AD-02 待表决稿](研究档案/AD-02.md)|
-|有哪些独立策略|[策略库](https://github.com/kei4131/review/blob/main/策略库/README.md) · [规则和证据登记](https://github.com/kei4131/review/blob/main/策略库/登记.md)|
-|组合怎样复用策略|[组合与版本字典](https://github.com/kei4131/review/blob/main/组合库/README.md) · [渐进体系](https://github.com/kei4131/review/blob/main/渐进体系.md)|
-|当前研究|[正式研究进度](https://github.com/kei4131/review/blob/main/CURRENT.md) · [SR-02-Z 历史断点](https://github.com/kei4131/review/blob/4001d94972f5b544279540c16fbaac5f0af3de14/SR-02-Z.md) · [研究工具与历史证据](https://github.com/kei4131/review/blob/main/工具与证据.md)|
-|软件能做什么|[money 当前验收](https://github.com/kei4131/money/blob/main/CURRENT.md) · [运行树](https://github.com/kei4131/money/tree/main/py版)|
+|用户要求与变更|[逐条来源](研究规范/长期要求.csv) · [条款继承](研究规范/条款继承.csv) · [决定与授权](决定与授权/)|
+|研究设计、独立审查与归档|[现行准则](研究规范/研究基本准则-现行.md) · [治理](仓库治理档案/)|
+|资金保护、配置、账本及工程权限|[制度](制度/) · 以已批准的最新适用条款为准，历史批准按原时点保留|
+|项目沿革|[起源与演进](项目沿革/) · [原版导航](https://github.com/kei4131/strategy/blob/7a038f4a884606cd0894783b425b4938475d8c04/README.md)|
 
-review 与 money 为受控入口。上表随正式主线更新，正式最新状态分别查 [review](https://github.com/kei4131/review/blob/main/CURRENT.md) 和 [money](https://github.com/kei4131/money/blob/main/CURRENT.md)。[历史路线与旧机制判读](研究档案/README.md) · [留源例外](project/README.md)
+从相对价格轮动、仓位比较、界面核验到冻结检验，再到现实交易与资产组合，最后形成配置、账本、监督及工程边界。旧阶段用于定位证据。project 为历史留源，保留许可和路径。受控研究实体由 review 维护，软件由 money 维护。新研究记录按实际问题归位，先回看全池，获批后执行。
