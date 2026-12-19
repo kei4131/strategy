@@ -10,4 +10,4 @@
 
 面向用户发令前核 [U125 与 U126](规范/协作与归档.md) 的批准条件、正文和末尾配置。
 
-GOV-05 的提议登记、调序、退出和主 GPT 双版承接仅在候选核验，按同一正式组合的 [strategy 协作正文](https://github.com/kei4131/strategy/blob/main/规范/协作与归档.md) 判断效力。项目设置不自动更新，排序不授权。
+GOV-05 的提议登记、调序、退出和主 GPT 双版承接随 gov-05-z 生效，按同一正式组合的 [strategy 协作正文](https://github.com/kei4131/strategy/blob/main/规范/协作与归档.md) 判断效力。项目设置不自动更新，排序不授权。
